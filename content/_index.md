@@ -4,7 +4,7 @@ draft: false
 ---
 
 # Safe Streets for All
-<p float="inline-start">
+<p float="left">
   <img src="Urban.png" width="50%" />
 </p>
 
