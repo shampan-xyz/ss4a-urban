@@ -10,6 +10,13 @@ The Champaign-Urbana Urban Area Safety Plan aims to develop a data-driven, strat
  The Urban Area Safety Plan includes the Champaign-Urbana Metropolitan Planning Area, which is made up of the following municipalities: City of Champaign, City of Urbana, Village of Savoy, Village of Mahomet, Village of Tolono, and Village of Bondville.
 
 
+<br>
+
+<br>
+
+
+# Timeline
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -18,31 +25,27 @@ The Champaign-Urbana Urban Area Safety Plan aims to develop a data-driven, strat
 * {
   box-sizing: border-box;
 }
-
 body {
-  background-color: #4682B4;
+  background-color: 
   font-family: Helvetica, sans-serif;
-}
-
+  color: black;
 /* The actual timeline (the vertical ruler) */
 .timeline {
   position: relative;
   max-width: 1200px;
-  margin: 0 auto;
+  margin: 20px;
 }
-
 /* The actual timeline (the vertical ruler) */
 .timeline::after {
   content: '';
   position: absolute;
-  width: 6px;
+  width: 10px;
   background-color: white;
   top: 0;
   bottom: 0;
-  left: 50%;
-  margin-left: -3px;
+  left: 10%;
+  margin-left: 3px;
 }
-
 /* Container around content */
 .container {
   padding: 10px 40px;
@@ -50,7 +53,6 @@ body {
   background-color: #4682B4;
   width: 50%;
 }
-
 /* The circles on the timeline */
 .container::after {
   content: '';
@@ -64,17 +66,14 @@ body {
   border-radius: 50%;
   z-index: 1;
 }
-
 /* Place the container to the left */
 .left {
   left: 0;
 }
-
 /* Place the container to the right */
 .right {
-  left: 50%;
+  left: 11%;
 }
-
 /* Add arrows to the left container (pointing right) */
 .left::before {
   content: " ";
@@ -88,7 +87,6 @@ body {
   border-width: 10px 0 10px 10px;
   border-color: transparent transparent transparent white;
 }
-
 /* Add arrows to the right container (pointing left) */
 .right::before {
   content: " ";
@@ -102,34 +100,29 @@ body {
   border-width: 10px 10px 10px 0;
   border-color: transparent white transparent transparent;
 }
-
 /* Fix the circle for containers on the right side */
 .right::after {
   left: -16px;
 }
-
 /* The actual content */
 .content {
-  padding: 20px 30px;
+  padding: 20px 20px;
   background-color: white;
   position: relative;
   border-radius: 6px;
 }
-
 /* Media queries - Responsive timeline on screens less than 600px wide */
 @media screen and (max-width: 600px) {
   /* Place the timelime to the left */
   .timeline::after {
   left: 31px;
   }
-  
   /* Full-width containers */
   .container {
   width: 100%;
-  padding-left: 70px;
+  padding-left: 75px;
   padding-right: 25px;
   }
-  
   /* Make sure that all arrows are pointing leftwards */
   .container::before {
   left: 60px;
@@ -137,24 +130,21 @@ body {
   border-width: 10px 10px 10px 0;
   border-color: transparent white transparent transparent;
   }
-
   /* Make sure all circles are at the same spot */
   .left::after, .right::after {
   left: 15px;
   }
-  
   /* Make all right containers behave like the left ones */
   .right {
   left: 0%;
  }
 }
-
 </style>
 </head>
 <body>
 
 <div class="timeline">
-  <div class="container left">
+  <div class="container right">
     <div class="content">
       <h2>We are here!</h2>
       <h4>Data Framework</h4>
@@ -167,7 +157,7 @@ body {
       <p>Community Outreach and in depth data analysis/modeling.</p>
     </div>
   </div>
-  <div class="container left">
+  <div class="container right">
     <div class="content">
       <h2>Fall 2025</h2>
       <p>Assessment of best practices.</p>
