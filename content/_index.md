@@ -2,37 +2,102 @@
 title: Home
 draft: false
 ---
-
-
-### Welcome to the (SS4A) Champaign-Urbana Urban Area Safety Plan
-
+<html>
+<head>
+<style>
+.flex-container {
+  display: flex;
+  flex-wrap: nowrap;
+  background-color: DodgerBlue;
+}
+.flex-container .box {
+  background-color: #f1f1f1;
+  color: black;
+  width: 50%;
+  margin: 5px;
+  padding: 20px;
+  text-align: left;
+  line-height: 25px;
+  font-size: 20px;
+  font-weight:normal;
+}
+.flex-container .box2 {
+  background-color: #f1f1f1;
+  color: black;
+  width: 100%;
+  margin: px;
+  padding: 10px;
+  text-align: left;
+  line-height: 25px;
+  font-size: 25px;
+  height:30px;
+}
+</style>
+</head>
 <body>
-    <p align="left">
-        The Champaign-Urbana Urban Area Safety Plan was developed by staff from the Champaign-Urbana Urbanized Area Transportation Study (CUUATS), a program of CCRPC. It aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area, the region within the Champaign-Urbana Metropolitan Planning Area (MPA) boundary. The Urban Area Safety Plan presents an analysis of crash trends, identifies emphasis areas, and outlines specific strategies for each. This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section drop-down tabs at the top of the page.
-    </p>
-</body>
-<br>
 
-<p style="border-width:0px; align: left; border-style:solid; border-color:#191970; background: #FFFFFF; color: black; padding: 1em;"> <b>Project Lead:</b> Champaign-Urbana Urbanized Area Transportation Study (CUUATS)<br>
-<br>
-<b>Project Timeline:</b> January 2025 - June 2029
-<br>
-<Br>
-<b>Project Funding:</b> Safe Streets For All (SS4A)
-<br>
-<br>
-<b>Project Working Group:</b>
-<br>
-Illinois Department of Transportation <br>
-University of Illinois Facilities and Services <br>
-Champaign County Department of Planning and Zoning <br>
-Champaign Park District <br>
-City of Champaign Department of Planning and Development <br>
-City of Urbana Planning Department <br>
-Urbana Park District <br>
-</p>
+<h1>Welcome to the (SS4A) Champaign-Urbana Urban Area Safety Plan</h1>
+
+<div class="flex-container">
+  <div class="img-container">
+  <img src="Urban.png" alt="">
+  </div>
+  <div class="box">The Champaign-Urbana Urban Area Safety Plan was developed by staff from the Champaign-Urbana Urbanized Area Transportation Study (CUUATS), a program of CCRPC. It aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area, the region within the Champaign-Urbana Metropolitan Planning Area (MPA) boundary. The Urban Area Safety Plan presents an analysis of crash trends, identifies emphasis areas, and outlines specific strategies for each. This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section drop-down tabs at the top of the page.</div>
+</div>
+
 
 <br>
-<p align="center">
- <img src="Urban.png" alt="Urban Safety Plan Logo depicting a person using a cross walk, while a car and bus are stopped on either side." width="500">
-</p>
+
+<p style="border-width:5px; border-style:solid; border-color:DodgerBlue; background:#FFFF; color: black; font-size: 20px; padding: 10px;"><b>Project Lead:</b> 
+  Champaign-Urbana Urbanized Area Transportation Study (CUUATS)<br>
+  <b>Project Timeline:</b>January 2025 - June 2029<br>
+<b>Project Funding:</b> Safe Streets For All (SS4A)</p>
+
+<div>
+<div class="flex-container">
+  <div class="box"><b>Project Safety Committee:</b><br>
+- Illinois Department of Transportation <br>
+- FHWA IL Division<Br>
+- University of Illinois Facilities and Services <br>
+- Carle Hospital<br>
+- Champaign County Dept. of Planning and Zoning <br>
+- Champaign Park District <br>
+- City of Champaign Dept. of Planning and Development <br>
+- City of Champaign Police and Fire <br>
+- City of Urbana Police and Fire <Br>
+- City of Urbana Planning Department <br>
+- CU Mass Transit District (MTD)<br>
+- OSF Heart of Mary Medical Center<br>
+- Urbana Park District <br>
+- Village of Savoy<br>
+- Village of Rantoul<br>
+- Village of Tolono<br>
+- Village of St Joseph<br>
+- Village of Mahomet<br>
+
+
+</div>
+<div class="box"><b>Project Advisory Group</b><br>
+- Bike Illinois<br>
+- Champaign County Bikes<Br>
+- Champaign School District #4<br>
+- Champaign County Judge<br>
+- City of Champaign Planning<br>
+- City of Urbana Planning<br>
+- County Board<Br>
+- Mahomet School District<br>
+- PACE, inc.<br>
+- Rantoul School District<br>
+- Urbana Bicycle and Pedestrian Commission<Br>
+- Unity School District<br>
+- Urbana School District #116<br>
+- Village of Tolono Police<br>
+- Village of Rantoul Police<br>
+- Village of Mahomet Police<br>
+- Village of Savoy Planning<br>
+- Village of Rantoul Planning<Br>
+- Village of Mahomet Planning<Br>
+
+
+
+
