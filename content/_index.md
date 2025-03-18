@@ -11,7 +11,18 @@ draft: false
   background-color: DodgerBlue;
 }
 .flex-container .box {
-  background-color: #f1f1f1;
+  background-color: #FFFF;
+  color: black;
+  width: 40%;
+  margin: 5px;
+  padding: 20px;
+  text-align: left;
+  line-height: 25px;
+  font-size: 20px;
+  font-weight:normal;
+}
+.flex-container .box2 {
+  background-color: #FFFF;
   color: black;
   width: 50%;
   margin: 5px;
@@ -21,16 +32,10 @@ draft: false
   font-size: 20px;
   font-weight:normal;
 }
-.flex-container .box2 {
-  background-color: #f1f1f1;
-  color: black;
-  width: 100%;
-  margin: px;
-  padding: 10px;
-  text-align: left;
-  line-height: 25px;
-  font-size: 25px;
-  height:30px;
+.img-container {
+  float: left;
+  width: 60%; /* three containers (use 25% for four, and 50% for two, etc) */
+  padding: 5px; /* if you want space between the images */
 }
 </style>
 </head>
@@ -48,14 +53,14 @@ draft: false
 
 <br>
 
-<p style="border-width:5px; border-style:solid; border-color:DodgerBlue; background:#FFFF; color: black; font-size: 20px; padding: 10px;"><b>Project Lead:</b> 
+<p style="border-width:5px; border-style:solid; text-align: left; border-color:DodgerBlue; background:#FFFF; color: black; font-size: 20px; padding: 10px;"><b>Project Lead:</b> 
   Champaign-Urbana Urbanized Area Transportation Study (CUUATS)<br>
   <b>Project Timeline:</b>January 2025 - June 2029<br>
 <b>Project Funding:</b> Safe Streets For All (SS4A)</p>
 
 <div>
 <div class="flex-container">
-  <div class="box"><b>Project Safety Committee:</b><br>
+  <div class="box2"><b>Project Safety Committee:</b><br>
 - Illinois Department of Transportation <br>
 - FHWA IL Division<Br>
 - University of Illinois Facilities and Services <br>
@@ -77,7 +82,7 @@ draft: false
 
 
 </div>
-<div class="box"><b>Project Advisory Group</b><br>
+<div class="box2"><b>Project Advisory Group</b><br>
 - Bike Illinois<br>
 - Champaign County Bikes<Br>
 - Champaign School District #4<br>
