@@ -17,23 +17,22 @@ draft: false
   margin: 5px;
   padding: 20px;
   text-align: left;
-  line-height: 25px;
-  font-size: 20px;
+  line-height: 22px;
+  font-size: 18px;
   font-weight:normal;
 }
 .flex-container .box2 {
   background-color: #FFFF;
   color: black;
   width: 50%;
-  margin: 5px;
+  margin: 0px;
   padding: 20px;
   text-align: left;
   line-height: 25px;
-  font-size: 20px;
+  font-size: 18px;
   font-weight:normal;
 }
 .img-container {
-  float: left;
   width: 60%; /* three containers (use 25% for four, and 50% for two, etc) */
   padding: 5px; /* if you want space between the images */
   object-fit: contain;
@@ -54,55 +53,52 @@ draft: false
 
 <br>
 
-<p style="border-width:5px; border-style:solid; text-align: left; border-color:DodgerBlue; background:#FFFF; color: black; font-size: 20px; padding: 10px;"><b>Project Lead:</b> 
+<p style="border-width:5px; border-style:solid; text-align: left; border-color:#FFFF; background:#FFFF; color: black; font-size: 18px; padding: 12px;"><b>Project Lead:</b> 
   Champaign-Urbana Urbanized Area Transportation Study (CUUATS)<br>
-  <b>Project Timeline:</b>January 2025 - June 2029<br>
-<b>Project Funding:</b> Safe Streets For All (SS4A)</p>
-
-<div>
-<div class="flex-container">
-  <div class="box2"><b>Project Safety Committee:</b><br>
-- Illinois Department of Transportation <br>
-- FHWA IL Division<Br>
-- University of Illinois Facilities and Services <br>
-- Carle Hospital<br>
-- Champaign County Dept. of Planning and Zoning <br>
-- Champaign Park District <br>
-- City of Champaign Dept. of Planning and Development <br>
-- City of Champaign Police and Fire <br>
-- City of Urbana Police and Fire <Br>
-- City of Urbana Planning Department <br>
-- CU Mass Transit District (MTD)<br>
-- OSF Heart of Mary Medical Center<br>
-- Urbana Park District <br>
-- Village of Savoy<br>
-- Village of Rantoul<br>
-- Village of Tolono<br>
-- Village of St Joseph<br>
-- Village of Mahomet<br>
-
-
-</div>
-<div class="box2"><b>Project Advisory Group</b><br>
-- Bike Illinois<br>
-- Champaign County Bikes<Br>
-- Champaign School District #4<br>
-- Champaign County Judge<br>
-- City of Champaign Planning<br>
-- City of Urbana Planning<br>
-- County Board<Br>
-- Mahomet School District<br>
-- PACE, inc.<br>
-- Rantoul School District<br>
-- Urbana Bicycle and Pedestrian Commission<Br>
-- Unity School District<br>
-- Urbana School District #116<br>
-- Village of Tolono Police<br>
-- Village of Rantoul Police<br>
-- Village of Mahomet Police<br>
-- Village of Savoy Planning<br>
-- Village of Rantoul Planning<Br>
-- Village of Mahomet Planning<Br>
+  <b>Project Timeline:</b> January 2025 - June 2029<br>
+<b>Project Funding:</b> Safe Streets For All (SS4A)<br>
+<br>
+<b>Project Safety Committee:</b><br>
+&#x2022; Illinois Department of Transportation <br>
+&#x2022; FHWA IL Division<Br>
+&#x2022; University of Illinois Facilities and Services <br>
+&#x2022; Carle Hospital<br>
+&#x2022; Champaign County Dept. of Planning and Zoning <br>
+&#x2022; Champaign Park District <br>
+&#x2022; City of Champaign Dept. of Planning and Development <br>
+&#x2022; City of Champaign Police and Fire <br>
+&#x2022; City of Urbana Police and Fire <Br>
+&#x2022; City of Urbana Planning Department <br>
+&#x2022; CU Mass Transit District (MTD)<br>
+&#x2022; OSF Heart of Mary Medical Center<br>
+&#x2022; Urbana Park District <br>
+&#x2022; Village of Savoy<br>
+&#x2022; Village of Rantoul<br>
+&#x2022; Village of Tolono<br>
+&#x2022; Village of St Joseph<br>
+&#x2022; Village of Mahomet<br>
+<Br>
+<b>Project Advisory Group:</b><br>
+&#x2022; Bike Illinois<br>
+&#x2022; Champaign County Bikes<Br>
+&#x2022; Champaign School District #4<br>
+&#x2022; Champaign County Judge<br>
+&#x2022; City of Champaign Planning<br>
+&#x2022; City of Urbana Planning<br>
+&#x2022; County Board<Br>
+&#x2022; Mahomet School District<br>
+&#x2022; PACE, inc.<br>
+&#x2022; Rantoul School District<br>
+&#x2022; Urbana Bicycle and Pedestrian Commission<Br>
+&#x2022; Unity School District<br>
+&#x2022; Urbana School District #116<br>
+&#x2022; Village of Tolono Police<br>
+&#x2022; Village of Rantoul Police<br>
+&#x2022; Village of Mahomet Police<br>
+&#x2022; Village of Savoy Planning<br>
+&#x2022; Village of Rantoul Planning<Br>
+&#x2022; Village of Mahomet Planning<Br>
+</p>
 
 
 
