@@ -1,6 +1,6 @@
 ---
 title: Planning Process
-draft: false
+draft: true
 menu: main
 weight: 40
 ---

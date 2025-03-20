@@ -1,6 +1,6 @@
 ---
 title: Vision
-draft: false
+draft: true
 menu: main
 weight: 30
 ---
