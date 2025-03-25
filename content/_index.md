@@ -53,7 +53,8 @@ draft: false
 
 <br>
 
-<p style="border-width:5px; border-style:solid; text-align: left; border-color:#FFFF; background:#FFFF; color: black; font-size: 18px; padding: 12px;"><b>Project Lead:</b> 
+<p style="border-width:5px; border-style:solid; text-align: left; border-color:#FFFF; background:#FFFF; color: black; font-size: 18px; padding: 12px;">
+  <b>Project Lead:</b> 
   Champaign-Urbana Urbanized Area Transportation Study (CUUATS)<br>
   <b>Project Timeline:</b> January 2025 - June 2029<br>
 <b>Project Funding:</b> Safe Streets For All (SS4A)<br>
@@ -77,7 +78,7 @@ draft: false
 &#x2022; Village of Tolono<br>
 &#x2022; Village of St Joseph<br>
 &#x2022; Village of Mahomet<br>
-<Br>
+<br> <br>
 <b>Project Advisory Group:</b><br>
 &#x2022; Bike Illinois<br>
 &#x2022; Champaign County Bikes<Br>
