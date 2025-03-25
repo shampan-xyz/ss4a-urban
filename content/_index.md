@@ -45,7 +45,7 @@ draft: false
 
 <div class="flex-container">
   <div class="img-container" style= object-fit: contain>
-  <img src="Urban.png" alt="">
+  <img src="Urban_ReducedSize.png" alt="">
   </div>
   <div class="box">The Champaign-Urbana Urban Area Safety Plan was developed by staff from the Champaign-Urbana Urbanized Area Transportation Study (CUUATS), a program of CCRPC. It aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area, the region within the Champaign-Urbana Metropolitan Planning Area (MPA) boundary. The Urban Area Safety Plan presents an analysis of crash trends, identifies emphasis areas, and outlines specific strategies for each. This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section drop-down tabs at the top of the page.</div>
 </div>
