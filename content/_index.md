@@ -8,7 +8,7 @@ draft: false
 .flex-container {
   display: flex;
   flex-wrap: nowrap;
-  background-color: DodgerBlue;
+  background: 		#000080;
 }
 .flex-container .box {
   background-color: #FFFF;
