@@ -1,7 +1,7 @@
 baseURL: https://ccrpc.gitlab.io/ss4a-urban
 languageCode: en-us
 title: Safe Streets for All
-theme: ss4a-website-theme-urban-plan
+theme: plandocument
 params:
   analytics:
     measurementId: "G-G42XR2FZBG"
