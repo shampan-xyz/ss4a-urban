@@ -29,7 +29,7 @@ As shown in **Table 1**, there have been substantial improvements in overall saf
 
 <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
 table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
-text-alignment="1,r" 
+text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
@@ -73,11 +73,11 @@ Fatal crashes remain a significant concern for traffic safety within the Champai
 
 <rpc-table url="Table 2..csv" 
 table-title="Table 2: Fatal Crashes in the MPA, 2014-2023" 
-text-alignment="1,r" 
+text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
- <rpc-chart url="Table 2..csv"
+ <rpc-chart url="Table 2.No total.csv"
   chart-title="Figure 5: Fatal Crashes in the MPA, 2014-2023"
   x-label="Year"
   y-label="Number of fatal crashes"
@@ -89,7 +89,7 @@ Fatal crashes are predominantly concentrated along major traffic corridors such 
 
 <rpc-table url="Table 3. Fatalities by Road User Type in MPA 2014-2023.csv" 
 table-title="Table 3: Fatalities by Road User Type in the MPA 2014-2023" 
-text-alignment="1,r" 
+text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
@@ -98,12 +98,12 @@ Type-A injury crashes continue to be a significant concern within the Champaign-
 
 <rpc-table url="Table 4. Severe Injury Crashes.csv" 
 table-title="Table 4: Severe Injury Crashes in the MPA, 2014-2023" 
-text-alignment="1,r" 
+text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
 
-<rpc-chart url="Table 4. Severe Injury Crashes.csv" 
+<rpc-chart url="Table 4. Severe Injury Crashes no total.csv" 
   chart-title="Figure 6: Severe Injury Crashes in the MPA, 2014-2023"
   x-label="Year"
   y-label="Number of crashes"
