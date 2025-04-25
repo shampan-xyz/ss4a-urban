@@ -28,15 +28,22 @@ Crash severity is categorized into four types: Fatality, Injury A (incapacitatin
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
 
 <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
-table-title="Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
+table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
 text-alignment="1,r" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
 Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. **Map 2** enhances this data by highlighting crash densities and identifying high-risk areas and corridors that require continuous and targeted interventions. These graphical illustrations underscore the critical need for ongoing efforts to enhance safety. Notably, Downtown Champaign and the University District area along Green Street consistently emerge as crash hotspots.
 
-<image src="2. Heatmap_250306.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
+<rpc-chart url="Fig 1. Number of Crashes by Severity Type in the MPA 2014-2023.csv"
+  chart-title="Figure 1: Number of Crashes by Severity Type in the MPA 2014-2023"
+  x-label="Year"
+  y-label="Number of crashes"
+  type="line" 
+  source=" CUUATS></rpc-chart>
 
+
+<image src="2. Heatmap_250306.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
 
 
 ## Fatal Crashes
