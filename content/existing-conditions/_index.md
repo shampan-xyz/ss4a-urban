@@ -40,7 +40,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
-  source=" CUUATS></rpc-chart>
+  source="CUUATS"></rpc-chart>
 
 
 <image src="2. Heatmap_250306.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
