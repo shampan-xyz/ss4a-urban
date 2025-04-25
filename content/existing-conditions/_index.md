@@ -71,11 +71,24 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 ## Fatal Crashes
 Fatal crashes remain a significant concern for traffic safety within the Champaign-Urbana MPA. **Table 2** and **Figure 5** indicate that between 2014 and 2023, the region recorded a total of 82 fatal crashes, averaging about eight fatal crashes per year. Although there has been a reduction in fatal crashes over the years, the trend has been inconsistent, with notable spikes during the COVID-19 pandemic, such as an increase from three fatal crashes in 2019 to 13 in 2021.
 
+<rpc-table url="Table 2..csv" 
+table-title="Table 2: Fatal Crashes in the MPA, 2014-2023" 
+text-alignment="1,r" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+ <rpc-chart url="Table 2..csv"
+  chart-title="Figure 5: Fatal Crashes in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of fatal crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
 Fatal crashes are predominantly concentrated along major traffic corridors such as Bradley Avenue in Champaign and University Avenue in Urbana, as depicted in **Map 3** and **Map 4**. These areas are critical transportation routes that experience high traffic volumes and complex movement patterns, heightening the risk of severe incidents. Despite a general decrease in total crash numbers, the proportion of fatal crashes has not shown a consistent decline. Vulnerable road users, including pedestrians and bicyclists, constituted 20.73% and 6.10% of all fatalities during the period studied, as shown in **Table 3**.
 
 
 <rpc-table url="Table 3. Fatalities by Road User Type in MPA 2014-2023.csv" 
-table-title="Fatalities by Road User Type in MPA 2014-2023" 
+table-title="Table 3: Fatalities by Road User Type in the MPA 2014-2023" 
 text-alignment="1,r" 
 switch="false" 
 source="CUUATS"></rpc-table> 
@@ -83,9 +96,23 @@ source="CUUATS"></rpc-table>
 ## Severe (Type A) Crashes 
 Type-A injury crashes continue to be a significant concern within the Champaign-Urbana MPA. **Table 4** and **Figure 6** provide a visual representation of the annual fluctuations in A-Injury crashes. From 2014 to 2023, a total of 954 Type A crashes were documented, although this number showed variability over the years. The lowest number of Type A injury crashes was recorded at 52 in 2020, while the peak occurred in 2016 with 125 incidents. 
 
+<rpc-table url="Table 4. Severe Injury Crashes.csv" 
+table-title="Table 4: Severe Injury Crashes in the MPA, 2014-2023" 
+text-alignment="1,r" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+
+<rpc-chart url="Table 4. Severe Injury Crashes.csv" 
+  chart-title="Figure 6: Severe Injury Crashes in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+
+
 **Map 5** highlights the spatial distribution of severe crashes across the MPA. Key corridors such as University Avenue, Springfield Avenue, Prospect Avenue, Cunningham Avenue, and Bradley Avenue consistently show a higher frequency of severe incidents, a reflection of the high traffic volumes and complex traffic patterns in these areas.
-
-
 
 
 ## Crash Rate
