@@ -33,15 +33,37 @@ text-alignment="1,r"
 switch="false" 
 source="CUUATS"></rpc-table> 
 
-Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. **Map 2** enhances this data by highlighting crash densities and identifying high-risk areas and corridors that require continuous and targeted interventions. These graphical illustrations underscore the critical need for ongoing efforts to enhance safety. Notably, Downtown Champaign and the University District area along Green Street consistently emerge as crash hotspots.
+Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
 
 <rpc-chart url="Fig 1. Number of Crashes by Severity Type in the MPA 2014-2023.csv"
-  chart-title="Figure 1: Number of Crashes by Severity Type in the MPA 2014-2023"
+  chart-title="Figure 1: Number of Crashes by Severity Type in the MPA, 2014-2023"
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
   source="CUUATS"></rpc-chart>
 
+  <rpc-chart url="Fig 2. Number of Crashes in the MPA 2014-2023.csv"
+  chart-title="Figure 2: Number of Crashes in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+ <rpc-chart url="Fig 3. Number of Fatal Crashes in the MPA 2014-2023.csv"
+  chart-title="Figure 3: Number of Fatal Crashes in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of fatal crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+  <rpc-chart url="Fig 4. Number of Injury Crashes in the MPA 2014-2023.csv"
+  chart-title="Figure 4: Number of Injury Crashes in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of injury crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+**Map 2** enhances this data by highlighting crash densities and identifying high-risk areas and corridors that require continuous and targeted interventions. These graphical illustrations underscore the critical need for ongoing efforts to enhance safety. Notably, Downtown Champaign and the University District area along Green Street consistently emerge as crash hotspots.
 
 <image src="2. Heatmap_250306.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
 
