@@ -236,7 +236,6 @@ source="CUUATS"></rpc-table>
 #### Crash Frequency by Weather Condition
 **Figure 14** and **Table 10** analyze the influence of weather conditions on crash occurrences and their severities. A notable addition to the dataset in 2019 was the inclusion of "Freezing Rain or Freezing Drizzle". The majority of crashes, 80.33%, occur in clear weather, which is indicative of typical driving conditions. However, 9.99% of crashes take place during rain, and 4.98% in snow, underscoring the significant impact that adverse weather has on driving safety. These statistics reveal that while inclement weather conditions are less common, they disproportionately contribute to the severity and frequency of traffic crashes, necessitating targeted road safety measures during such weather events.
 
-
 <rpc-chart url="Fig 14. Percentage Distribution of Crashes by Weather Condition.csv" 
   chart-title="Figure 14: Percentage of Crashes by Weather Condition in MPA, 2014-2023"
  type="doughnut"
@@ -251,15 +250,47 @@ source="CUUATS"></rpc-table>
 #### Crash Frequency by Road Surface Condition
 **Figure 15** and **Table 11** provide a detailed analysis of crashes by road surface conditions, revealing that 75.78% of crashes occur on dry roads, which is the most prevalent condition for driving. Meanwhile, wet roads are involved in 15.12% of crashes, and roads covered with snow are involved in 5.12% of crashes. These figures highlight the significant impact that adverse weather conditions can have on road safety. This data underscores the critical need for robust road surface maintenance and effective treatment strategies, especially during periods with challenging weather conditions, to enhance safety and prevent crashes.
 
+<rpc-chart url="Fig 15. Percentage Distribution of Crashes by Road Surface Condition.csv" 
+  chart-title="Figure 15: Percentage of Crashes by Road Surface Condition in MPA, 2014-2023"
+ type="doughnut"
+  source="CUUATS"></rpc-chart>
+
+<rpc-table url="Table 11. Crashes by Road Surface Condition in MPA 2014-2023.csv" 
+table-title="Table 11: Crashes by Road Surface Condition in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 #### Crash Frequency by Lighting Condition
 **Figure 16** and **Table 12** detail the distribution of crashes based on lighting conditions. The data shows that approximately 68.84% of crashes occur during daylight hours, which correlates with higher traffic volumes typically seen during these times. Nighttime crashes, however, still represent a significant portion of the total, with 15.34% occurring on lighted roads and 11.43% happening in complete darkness. These statistics highlight the substantial risk associated with driving at night. 
 
+<rpc-chart url="Fig 16. Percentage of Distribution of Crashes by Lighting Condition.csv" 
+  chart-title="Figure 16: Percentage of Crashes by Lighting Condition in MPA, 2014-2023"
+ type="doughnut"
+  source="CUUATS"></rpc-chart>
+
+<rpc-table url="Table 12. Crashes by Lighting Condition in MPA 2014-2023.csv" 
+table-title="Table 12: Crashes by Lighting Condition in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
 
 ## Driver Attributes
 Driver attributes play a crucial role in understanding crash trends and pinpointing opportunities for targeted safety interventions. This section explores the involvement of different driver age groups and gender distributions in crashes within the Champaign-Urbana MPA from 2014 to 2023.
 
 #### Crash Frequency by Driver Age
 **Figure 17** and **Table 13** detail the frequency of crashes by driver age, highlighting that younger drivers, particularly those aged 20–24, are the most frequently involved in crashes, representing 17.07% of all incidents. This trend suggests a higher risk profile for younger drivers in this age group.
+
+<rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
+  chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
+ type="doughnut"
+  source="CUUATS"></rpc-chart>
+
+<rpc-table url="Table 13. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
+table-title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
 
 #### Crash Frequency by Driver Gender
 **Figure 19** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
