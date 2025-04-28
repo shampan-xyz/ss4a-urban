@@ -237,6 +237,17 @@ source="CUUATS"></rpc-table>
 **Figure 14** and **Table 10** analyze the influence of weather conditions on crash occurrences and their severities. A notable addition to the dataset in 2019 was the inclusion of "Freezing Rain or Freezing Drizzle". The majority of crashes, 80.33%, occur in clear weather, which is indicative of typical driving conditions. However, 9.99% of crashes take place during rain, and 4.98% in snow, underscoring the significant impact that adverse weather has on driving safety. These statistics reveal that while inclement weather conditions are less common, they disproportionately contribute to the severity and frequency of traffic crashes, necessitating targeted road safety measures during such weather events.
 
 
+<rpc-chart url="Fig 14. Percentage Distribution of Crashes by Weather Condition.csv" 
+  chart-title="Figure 14: Percentage of Crashes by Weather Condition in MPA, 2014-2023"
+ type="doughnut"
+  source="CUUATS"></rpc-chart>
+
+<rpc-table url="Table 10. Crashes by Weather Condition in MPA 2014-2023.csv" 
+table-title="Table 10: Crashes by Weather Condition in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 #### Crash Frequency by Road Surface Condition
 **Figure 15** and **Table 11** provide a detailed analysis of crashes by road surface conditions, revealing that 75.78% of crashes occur on dry roads, which is the most prevalent condition for driving. Meanwhile, wet roads are involved in 15.12% of crashes, and roads covered with snow are involved in 5.12% of crashes. These figures highlight the significant impact that adverse weather conditions can have on road safety. This data underscores the critical need for robust road surface maintenance and effective treatment strategies, especially during periods with challenging weather conditions, to enhance safety and prevent crashes.
 
