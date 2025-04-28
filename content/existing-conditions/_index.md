@@ -120,7 +120,36 @@ Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Cha
 
 From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** and **Figure 7** detail the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
 
+<rpc-table url="Table 5. Crashes by Severity Type in MPA, 2014-2023.csv" 
+table-title="Table 5: Crashes by Severity Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+
+<rpc-chart url="Fig 7. Crashes per 100 Million VMT in the MPA 2014-2023.csv" 
+  chart-title="Figure 7: Crashes per 100 Million VMT in the MPA 2014-2023"
+  x-label="Year"
+  y-label="Crashes per 100M VMT"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+
 An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 8 and 9**, indicates that fatal crash rates peaked during the pandemic. Additionally, severe crash rates also increased slightly, pointing to continued challenges in managing fatal crashes under specific circumstances like those experienced during COVID-19 in the MPA.
+
+<rpc-chart url="Fig 8. Fatalities per 100 Million VMT in the MPA 2014-2023.csv" 
+  chart-title="Figure 8: Fatalities per 100 Million VMT in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Fatalities per 100M VMT"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+  <rpc-chart url="Fig 9. Severe Injuries per 100 Million VMT in the MPA 2014-2023.csv" 
+  chart-title="Figure 9: Severe Injuries per 100 Million VMT in the MPA, 2014-2023"
+  x-label="Year"
+  y-label="Severe Injuries per 100M VMT"
+  type="line" 
+  source="CUUATS"></rpc-chart>
 
 
 ## Crash Factors
@@ -129,14 +158,59 @@ Understanding the factors contributing to crashes is essential for identifying p
 #### Crash Frequency by Day of the Week
 **Figure 10** and **Table 6** illustrate that Fridays experience the highest frequency of crashes, averaging 17.62% of weekly incidents, likely due to increased vehicular traffic as people commence weekend activities. Sundays see the lowest incidence, with 9.86% of crashes, reflecting reduced vehicle movements.
 
+  <rpc-chart url="Fig 10. Crashes by Day of Week in MPA 2014-2023.csv" 
+  chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
+  x-label="Day of Week"
+  y-label="Number of Crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+
+<rpc-table url="Table 6. Crashes by Day of Week in MPA 2014-2023.csv" 
+table-title="Table 6: Crashes by Day of Week in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+
+
 #### Crash Frequency by Time of Day
 **Figure 11** and **Table 7** show that the peak hours for crashes are between 3 PM and 5 PM, with the 5 PM hour accounting for 8.44% of daily incidents. This surge corresponds to increased roadway activity during evening rush hour. The early morning hours between 3 AM and 5 AM record the fewest crashes, attributed to minimal traffic volumes.
+
+
+  <rpc-chart url="Fig 11. Crashes by Time of Day in MPA 2014-2023.csv" 
+  chart-title="Figure 11: Crashes by Time of Day in MPA, 2014-2023"
+  x-label="Time of Day"
+  y-label="Number of Crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+
+<rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
+table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
 
 #### Crash Frequency by Collision Type
 **Figure 12** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
 
+<rpc-chart url="Fig 12. Crashes by Collision Type in MPA 2014-2023.csv" 
+  chart-title="Figure 12: Crashes by Collision Type in MPA, 2014-2023"
+ type="doughnut"
+  source="CUUATS"></rpc-chart>
+  
+<rpc-table url="Table 8. Crashes by Collision Type in MPA 2014-2023.csv" 
+table-title="Table 8: Crashes by Collision Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+
 #### Crash Severity by Collision Type
 **Figure 13** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
+
+
 
 **Maps 6-9** visualize the spatial patterns of major collision types, showing high concentrations of front to rear and turning crashes on the Prospect Avenue Corridor north of Bradley Avenue and in downtown Champaign. Front to rear crashes are also predominant on Lincoln Avenue between Nevada and Michigan in Urbana. This pattern suggests that high traffic density and complex driving environments contribute significantly to these incidents. Angle crashes are notably prevalent in downtown areas, likely due to complex intersections and significant pedestrian movement. Fixed object crashes, though more evenly distributed, still occur predominantly in downtown areas, indicating potential issues with road design and signage visibility. 
 
