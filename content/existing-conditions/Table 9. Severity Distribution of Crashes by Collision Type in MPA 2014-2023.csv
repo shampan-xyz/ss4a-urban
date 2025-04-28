@@ -1,0 +1,20 @@
+﻿Collision Type,Fatal Crashes,A Injury Crashes,B Injury Crashes,C Injury Crashes,No Injury Crashes,Total
+Front to Rear,6,167,485,848,"5,027","6,533"
+Turning,11,176,562,578,"4,029","5,356"
+Angle,14,137,501,506,"2,722","3,880"
+Fixed Object,15,133,390,177,"2,322","3,037"
+Parked Motor Vehicle,2,27,66,52,"1,963","2,110"
+Sideswipe Same Direction,0,23,92,86,"1,908","2,109"
+Animal,0,1,14,9,647,671
+Other Object,1,14,46,29,421,511
+Pedestrian,17,120,182,112,7,438
+Pedalcyclist,5,63,226,96,22,412
+Overturned,4,48,111,31,138,332
+Other Non-Collision,0,9,45,16,205,275
+Sideswipe Opposite Direction,1,6,22,10,162,201
+Front to Front,4,28,53,27,86,198
+Rear to Side,0,2,3,7,48,60
+Rear to Front,0,0,1,5,46,52
+Railway Train,2,0,1,0,5,8
+Rear to Rear,0,0,0,0,8,8
+Total,82,954,"2,800","2,589","19,766","26,191"
