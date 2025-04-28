@@ -210,6 +210,24 @@ source="CUUATS"></rpc-table>
 #### Crash Severity by Collision Type
 **Figure 13** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
 
+<rpc-chart
+url="Fig 13. Severity Distribution of Crashes by Collison Type in MPA 2014-2023.csv"
+type="bar"
+colors="#DC143C,#FFD700" 
+stacked="false"
+legend-position="top"
+legend="true"
+y-label="Number of Crashes"
+tooltip-intersect="true"
+chart-title="Figure 13: Severity Distribution of Crashes by Collison Type in MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
+
+<rpc-table url="Table 9. Severity Distribution of Crashes by Collision Type in MPA 2014-2023.csv" 
+table-title="Table 9: Severity Distribution of Crashes by Collision Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
 
 
 **Maps 6-9** visualize the spatial patterns of major collision types, showing high concentrations of front to rear and turning crashes on the Prospect Avenue Corridor north of Bradley Avenue and in downtown Champaign. Front to rear crashes are also predominant on Lincoln Avenue between Nevada and Michigan in Urbana. This pattern suggests that high traffic density and complex driving environments contribute significantly to these incidents. Angle crashes are notably prevalent in downtown areas, likely due to complex intersections and significant pedestrian movement. Fixed object crashes, though more evenly distributed, still occur predominantly in downtown areas, indicating potential issues with road design and signage visibility. 
