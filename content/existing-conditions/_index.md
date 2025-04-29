@@ -35,7 +35,7 @@ As shown in **Table 1**, there have been substantial improvements in overall saf
 
 
 
-{{<accordion border="true" multiselect="false" level="3">}}
+{{<accordion border="true" multiselect="false" level="3" collapisble= "true" active= "false">}}
   {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"%}}
 <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
 table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
@@ -45,22 +45,7 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
-<div class="accordion" id="accordionExample">
-  <div class="accordion-item">
-    <h2 class="accordion-header" id="headingOne">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
-        Table 1: Summary of Crashes, Injuries and Fatalities in the MPA, 2014-2023
-      </button>
-    </h2>
-    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-      <div class="accordion-body">
-<rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
-table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table>
-      </div>
-    </div>
+
  
 
 Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
