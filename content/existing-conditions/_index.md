@@ -198,6 +198,7 @@ source="CUUATS"></rpc-table>
 <rpc-chart url="Fig 12. Crashes by Collision Type in MPA 2014-2023.csv" 
   chart-title="Figure 12: Crashes by Collision Type in MPA, 2014-2023"
  type="doughnut"
+ colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
   source="CUUATS"></rpc-chart>
   
 <rpc-table url="Table 8. Crashes by Collision Type in MPA 2014-2023.csv" 
