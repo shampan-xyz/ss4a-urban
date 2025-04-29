@@ -33,20 +33,13 @@ Crash severity is categorized into four types: Fatality, Injury A (incapacitatin
 
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
 
-
-
-{{<accordion border="true" multiselect="false" level="3" collapisble= "true" active= "false">}}
+ 
+{{<accordion border="true" multiselect="false" aria-hidden="false" level="3">}}
   {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"%}}
-<rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
-table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table> 
+ <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
+table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"
   {{%/accordion-content%}}
   {{</accordion>}}
-
-
- 
 
 Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
 
@@ -200,7 +193,7 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-{{<accordion border="true" multiselect="false" aria-expanded="false" level="3">}}
+{{<accordion border="true" multiselect="false" aria-hidden="true" level="3">}}
   {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
  <rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
 table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
