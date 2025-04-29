@@ -237,12 +237,16 @@ source="CUUATS"></rpc-table>
  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
   source="CUUATS"></rpc-chart>
   
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 8: Crashes by Collision Type in MPA, 2014-2023"%}}
 <rpc-table url="Table 8. Crashes by Collision Type in MPA 2014-2023.csv" 
 table-title="Table 8: Crashes by Collision Type in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
-
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 #### Crash Severity by Collision Type
 **Figure 13** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
@@ -260,12 +264,16 @@ chart-title="Figure 13: Severity Distribution of Crashes by Collison Type in MPA
 source="CUUATS">
 </rpc-chart> 
 
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 9: Severity Distribution of Crashes by Collision Type in MPA, 2014-2023"%}}
 <rpc-table url="Table 9. Severity Distribution of Crashes by Collision Type in MPA 2014-2023.csv" 
 table-title="Table 9: Severity Distribution of Crashes by Collision Type in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
-
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 **Maps 6-9** visualize the spatial patterns of major collision types, showing high concentrations of front to rear and turning crashes on the Prospect Avenue Corridor north of Bradley Avenue and in downtown Champaign. Front to rear crashes are also predominant on Lincoln Avenue between Nevada and Michigan in Urbana. This pattern suggests that high traffic density and complex driving environments contribute significantly to these incidents. Angle crashes are notably prevalent in downtown areas, likely due to complex intersections and significant pedestrian movement. Fixed object crashes, though more evenly distributed, still occur predominantly in downtown areas, indicating potential issues with road design and signage visibility. 
 
@@ -278,11 +286,16 @@ source="CUUATS"></rpc-table>
  type="doughnut"
   source="CUUATS"></rpc-chart>
 
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 10: Crashes by Weather Condition in MPA, 2014-2023"%}}
 <rpc-table url="Table 10. Crashes by Weather Condition in MPA 2014-2023.csv" 
 table-title="Table 10: Crashes by Weather Condition in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 #### Crash Frequency by Road Surface Condition
 **Figure 15** and **Table 11** provide a detailed analysis of crashes by road surface conditions, revealing that 75.78% of crashes occur on dry roads, which is the most prevalent condition for driving. Meanwhile, wet roads are involved in 15.12% of crashes, and roads covered with snow are involved in 5.12% of crashes. These figures highlight the significant impact that adverse weather conditions can have on road safety. This data underscores the critical need for robust road surface maintenance and effective treatment strategies, especially during periods with challenging weather conditions, to enhance safety and prevent crashes.
@@ -292,11 +305,16 @@ source="CUUATS"></rpc-table>
  type="doughnut"
   source="CUUATS"></rpc-chart>
 
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 11: Crashes by Road Surface Condition in MPA, 2014-2023"%}}
 <rpc-table url="Table 11. Crashes by Road Surface Condition in MPA 2014-2023.csv" 
 table-title="Table 11: Crashes by Road Surface Condition in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 #### Crash Frequency by Lighting Condition
 **Figure 16** and **Table 12** detail the distribution of crashes based on lighting conditions. The data shows that approximately 68.84% of crashes occur during daylight hours, which correlates with higher traffic volumes typically seen during these times. Nighttime crashes, however, still represent a significant portion of the total, with 15.34% occurring on lighted roads and 11.43% happening in complete darkness. These statistics highlight the substantial risk associated with driving at night. 
@@ -306,11 +324,16 @@ source="CUUATS"></rpc-table>
  type="doughnut"
   source="CUUATS"></rpc-chart>
 
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 12: Crashes by Lighting Condition in MPA, 2014-2023"%}}
 <rpc-table url="Table 12. Crashes by Lighting Condition in MPA 2014-2023.csv" 
 table-title="Table 12: Crashes by Lighting Condition in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 ## Driver Attributes
 Driver attributes play a crucial role in understanding crash trends and pinpointing opportunities for targeted safety interventions. This section explores the involvement of different driver age groups and gender distributions in crashes within the Champaign-Urbana MPA from 2014 to 2023.
@@ -324,11 +347,16 @@ Driver attributes play a crucial role in understanding crash trends and pinpoint
   colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
   source="CUUATS"></rpc-chart>
 
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023"%}}
 <rpc-table url="Table 13. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
 table-title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
 
 #### Crash Frequency by Driver Gender
 **Figure 18** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
