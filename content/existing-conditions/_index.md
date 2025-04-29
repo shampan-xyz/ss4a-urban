@@ -73,7 +73,7 @@ Fatal crashes remain a significant concern for traffic safety within the Champai
 
 <rpc-table url="Table 2..csv" 
 table-title="Table 2: Fatal Crashes in the MPA, 2014-2023" 
-text-alignment="1,l" 
+text-alignment="1,c" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
@@ -98,7 +98,7 @@ Type-A injury crashes continue to be a significant concern within the Champaign-
 
 <rpc-table url="Table 4. Severe Injury Crashes.csv" 
 table-title="Table 4: Severe Injury Crashes in the MPA, 2014-2023" 
-text-alignment="1,l" 
+text-alignment="1,c" 
 switch="false" 
 source="CUUATS"></rpc-table> 
 
@@ -124,7 +124,7 @@ From 2014 to 2023, the MPA's crash rate demonstrated a general decline, undersco
 table-title="Table 5: Crashes by Severity Type in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
-source="CUUATS"></rpc-table> 
+source="CUUATS; *Illinois Travel Statistics Report"></rpc-table> 
 
 
 <rpc-chart url="Fig 7. Crashes per 100 Million VMT in the MPA 2014-2023.csv" 
@@ -284,6 +284,7 @@ Driver attributes play a crucial role in understanding crash trends and pinpoint
 <rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
   chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
  type="doughnut"
+  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
   source="CUUATS"></rpc-chart>
 
 <rpc-table url="Table 13. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
