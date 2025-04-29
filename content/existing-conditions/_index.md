@@ -215,7 +215,7 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-{{<accordion border="true" multiselect="false" level="3">}}
+{{<accordion border="true" multiselect="false" aria-expanded="false" level="3">}}
   {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
  <rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
 table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
