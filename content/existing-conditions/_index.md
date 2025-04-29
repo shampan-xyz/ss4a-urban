@@ -10,6 +10,8 @@ weight: 20
  }
 </style>
 
+
+
 # Crash Analysis for the Champaign-Urbana Metropolitan Planning Area (MPA)
 An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was developed for the decade spanning 2014 to 2023, drawing from comprehensive data provided by the Illinois Department of Transportation (IDOT). The analysis offers detailed insights into crash patterns.
 
@@ -31,11 +33,35 @@ Crash severity is categorized into four types: Fatality, Injury A (incapacitatin
 
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
 
+
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"%}}
 <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
 table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+        Table 1: Summary of Crashes, Injuries and Fatalities in the MPA, 2014-2023
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+<rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
+table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table>
+      </div>
+    </div>
+ 
 
 Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
 
@@ -304,63 +330,63 @@ switch="false"
 source="CUUATS"></rpc-table> 
 
 #### Crash Frequency by Driver Gender
-**Figure 19** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
+**Figure 18** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
 
 #### Crash Frequency by Driver Action
-**Figure 20** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
+**Figure 19** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
 
 ## Driver Condition
 Driver condition is a crucial factor in crash analysis, offering insights into how impaired driving behaviors impact road safety. Since 2019, the dataset has included a detailed classification with a new category, “Alcohol and Drug Impaired.” This section assesses crashes involving driver conditions from 2014 to 2023, comparing impaired drivers (categories “Alcohol Impaired,” “Drug Impaired,” “Had Been Drinking,” and “Alcohol and Drug Impaired”) against non-impaired drivers (all the categories except impaired drivers).
 
 #### Crash Frequency by Driver Condition
-**Figure 21** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
+**Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
 
 #### Fatal Crashes by Driver Condition
 **Table 18** details fatal crashes categorized by driver condition. Fatal crashes significantly feature fewer drivers in normal conditions and a more than doubled proportion of alcohol or drug-influenced drivers compared to overall crashes. Notably, the number of drivers impaired by alcohol and drugs involved in fatal crashes (4.03% and 15.32%, respectively) underscores the severe impact of impairment on crash outcomes. 
 
 #### Temporal Trends for Impaired Driver Crashes
-**Figures 22 and 23** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
+**Figures 21 and 22** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
 
 ## Pedestrian Crashes
-**Table 19** and **Figure 24** provide a summary of crashes involving pedestrians within the Champaign-Urbana MPA from 2014 to 2023. During this period, there were 17 pedestrian fatalities. Note that pedestrian crashes may include persons using other transportation modes who might also have injuries. Similar to overall crash trends, pedestrian crashes declined in 2020 during the COVID-19 pandemic but have risen again subsequently. Pedestrian injuries correlate closely with crash occurrences, with most pedestrians involved in crashes sustaining some form of injury. Among these, 28.31% were severe (Type-A), 44.75% moderate (Type-B), and 27.63% minor (Type-C) injuries.
+**Table 19** and **Figure 23** provide a summary of crashes involving pedestrians within the Champaign-Urbana MPA from 2014 to 2023. During this period, there were 17 pedestrian fatalities. Note that pedestrian crashes may include persons using other transportation modes who might also have injuries. Similar to overall crash trends, pedestrian crashes declined in 2020 during the COVID-19 pandemic but have risen again subsequently. Pedestrian injuries correlate closely with crash occurrences, with most pedestrians involved in crashes sustaining some form of injury. Among these, 28.31% were severe (Type-A), 44.75% moderate (Type-B), and 27.63% minor (Type-C) injuries.
 
 **Map 8** highlights the areas with the highest density of pedestrian crashes with injuries, particularly in the University District, identifying University Avenue, Lincoln Avenue, and Bradley Avenue as key hotspots for pedestrian crashes. 
 
 #### Age and Gender Distribution of Pedestrians Involved in Crashes
-**Figures 25 and 26** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who represent the highest percentage of pedestrian crash involvement.
+**Figures 24 and 25** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who represent the highest percentage of pedestrian crash involvement.
 
 #### Pedestrians Actions at the Time of Crash
-**Figure 27** and **Table 25** summarize the actions of pedestrians just before being involved in crashes. Since 2019, the dataset has been enhanced with additional categories such as "Crossing (not at intersection) - no controls," "Crossing (not at intersection) - controls present," and "Crossing (at intersection) - no controls," allowing for more precise classifications. The analysis reveals that most pedestrians involved in crashes sustained injuries. A notable 21.41% of the pedestrians were crossing with the traffic signal at the time of the crash, which suggests that some drivers may not have yielded the right of way as required. Unfortunately, 23.28% of the recorded cases have an "unknown" prior action, which limits understanding of pedestrian behavior prior to crashes.
+**Figure 26** and **Table 20** summarize the actions of pedestrians just before being involved in crashes. Since 2019, the dataset has been enhanced with additional categories such as "Crossing (not at intersection) - no controls," "Crossing (not at intersection) - controls present," and "Crossing (at intersection) - no controls," allowing for more precise classifications. The analysis reveals that most pedestrians involved in crashes sustained injuries. A notable 21.41% of the pedestrians were crossing with the traffic signal at the time of the crash, which suggests that some drivers may not have yielded the right of way as required. Unfortunately, 23.28% of the recorded cases have an "unknown" prior action, which limits understanding of pedestrian behavior prior to crashes.
 
 
 ## Bicycle Crashes
-**Table 26** and **Figure 28** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were five bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
+**Table 21** and **Figure 27** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were five bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
 
 **Map 9** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.
 
 #### Age and Gender Distribution of Bicyclists Involved in Crashes
-**Figure 29** and **Table 27** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 27**, the age groups most frequently involved are ages 15 to 34. **Figure 29** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
+**Figure 28** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 28** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
 
 #### Bicyclist Actions at the Time of Crash
-**Figure 30** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
+**Figure 29** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
 
 
 ## Crashes by Facility Type
-This section categorizes crashes by the type of facility involved, breaking down the analysis into three main types: Interstate, Intersection, and Segment. The IDOT crash data is based on police-generated crash reports, which are sometimes inaccurate in location, so our analysis data has been reclassified based on the criteria below. **Figure 31** provides visual support for understanding the distribution and specifics of crashes by these facility types.
+This section categorizes crashes by the type of facility involved, breaking down the analysis into three main types: Interstate, Intersection, and Segment. The IDOT crash data is based on police-generated crash reports, which are sometimes inaccurate in location, so our analysis data has been reclassified based on the criteria below. **Figure 30** provides visual support for understanding the distribution and specifics of crashes by these facility types.
 
 * **Interstate Crashes**: These include all crashes that occurred within interstate boundaries.
 * **Intersection Crashes**: All crashes within a 75 feet radius of an intersection that are also considered intersection-related ('intersectionrelated' == 'Y') in the raw data.
 * **Segment Crashes**: All crashes within a fifty feet buffer on either side of the roadway, excluding intersection-related crashes (which could include crashes where 'intersectionrelated' == 'Y', but are not considered intersection crashes).
 
-**Table 28** and **Figure 32** detail the breakdown of collisions by facility type. Of all recorded crashes, 43.71% occurred at intersections, 38.70% at segments, and 13.40% on interstates, highlighting the relative frequencies of occurrence in these different settings.
+**Table 23** and **Figure 31** detail the breakdown of collisions by facility type. Of all recorded crashes, 43.71% occurred at intersections, 38.70% at segments, and 13.40% on interstates, highlighting the relative frequencies of occurrence in these different settings.
 
 **Map 10** illustrates the distribution of fatal crashes by roadway function, pinpointing high-incidence areas such as I-57, which saw the highest number of interstate crashes, and University Avenue, which had the highest count of intersection crashes. Intersection crashes represent 44% of the crashes occurring in the Champaign-Urbana MPA. Segment crashes showed a more even distribution across various locations.
 
 #### Intersection Crashes
-**Table 29** and **Figure 33** summarize intersection crashes within the MPA from 2014 to 2023. During this period, intersection-related fatal crashes totaled 30, constituting 0.26% of all crashes. Among these, 3.97% involved Type-A injuries, 12.27% involved Type-B injuries, 13.30% involved Type-C injuries, and 70.19% resulted in no injuries. As observed in the overall crash trends, intersection crashes decreased in 2020 during the COVID-19 pandemic but surged again afterward. **Map 11** delineates the severity of intersection crashes across the MPA.
+**Table 24** and **Figure 32** summarize intersection crashes within the MPA from 2014 to 2023. During this period, intersection-related fatal crashes totaled 30, constituting 0.26% of all crashes. Among these, 3.97% involved Type-A injuries, 12.27% involved Type-B injuries, 13.30% involved Type-C injuries, and 70.19% resulted in no injuries. As observed in the overall crash trends, intersection crashes decreased in 2020 during the COVID-19 pandemic but surged again afterward. **Map 11** delineates the severity of intersection crashes across the MPA.
 
 #### Segment Crashes
-**Table 30** and **Figure 34** detail crashes along roadway segments within the MPA from 2014 to 2023. There were 37 fatal crashes due to segment crashes, accounting for 0.36% of all crashes. In terms of injuries, 3.26% were Type-A, 8.97% Type-B, 8.24% Type-C, and 79.18% resulted in no injuries. Despite the slightly higher number of fatal crashes compared to intersection crashes, the total number of injuries is lower when compared to the number of injuries at intersections.  **Map 12** illustrates the severity distribution of segment crashes.
+**Table 25** and **Figure 33** detail crashes along roadway segments within the MPA from 2014 to 2023. There were 37 fatal crashes due to segment crashes, accounting for 0.36% of all crashes. In terms of injuries, 3.26% were Type-A, 8.97% Type-B, 8.24% Type-C, and 79.18% resulted in no injuries. Despite the slightly higher number of fatal crashes compared to intersection crashes, the total number of injuries is lower when compared to the number of injuries at intersections.  **Map 12** illustrates the severity distribution of segment crashes.
 
 ## Conclusions from the MPA Area Crash Analysis
 Over the past decade, the Champaign-Urbana Metropolitan Planning Area (MPA) has seen meaningful progress in reducing traffic crashes and injuries, reflecting the effectiveness of safety measures implemented across the region. However, detailed analysis of crash data from 2014 to 2023 highlights persistent challenges that require focused attention to further enhance road safety.
