@@ -4,7 +4,11 @@ draft: false
 menu: main
 weight: 20
 ---
-
+<style>
+ .usa-accordion__heading{
+   background-color: #4682B4;
+ }
+</style>
 
 # Crash Analysis for the Champaign-Urbana Metropolitan Planning Area (MPA)
 An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was developed for the decade spanning 2014 to 2023, drawing from comprehensive data provided by the Illinois Department of Transportation (IDOT). The analysis offers detailed insights into crash patterns.
@@ -185,12 +189,17 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-
-<rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
+ <rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
 table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
+
 
 #### Crash Frequency by Collision Type
 **Figure 12** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
