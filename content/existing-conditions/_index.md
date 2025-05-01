@@ -526,9 +526,29 @@ source="CUUATS"></rpc-table>
 #### Age and Gender Distribution of Bicyclists Involved in Crashes
 **Figure 28** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 28** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
 
+
+<rpc-chart url="Fig 28. Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023.csv"
+type="bar"
+colors="green,blue" 
+stacked="false"
+legend-position="top"
+legend="true"
+y-label="Number of Bicyclists"
+x-label="Age"
+tooltip-intersect="true"
+chart-title="Figure 28: Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
+
+
 #### Bicyclist Actions at the Time of Crash
 **Figure 29** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
 
+<rpc-chart url="Fig 29. Bicyclist Action at Time of Crash in the MPA, 2014-2023.csv"
+  chart-title="Figure 29: Bicyclist Action at Time of Crash in the MPA, 2014-2023"
+ type="doughnut"
+ colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
+  source="CUUATS"></rpc-chart>
 
 ## Crashes by Facility Type
 This section categorizes crashes by the type of facility involved, breaking down the analysis into three main types: Interstate, Intersection, and Segment. The IDOT crash data is based on police-generated crash reports, which are sometimes inaccurate in location, so our analysis data has been reclassified based on the criteria below. **Figure 30** provides visual support for understanding the distribution and specifics of crashes by these facility types.
@@ -536,6 +556,19 @@ This section categorizes crashes by the type of facility involved, breaking down
 * **Interstate Crashes**: These include all crashes that occurred within interstate boundaries.
 * **Intersection Crashes**: All crashes within a 75 feet radius of an intersection that are also considered intersection-related ('intersectionrelated' == 'Y') in the raw data.
 * **Segment Crashes**: All crashes within a fifty feet buffer on either side of the roadway, excluding intersection-related crashes (which could include crashes where 'intersectionrelated' == 'Y', but are not considered intersection crashes).
+
+<html>
+<body>
+
+#### Figure 68. Definition of Facility Types in MPA
+
+<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:450px;height:250px; >
+
+</body>
+</html>
+
+<br>
+
 
 **Table 23** and **Figure 31** detail the breakdown of collisions by facility type. Of all recorded crashes, 43.71% occurred at intersections, 38.70% at segments, and 13.40% on interstates, highlighting the relative frequencies of occurrence in these different settings.
 
