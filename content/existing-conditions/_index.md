@@ -572,13 +572,51 @@ This section categorizes crashes by the type of facility involved, breaking down
 
 **Table 23** and **Figure 31** detail the breakdown of collisions by facility type. Of all recorded crashes, 43.71% occurred at intersections, 38.70% at segments, and 13.40% on interstates, highlighting the relative frequencies of occurrence in these different settings.
 
+<rpc-table url="Table 23. Number of Crashes by Facility Type in MPA, 2014-2023.csv" 
+table-title="Table 23: Crashes by Facility Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+<rpc-chart url="Fig 31. Number of Crashes by Facility Type in MPA, 2014-2023.csv"
+  chart-title="Figure 31: Number of Crashes by Facility Type in MPA, 2014-2023"
+ type="doughnut"
+ colors="#3CB371, #4B0082, #9370DB"
+  source="CUUATS"></rpc-chart>
+
 **Map 10** illustrates the distribution of fatal crashes by roadway function, pinpointing high-incidence areas such as I-57, which saw the highest number of interstate crashes, and University Avenue, which had the highest count of intersection crashes. Intersection crashes represent 44% of the crashes occurring in the Champaign-Urbana MPA. Segment crashes showed a more even distribution across various locations.
 
 ### Intersection Crashes
 **Table 24** and **Figure 32** summarize intersection crashes within the MPA from 2014 to 2023. During this period, intersection-related fatal crashes totaled 30, constituting 0.26% of all crashes. Among these, 3.97% involved Type-A injuries, 12.27% involved Type-B injuries, 13.30% involved Type-C injuries, and 70.19% resulted in no injuries. As observed in the overall crash trends, intersection crashes decreased in 2020 during the COVID-19 pandemic but surged again afterward. **Map 11** delineates the severity of intersection crashes across the MPA.
 
+<rpc-table url="Table 24. Severity of Intersection Crashes in MPA, 2014-2023.csv" 
+table-title="Table 24: Severity of Intersection Crashes in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+ <rpc-chart url="Fig 32. Severity of Intersection Crashes in MPA, 2014-2023.csv"
+  chart-title="Figure 32: Severity of Intersection Crashes in MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of Crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
 ### Segment Crashes
 **Table 25** and **Figure 33** detail crashes along roadway segments within the MPA from 2014 to 2023. There were 37 fatal crashes due to segment crashes, accounting for 0.36% of all crashes. In terms of injuries, 3.26% were Type-A, 8.97% Type-B, 8.24% Type-C, and 79.18% resulted in no injuries. Despite the slightly higher number of fatal crashes compared to intersection crashes, the total number of injuries is lower when compared to the number of injuries at intersections.  **Map 12** illustrates the severity distribution of segment crashes.
+
+<rpc-table url="Table 25. Segment Crashes by Severity Type in MPA, 2014-2023.csv" 
+table-title="Table 25: Segment Crashes by Severity Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+ <rpc-chart url="Fig 33. Segment Crashes by Severity Type in MPA, 2014-2023.csv"
+  chart-title="Figure 33: Segment Crashes by Severity Type in MPA, 2014-2023"
+  x-label="Year"
+  y-label="Number of Crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
 
 ## Conclusions from the MPA Area Crash Analysis
 Over the past decade, the Champaign-Urbana Metropolitan Planning Area (MPA) has seen meaningful progress in reducing traffic crashes and injuries, reflecting the effectiveness of safety measures implemented across the region. However, detailed analysis of crash data from 2014 to 2023 highlights persistent challenges that require focused attention to further enhance road safety.
