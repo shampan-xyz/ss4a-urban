@@ -251,8 +251,7 @@ source="CUUATS"></rpc-table>
 #### Crash Severity by Collision Type
 **Figure 13** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
 
-<rpc-chart
-url="Fig 13. Severity Distribution of Crashes by Collison Type in MPA 2014-2023.csv"
+<rpc-chart url="Fig 13. Severity Distribution of Crashes by Collison Type in MPA 2014-2023.csv"
 type="bar"
 colors="#DC143C,#FFD700" 
 stacked="false"
@@ -361,8 +360,41 @@ source="CUUATS"></rpc-table>
 #### Crash Frequency by Driver Gender
 **Figure 18** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
 
+<rpc-chart url="Fig 18. Crash Frequency by Driver Age and Gender.csv"
+type="bar"
+colors="green,blue" 
+stacked="false"
+legend-position="top"
+legend="true"
+y-label="Number of Drivers in Crashes"
+tooltip-intersect="true"
+chart-title="Figure 18: Crash Frequency by Driver Age and Gender in MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
+
+
+<rpc-table url="Table 14. Drivers in Crashes by Gender in MPA 2014-2023.csv" 
+table-title="Table 14: Drivers in Crashes by Gender in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 #### Crash Frequency by Driver Action
 **Figure 19** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
+
+<rpc-chart url="Fig 19. Crash Frequency by Driver Action.csv"
+  chart-title="Figure 19: Crash Frequency by Driver Action in MPA, 2014-2023"
+ type="doughnut"
+ colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
+  source="CUUATS"></rpc-chart>
+
+
+<rpc-table url="Table 15. Drivers in Crashes by Gender in MPA 2014-2023.csv" 
+table-title="Table 15. Crashes by Driver Action in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 
 ## Driver Condition
 Driver condition is a crucial factor in crash analysis, offering insights into how impaired driving behaviors impact road safety. Since 2019, the dataset has included a detailed classification with a new category, “Alcohol and Drug Impaired.” This section assesses crashes involving driver conditions from 2014 to 2023, comparing impaired drivers (categories “Alcohol Impaired,” “Drug Impaired,” “Had Been Drinking,” and “Alcohol and Drug Impaired”) against non-impaired drivers (all the categories except impaired drivers).
@@ -370,19 +402,92 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 #### Crash Frequency by Driver Condition
 **Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
 
+<rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
+  chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
+ type="doughnut"
+ colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
+  source="CUUATS"></rpc-chart>
+
+<rpc-table url="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA 2014-2023.csv" 
+table-title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+<rpc-table url="Table 17. Overview of Crashes by Driver Condition in MPA 2014-2023.csv" 
+table-title="Table 17: Overview of Crashes by Driver Condition in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 #### Fatal Crashes by Driver Condition
 **Table 18** details fatal crashes categorized by driver condition. Fatal crashes significantly feature fewer drivers in normal conditions and a more than doubled proportion of alcohol or drug-influenced drivers compared to overall crashes. Notably, the number of drivers impaired by alcohol and drugs involved in fatal crashes (4.03% and 15.32%, respectively) underscores the severe impact of impairment on crash outcomes. 
+
+<rpc-table url="Table 18. Fatal Crashes by Driver Condition in MPA 2014-2023.csv" 
+table-title="Table 18. Fatal Crashes by Driver Condition in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
 
 #### Temporal Trends for Impaired Driver Crashes
 **Figures 21 and 22** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
 
+ <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
+  chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
+  x-label="Day of Week"
+  y-label="Number of crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+ <rpc-chart url="Fig 22. Time of Day Impaired Crashes.csv"
+  chart-title="Figure 22: Impaired Driver Crashes by Time of Day in MPA, 2014-2023"
+  x-label="Time of Day"
+  y-label="Number of crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
 ## Pedestrian Crashes
 **Table 19** and **Figure 23** provide a summary of crashes involving pedestrians within the Champaign-Urbana MPA from 2014 to 2023. During this period, there were 17 pedestrian fatalities. Note that pedestrian crashes may include persons using other transportation modes who might also have injuries. Similar to overall crash trends, pedestrian crashes declined in 2020 during the COVID-19 pandemic but have risen again subsequently. Pedestrian injuries correlate closely with crash occurrences, with most pedestrians involved in crashes sustaining some form of injury. Among these, 28.31% were severe (Type-A), 44.75% moderate (Type-B), and 27.63% minor (Type-C) injuries.
+
+
+<rpc-table url="Table 19. Overview of Pedestrian Crashes, Fatalities, and Injuries in MPA 2014-2023.csv" 
+table-title="Table 19: Overview of Pedestrian Crashes, Fatalities, and Injuries in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
+
+ <rpc-chart url="Fig 23. Total Crashes Involving Pedestrians in MPA, 2014-2023.csv"
+  chart-title="Figure 23: Total Crashes Involving Pedestrians in MPA, 2014-2023"
+  x-label="Year"
+  y-label="Total Crashes Involving Pedestrians"
+  type="line" 
+  source="CUUATS"></rpc-chart>
 
 **Map 8** highlights the areas with the highest density of pedestrian crashes with injuries, particularly in the University District, identifying University Avenue, Lincoln Avenue, and Bradley Avenue as key hotspots for pedestrian crashes. 
 
 #### Age and Gender Distribution of Pedestrians Involved in Crashes
 **Figures 24 and 25** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who represent the highest percentage of pedestrian crash involvement.
+
+ <rpc-chart url="Fig 24. Pedestrian Crashes by Age and Year in the MPA, 2014-2023.csv"
+  chart-title="Figure 24: Pedestrian Crashes by Age and Year in the MPA, 2014-2023"
+  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A"
+  x-label="Age"
+  y-label="Number of Pedestrians in Crashes"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+<rpc-chart url="Fig 25. Pedestrian Crashes by Gender and Year in the MPA, 2014-2023.csv"
+type="bar"
+colors="green,blue" 
+stacked="false"
+legend-position="top"
+legend="true"
+y-label="Number of Pedestrians"
+tooltip-intersect="true"
+chart-title="Figure 25: Pedestrian Crashes by Gender and Year in the MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
 
 #### Pedestrians Actions at the Time of Crash
 **Figure 26** and **Table 20** summarize the actions of pedestrians just before being involved in crashes. Since 2019, the dataset has been enhanced with additional categories such as "Crossing (not at intersection) - no controls," "Crossing (not at intersection) - controls present," and "Crossing (at intersection) - no controls," allowing for more precise classifications. The analysis reveals that most pedestrians involved in crashes sustained injuries. A notable 21.41% of the pedestrians were crossing with the traffic signal at the time of the crash, which suggests that some drivers may not have yielded the right of way as required. Unfortunately, 23.28% of the recorded cases have an "unknown" prior action, which limits understanding of pedestrian behavior prior to crashes.
