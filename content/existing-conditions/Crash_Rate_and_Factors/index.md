@@ -3,6 +3,7 @@ title: "Crash Rate and Factors"
 draft: false
 weight: 10
 ---
+
 ## Crash Rate
 Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Champaign-Urbana MPA provides critical insights into the frequency and distribution of crashes, offering a more detailed measure of roadway safety beyond mere crash counts.
 

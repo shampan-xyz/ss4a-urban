@@ -1,5 +1,4 @@
-﻿Driver Condition,Year,,,,,,,,,,Total Driver Conditions When Crash Occurred,Percentage of Driver Conditions
-,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,,
+﻿Driver Condition,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,Total Driver Conditions When Crash Occurred,Percentage of Driver Conditions
 Normal,"4,062","4,150","4,739","4,607","4,678","4,322","2,990","3,571","3,839","3,765","40,723",87.17%
 Unknown,355,319,381,342,346,364,404,491,416,362,"3,780",8.09%
 Alcohol Impaired,94,108,73,72,71,76,75,74,79,86,808,1.73%
