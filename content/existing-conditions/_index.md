@@ -1,5 +1,5 @@
 ---
-title: Existing Conditions
+title: Crash Analysis for the Champaign-Urbana Metropolitan Planning Area (MPA)
 draft: false
 menu: main
 weight: 20
@@ -11,8 +11,6 @@ weight: 20
 </style>
 
 
-
-# Crash Analysis for the Champaign-Urbana Metropolitan Planning Area (MPA)
 An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was developed for the decade spanning 2014 to 2023, drawing from comprehensive data provided by the Illinois Department of Transportation (IDOT). The analysis offers detailed insights into crash patterns.
 
 Crashes and injuries were primarily concentrated along major corridors and in high-traffic intersections, which experience higher volumes of traffic and complex roadway conditions. **Map 1** illustrates the boundaries of the Champaign-Urbana MPA used in the analysis, providing spatial context for the trends and findings presented. The analysis explored such topics as crash severity, weather and lighting conditions, and roadway facility types, identifying opportunities for improving transportation safety in the MPA.
@@ -33,25 +31,7 @@ Crash severity is categorized into four types: Fatality, Injury A (incapacitatin
 
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
 
- 
-<h3>
-  <button id="table-header-1"
-          aria-expanded="false"
-          aria-controls="table-panel-1"
-          data-table-header>
-   Table 1: Summary of Crashes, Injuries, and Fatalities in MPA, 2014-2023
-    <svg aria-hidden="true">Arrow-drop</svg>
-  </button>
-</h3>
-<section id="table-panel-1"
-          aria-labelledby="table-header-1"
-          hidden>
-  <p><rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
-table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table></p>
-</section>
+
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
