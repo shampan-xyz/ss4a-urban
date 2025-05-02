@@ -34,6 +34,26 @@ Crash severity is categorized into four types: Fatality, Injury A (incapacitatin
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
 
  
+<h3>
+  <button id="table-header-1"
+          aria-expanded="false"
+          aria-controls="table-panel-1"
+          data-table-header>
+   Table 1: Summary of Crashes, Injuries, and Fatalities in MPA, 2014-2023
+    <svg aria-hidden="true">Arrow-drop</svg>
+  </button>
+</h3>
+<section id="table-panel-1"
+          aria-labelledby="table-header-1"
+          hidden>
+  <p><rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
+table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table></p>
+</section>
+
+
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"%}}
  <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
