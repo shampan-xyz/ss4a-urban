@@ -77,7 +77,7 @@ source="CUUATS"></rpc-table>
 Driver condition is a crucial factor in crash analysis, offering insights into how impaired driving behaviors impact road safety. Since 2019, the dataset has included a detailed classification with a new category, “Alcohol and Drug Impaired.” This section assesses crashes involving driver conditions from 2014 to 2023, comparing impaired drivers (categories “Alcohol Impaired,” “Drug Impaired,” “Had Been Drinking,” and “Alcohol and Drug Impaired”) against non-impaired drivers (all the categories except impaired drivers).
 
 ### Crash Frequency by Driver Condition
-**Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
+**Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition**, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
 
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
   chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
