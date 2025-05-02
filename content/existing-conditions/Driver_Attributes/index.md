@@ -8,7 +8,7 @@ weight: 20
    background-color: #4682B4;
  }
 
- .button { background-color: #808080; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
+ .button { background-color: #2F4F4F; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
 ## Driver Attributes
@@ -123,4 +123,4 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-<a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT:  Pedestrian Crashes</a>
+<a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Pedestrian Crashes</a>
