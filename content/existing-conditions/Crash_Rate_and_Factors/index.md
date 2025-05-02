@@ -3,6 +3,13 @@ title: "Crash Rate and Factors"
 draft: false
 weight: 10
 ---
+<style>
+ .usa-accordion__heading{
+   background-color: #4682B4;
+ }
+
+ .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
+</style>
 
 ## Crash Rate
 Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Champaign-Urbana MPA provides critical insights into the frequency and distribution of crashes, offering a more detailed measure of roadway safety beyond mere crash counts.
@@ -197,3 +204,5 @@ switch="false"
 source="CUUATS"></rpc-table> 
   {{%/accordion-content%}}
   {{</accordion>}}
+
+  <a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Driver Attributes</a>
