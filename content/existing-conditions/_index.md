@@ -144,54 +144,6 @@ source="CUUATS"></rpc-table>
 
 
 
-## Bicycle Crashes
-**Table 21** and **Figure 27** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
-
-<rpc-table url="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv" 
-table-title="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table> 
-
-
- <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
-  chart-title="Figure 27: Total Crashes Involving Bicyclists in MPA, 2014-2023"
-  x-label="Age"
-  y-label="Number of Pedestrians in Crashes"
-  type="line" 
-  source="CUUATS"></rpc-chart>
-
-**Map 9** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.
-
-### Age and Gender Distribution of Bicyclists Involved in Crashes
-**Figure 28** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 28** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
-
-
-<rpc-chart url="Fig 28. Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023.csv"
-type="bar"
-colors="green,blue" 
-stacked="false"
-legend-position="top"
-legend="true"
-y-label="Number of Bicyclists"
-x-label="Age"
-tooltip-intersect="true"
-chart-title="Figure 28: Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023"
-source="CUUATS">
-</rpc-chart> 
-
-
-### Bicyclist Actions at the Time of Crash
-**Figure 29** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
-
-<rpc-chart url="Fig 29. Bicyclist Action at Time of Crash in the MPA, 2014-2023.csv"
-  chart-title="Figure 29: Bicyclist Action at Time of Crash in the MPA, 2014-2023"
- type="doughnut"
- colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
-  source="CUUATS"></rpc-chart>
-
-
-
 
 <a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Crash Rates and Factors</a>
 

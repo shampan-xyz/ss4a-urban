@@ -3,6 +3,13 @@ title: "Crashes by Facility Type"
 draft: false
 weight: 35
 ---
+<style>
+ .usa-accordion__heading{
+   background-color: #4682B4;
+ }
+
+ .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
+</style>
 
 ## Crashes by Facility Type
 This section categorizes crashes by the type of facility involved, breaking down the analysis into three main types: Interstate, Intersection, and Segment. The IDOT crash data is based on police-generated crash reports, which are sometimes inaccurate in location, so our analysis data has been reclassified based on the criteria below. **Figure 30** provides visual support for understanding the distribution and specifics of crashes by these facility types.
@@ -71,3 +78,5 @@ source="CUUATS"></rpc-table>
   y-label="Number of Crashes"
   type="line" 
   source="CUUATS"></rpc-chart>
+
+  <a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Conclusion</a>
