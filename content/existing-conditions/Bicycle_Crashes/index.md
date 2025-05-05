@@ -48,6 +48,12 @@ chart-title="Figure 28: Number of Bicyclists Involved in Crashes by Gender in th
 source="CUUATS">
 </rpc-chart> 
 
+<rpc-table url="Table 22. Crash Types for Impaired Drivers in MPA 2014-2023.csv" 
+table-title="Table 22: Crash Types for Impaired Drivers in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
+
 
 ### Bicyclist Actions at the Time of Crash
 **Figure 29** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
@@ -58,4 +64,4 @@ source="CUUATS">
  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
   source="CUUATS"></rpc-chart>
 
-  <a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Crashes by Facility Type</a>
+  <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/crashes_by_facility_type/" class="button">NEXT: Crashes by Facility Type</a>

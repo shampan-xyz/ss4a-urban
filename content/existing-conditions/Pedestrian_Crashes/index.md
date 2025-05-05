@@ -72,4 +72,4 @@ text-alignment="1,l"
 switch="false" 
 source="CUUATS"></rpc-table> 
 
-<a href="\ss4a-urban\content\existing-conditions\Crash_Rate_and_Factors" class="button">NEXT: Bicycle Crashes</a>
+<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/bicycle_crashes/" class="button">NEXT: Bicycle Crashes</a>
