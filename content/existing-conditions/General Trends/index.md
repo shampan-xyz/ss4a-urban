@@ -1,7 +1,7 @@
 ---
 title: "General Trends"
 draft: false
-weight: 15
+weight: 10
 ---
 <style>
  .usa-accordion__heading{
