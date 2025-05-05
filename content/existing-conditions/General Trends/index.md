@@ -11,7 +11,6 @@ weight: 10
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-## General Trends
 Crash severity is categorized into four types: Fatality, Injury A (incapacitating injuries), Injury B (non-incapacitating injuries), and Injury C (reported/not evident injuries). This categorization has provided a structured framework for analyzing crash trends and directing safety measures more effectively based on injury severity.
 
 As shown in **Table 1**, there have been substantial improvements in overall safety for the Champaign-Urbana MPA. This period has experienced significant reductions in crashes, injuries, and fatalities, especially when comparing the five-year averages of 2014–2018 with those of 2019–2023. 
