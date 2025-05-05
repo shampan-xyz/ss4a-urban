@@ -11,8 +11,6 @@ weight: 25
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-
-## Pedestrian Crashes
 **Table 19** and **Figure 23** provide a summary of crashes involving pedestrians within the Champaign-Urbana MPA from 2014 to 2023. During this period, there were 17 pedestrian fatalities. Note that pedestrian crashes may include persons using other transportation modes who might also have injuries. Similar to overall crash trends, pedestrian crashes declined in 2020 during the COVID-19 pandemic but have risen again subsequently. Pedestrian injuries correlate closely with crash occurrences, with most pedestrians involved in crashes sustaining some form of injury. Among these, 28.31% were severe (Type-A), 44.75% moderate (Type-B), and 27.63% minor (Type-C) injuries.
 
 

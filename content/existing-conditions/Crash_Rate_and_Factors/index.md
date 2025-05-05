@@ -11,7 +11,6 @@ weight: 15
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-## Crash Rate
 Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Champaign-Urbana MPA provides critical insights into the frequency and distribution of crashes, offering a more detailed measure of roadway safety beyond mere crash counts.
 
 From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** and **Figure 7** detail the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.

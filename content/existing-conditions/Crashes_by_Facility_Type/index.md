@@ -11,7 +11,6 @@ weight: 35
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-## Crashes by Facility Type
 This section categorizes crashes by the type of facility involved, breaking down the analysis into three main types: Interstate, Intersection, and Segment. The IDOT crash data is based on police-generated crash reports, which are sometimes inaccurate in location, so our analysis data has been reclassified based on the criteria below. **Figure 30** provides visual support for understanding the distribution and specifics of crashes by these facility types.
 
 * **Interstate Crashes**: These include all crashes that occurred within interstate boundaries.

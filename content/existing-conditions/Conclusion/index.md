@@ -4,8 +4,6 @@ draft: false
 weight: 40
 ---
 
-
-## Conclusions from the MPA Area Crash Analysis
 Over the past decade, the Champaign-Urbana Metropolitan Planning Area (MPA) has seen meaningful progress in reducing traffic crashes and injuries, reflecting the effectiveness of safety measures implemented across the region. However, detailed analysis of crash data from 2014 to 2023 highlights persistent challenges that require focused attention to further enhance road safety.
 
 The report underscores specific patterns in driver attributes, noting that younger drivers, particularly those between 25 and 29 years old, are more frequently involved in crashes. This demographic, along with the findings on impaired driving, where incidents are fewer but the consequences more severe, points to the critical need for robust educational campaigns and strict enforcement of driving under the influence laws. These efforts can significantly mitigate risks and reduce the incidence of severe outcomes associated with impaired driving.

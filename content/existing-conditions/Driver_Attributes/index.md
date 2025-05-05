@@ -11,7 +11,6 @@ weight: 20
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-## Driver Attributes
 Driver attributes play a crucial role in understanding crash trends and pinpointing opportunities for targeted safety interventions. This section explores the involvement of different driver age groups and gender distributions in crashes within the Champaign-Urbana MPA from 2014 to 2023.
 
 ### Crash Frequency by Driver Age

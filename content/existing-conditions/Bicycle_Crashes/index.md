@@ -11,8 +11,6 @@ weight: 28
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-
-## Bicycle Crashes
 **Table 21** and **Figure 27** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
 
 <rpc-table url="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv" 
