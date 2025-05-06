@@ -101,6 +101,9 @@ source="CUUATS"></rpc-table>
   {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
   <p> no table here </p>
   {{%/accordion-content%}}
+  {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
+  <p> no table here </p>
+  {{%/accordion-content%}}
   {{</accordion>}}
 
 <!-- This is a test -->
