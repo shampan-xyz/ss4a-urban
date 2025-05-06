@@ -97,6 +97,11 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
+{{<accordion border="true" multiselect="false" aria-hidden="true" level="3">}}
+  {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
+  <p> no table here </p>
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 <!-- This is a test -->
 <div class="usa-accordion">
