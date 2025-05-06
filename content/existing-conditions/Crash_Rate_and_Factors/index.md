@@ -98,6 +98,30 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 
+<!-- This is a test -->
+<div class="usa-accordion">
+  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel1">
+    Panel 1
+  </button>
+  <div id="panel1" class="usa-accordion__content" hidden>
+    Content for Panel 1
+  </div>
+
+  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel2">
+    Panel 2
+  </button>
+  <div id="panel2" class="usa-accordion__content" hidden>
+    Content for Panel 2
+  </div>
+
+  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel3">
+    Panel 3
+  </button>
+  <div id="panel3" class="usa-accordion__content" hidden>
+    Content for Panel 3
+  </div>
+</div>
+
 
 ### 3] Collision Type
 **Figure 12** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
