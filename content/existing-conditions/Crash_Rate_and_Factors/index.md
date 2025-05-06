@@ -97,43 +97,6 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
-{{<accordion border="true" multiselect="false" aria-hidden="true" level="3">}}
-  {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
-  <p> no table here </p>
-  {{%/accordion-content%}}
-  {{%accordion-content title="Table 7: Crashes by Time of the Day in MPA, 2014-2023"%}}
-  <p> no table here </p>
-  {{%/accordion-content%}}
-  {{</accordion>}}
-
-<!-- This is a test -->
-<div class="usa-accordion">
-  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel1">
-    Panel 1
-  </button>
-  <div id="panel1" class="usa-accordion__content" hidden>
-    <rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
-table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table> 
-  </div>
-
-  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel2">
-    Panel 2
-  </button>
-  <div id="panel2" class="usa-accordion__content" hidden>
-    Content for Panel 2
-  </div>
-
-  <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel3">
-    Panel 3
-  </button>
-  <div id="panel3" class="usa-accordion__content" hidden>
-    Content for Panel 3
-  </div>
-</div>
-
 
 ### 3] Collision Type
 **Figure 12** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
