@@ -93,11 +93,22 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 ### Crash Frequency by Driver Condition
 **Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition**, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
 
+
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
-  chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
- type="doughnut"
- colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
-  source="CUUATS"></rpc-chart>
+type="bar"
+stacked="false"
+legend-position="top"
+legend="true"
+x-label="Driver Condition"
+y-label="Percentage of Crashes"
+tooltip-intersect="true"
+chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
+
+<b>*Impaired drivers include Alcohol Impaired, Drug Impaired, Had Been Drinking, Alcohol & Drug Impaired.</b>
+
+<b>**Unimpaired Drivers include Normal, Emotional (Depressed, Angry, Disturbed), Fatigued/Asleep, Illness/Fainted, Removed by EMS, and Medicated.</b>
 
 <rpc-table url="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA 2014-2023.csv" 
 table-title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" 

@@ -22,6 +22,7 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
   chart-title="Figure 27: Total Crashes Involving Bicyclists in MPA, 2014-2023"
+  colors= "#00008B"
   x-label="Age"
   y-label="Number of Pedestrians in Crashes"
   type="line" 

@@ -23,6 +23,7 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 23. Total Crashes Involving Pedestrians in MPA, 2014-2023.csv"
   chart-title="Figure 23: Total Crashes Involving Pedestrians in MPA, 2014-2023"
+  colors= "#00008B"
   x-label="Year"
   y-label="Total Crashes Involving Pedestrians"
   y-min="0"
@@ -37,7 +38,6 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 24. Pedestrian Crashes by Age and Year in the MPA, 2014-2023.csv"
   chart-title="Figure 24: Pedestrian Crashes by Age and Year in the MPA, 2014-2023"
-  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A"
   x-label="Age"
   y-label="Number of Pedestrians in Crashes"
   type="line" 
@@ -58,16 +58,26 @@ source="CUUATS">
 ### Pedestrians Actions at the Time of Crash
 **Figure 26** and **Table 20** summarize the actions of pedestrians just before being involved in crashes. Since 2019, the dataset has been enhanced with additional categories such as "Crossing (not at intersection) - no controls," "Crossing (not at intersection) - controls present," and "Crossing (at intersection) - no controls," allowing for more precise classifications. The analysis reveals that most pedestrians involved in crashes sustained injuries. A notable 21.41% of the pedestrians were crossing with the traffic signal at the time of the crash, which suggests that some drivers may not have yielded the right of way as required. Unfortunately, 23.28% of the recorded cases have an "unknown" prior action, which limits understanding of pedestrian behavior prior to crashes.
 
+
 <rpc-chart url="Fig 26. Pedestrian Action at Time of Crash in the MPA, 2014-2023.csv"
-  chart-title="Figure 26: Pedestrian Action at Time of Crash in the MPA, 2014-2023"
- type="doughnut"
- colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
-  source="CUUATS"></rpc-chart>
+colors= "#FFD700"
+type="bar"
+stacked="false"
+legend-position="top"
+legend="true"
+x-label="Pedestrian Action"
+y-label="Percentage of Crashes"
+tooltip-intersect="true"
+chart-title="Figure 26: Pedestrian Action at Time of Crash in the MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
 
 <rpc-table url="Table 20. Pedestrian Actions at the Time of Crash in MPA, 2014-2023.csv" 
 table-title="Table 20: Pedestrian Actions at the Time of Crash in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+
+
 
 <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/bicycle_crashes/" class="button">NEXT: Bicycle Crashes</a>
