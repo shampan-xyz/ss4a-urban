@@ -16,11 +16,19 @@ Driver attributes play a crucial role in understanding crash trends and pinpoint
 ### Crash Frequency by Driver Age
 **Figure 17** and **Table 13** detail the frequency of crashes by driver age, highlighting that younger drivers, particularly those aged 20–24, are the most frequently involved in crashes, representing 17.07% of all incidents. This trend suggests a higher risk profile for younger drivers in this age group.
 
-<rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
-  chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
- type="doughnut"
-  colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
-  source="CUUATS"></rpc-chart>
+
+<rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv"
+type="bar"
+stacked="false"
+legend-position="top"
+legend="true"
+x-label="Driver Age"
+y-label="Number of Drivers"
+tooltip-intersect="true"
+chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
+
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023"%}}
@@ -58,11 +66,18 @@ source="CUUATS"></rpc-table>
 ### Crash Frequency by Driver Action
 **Figure 19** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
 
+
 <rpc-chart url="Fig 19. Crash Frequency by Driver Action.csv"
-  chart-title="Figure 19: Crash Frequency by Driver Action in MPA, 2014-2023"
- type="doughnut"
- colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00"
-  source="CUUATS"></rpc-chart>
+type="bar"
+stacked="false"
+legend-position="top"
+legend="true"
+x-label="Driver Action"
+y-label="Percentage of Crashes"
+tooltip-intersect="true"
+chart-title="Figure 19: Crash Frequency by Driver Action in MPA, 2014-2023"
+source="CUUATS">
+</rpc-chart> 
 
 
 <rpc-table url="Table 15. Drivers in Crashes by Gender in MPA 2014-2023.csv" 

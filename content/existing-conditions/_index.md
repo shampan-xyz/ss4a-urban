@@ -5,8 +5,6 @@ menu: main
 weight: 20
 ---
 
-
-
 An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was developed for the decade spanning 2014 to 2023, drawing from comprehensive data provided by the Illinois Department of Transportation (IDOT). The analysis offers detailed insights into crash patterns.
 
 Crashes and injuries were primarily concentrated along major corridors and in high-traffic intersections, which experience higher volumes of traffic and complex roadway conditions. **Map 1** illustrates the boundaries of the Champaign-Urbana MPA used in the analysis, providing spatial context for the trends and findings presented. The analysis explored such topics as crash severity, weather and lighting conditions, and roadway facility types, identifying opportunities for improving transportation safety in the MPA.

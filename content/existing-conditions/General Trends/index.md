@@ -31,6 +31,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 
 <rpc-chart url="Fig 1. Number of Crashes by Severity Type in the MPA 2014-2023.csv"
   chart-title="Figure 1: Number of Crashes by Severity Type in the MPA, 2014-2023"
+  colors= "#C41E3A, #FFD700, #9ACD32, #1E90FF"
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
@@ -38,6 +39,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 
   <rpc-chart url="Fig 2. Number of Crashes in the MPA 2014-2023.csv"
   chart-title="Figure 2: Number of Crashes in the MPA, 2014-2023"
+  colors= "#00008B"
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
@@ -52,6 +54,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 
   <rpc-chart url="Fig 4. Number of Injury Crashes in the MPA 2014-2023.csv"
   chart-title="Figure 4: Number of Injury Crashes in the MPA, 2014-2023"
+  colors= "#FFC000"
   x-label="Year"
   y-label="Number of injury crashes"
   type="line" 
@@ -76,7 +79,7 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
- <rpc-chart url="Table 2.No total.csv"
+ <rpc-chart url="Fig 5. Fatal Crashes in MPA, 2014-2023.csv"
   chart-title="Figure 5: Fatal Crashes in the MPA, 2014-2023"
   x-label="Year"
   y-label="Number of fatal crashes"
@@ -113,6 +116,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Table 4. Severe Injury Crashes no total.csv" 
   chart-title="Figure 6: Severe Injury Crashes in the MPA, 2014-2023"
+  colors= "#FFD700"
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
