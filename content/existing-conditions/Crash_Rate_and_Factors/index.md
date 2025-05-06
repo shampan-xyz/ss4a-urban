@@ -112,7 +112,11 @@ source="CUUATS"></rpc-table>
     Panel 1
   </button>
   <div id="panel1" class="usa-accordion__content" hidden>
-    Content for Panel 1
+    <rpc-table url="Table 7. Crashes by Time of the Day in MPA 2014-2023.csv" 
+table-title="Table 7: Crashes by Time of the Day in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table> 
   </div>
 
   <button class="usa-accordion__button" aria-expanded="false" aria-controls="panel2">
