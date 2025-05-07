@@ -2,7 +2,7 @@
 image: registry.gitlab.com/ccrpc/plandocument/hugo
 
 variables:
-  theme_version: "0.1.20"
+  theme_version: "0.1.21"
 
 test:
   script:
