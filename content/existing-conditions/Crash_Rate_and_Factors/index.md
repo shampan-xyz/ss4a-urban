@@ -30,6 +30,8 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   colors= "#00008B"
   x-label="Year"
   y-label="Crashes per 100M VMT"
+   y-min="0"
+  y-max="260"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -40,6 +42,8 @@ An analysis of specific categories, such as fatal and serious injury crash rates
   chart-title="Figure 8: Fatalities per 100 Million VMT in the MPA, 2014-2023"
   x-label="Year"
   y-label="Fatalities per 100M VMT"
+   y-min="0"
+  y-max="1.2"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -48,6 +52,8 @@ An analysis of specific categories, such as fatal and serious injury crash rates
   colors= "#F08000"
   x-label="Year"
   y-label="Severe Injuries per 100M VMT"
+   y-min="0"
+  y-max="14"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -62,6 +68,8 @@ Understanding the factors contributing to crashes is essential for identifying p
   chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
   x-label="Day of Week"
   y-label="Number of Crashes"
+   y-min="0"
+  y-max="600"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -104,10 +112,10 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 12. Crashes by Collision Type in MPA 2014-2023.csv"
 type="bar"
-colors="#3CB371, #4B0082, #9370DB, #FFD700, #FFA500, #DC143C, #EE82EE, #6B8E23, #1E90FF, #A52A2A, #20B2AA, #FF69B4, #8FBC8B, #B0E0E6, #A9A9A9, #98FB98, #F08080, #FFFF00" 
+colors="#00008B" 
 stacked="false"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Collision Type"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
@@ -131,7 +139,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 13. Severity Distribution of Crashes by Collison Type in MPA 2014-2023.csv"
 type="bar"
-colors="#DC143C,#FFD700" 
+colors="#DC143C,#FFBF00" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -160,10 +168,10 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 14. Percentage Distribution of Crashes by Weather Condition.csv"
 type="bar"
-colors="#00BFFF, #AFEEEE, #DCDCDC, #B0C4DE, #C0C0C0, #696969, #2F4F4F, #4682B4, #008B8B, #4169E1, #DCDCDC" 
+colors="#00008B" 
 stacked="false"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Weather Condition"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"

@@ -23,11 +23,12 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 23. Total Crashes Involving Pedestrians in MPA, 2014-2023.csv"
   chart-title="Figure 23: Total Crashes Involving Pedestrians in MPA, 2014-2023"
+  legend="false"
   colors= "#00008B"
   x-label="Year"
   y-label="Total Crashes Involving Pedestrians"
   y-min="0"
-  y-max="55"
+  y-max="60"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -45,7 +46,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 25. Pedestrian Crashes by Gender and Year in the MPA, 2014-2023.csv"
 type="bar"
-colors="green,blue" 
+colors="#7B68EE,blue" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -60,11 +61,11 @@ source="CUUATS">
 
 
 <rpc-chart url="Fig 26. Pedestrian Action at Time of Crash in the MPA, 2014-2023.csv"
-colors= "#FFD700"
+colors= "#00008B"
 type="bar"
 stacked="false"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Pedestrian Action"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
