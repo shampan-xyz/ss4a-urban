@@ -84,7 +84,7 @@ source="CUUATS">
 </rpc-chart> 
 
 
-<rpc-table url="Table 15. Drivers in Crashes by Gender in MPA 2014-2023.csv" 
+<rpc-table url="Table 15. Crashes by Driver Action in MPA 2014-2023.csv" 
 table-title="Table 15. Crashes by Driver Action in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
@@ -103,7 +103,7 @@ type="bar"
 stacked="false"
 color= "#00008B"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Driver Condition"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"

@@ -17,12 +17,14 @@ This section categorizes crashes by the type of facility involved, breaking down
 * **Intersection Crashes**: All crashes within a 75 feet radius of an intersection that are also considered intersection-related ('intersectionrelated' == 'Y') in the raw data.
 * **Segment Crashes**: All crashes within a fifty feet buffer on either side of the roadway, excluding intersection-related crashes (which could include crashes where 'intersectionrelated' == 'Y', but are not considered intersection crashes).
 
+<br>
+
 <html>
 <body>
 
 #### Figure 30. Definition of Facility Types in MPA
 
-<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:50%;height:25%;">
+<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes.">
 
 </body>
 </html>
