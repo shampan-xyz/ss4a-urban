@@ -4,6 +4,13 @@ draft: false
 bannerHeading: "Champaign-Urbana Urban Area Safety Plan"
 ---
 
+
+<img src="Urban_ReducedSize.png" 
+style= "position: relative;
+          display: block; margin: 0 auto; z-index: 1;"
+alt="Logo for Champaign County Urban Area Safety Plan. It shows a pedestrian using a crosswalk to cross the street. A yellow bus is stopped to the right of the crosswalk, while a red car is stopped to the left. In the distance, there are townshouses and trees. A bike rake is located in front of the townhouse to the left."
+attr="CUUATS">
+
 # Welcome to the Urban Area Safety Plan!
 
 The Champaign-Urbana Urban Area Safety Plan was developed by staff from the Champaign-Urbana Urban Area Transportation Study (CUUATS), a program of CCRPC. It aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area, the region within the Champaign-Urbana Metropolitan Planning Area (MPA) boundary. The Urban Area Safety Plan presents an analysis of crash trends, identifies emphasis areas, and outlines specific strategies for each. This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section drop-down tabs at the top of the page.
@@ -19,6 +26,12 @@ ___
 **Project Timeline:** January 2025 - June 2029
 
 **Project Funding:** Safe Streets For All (SS4A)
+
+<br>
+
+___
+
+<br>
 
 **Project Safety Committee:**
 - Illinois Department of Transportation 
