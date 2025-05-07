@@ -22,7 +22,7 @@ This section categorizes crashes by the type of facility involved, breaking down
 
 #### Figure 30. Definition of Facility Types in MPA
 
-<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:450px;height:250px;">
+<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:100%;height:100%;">
 
 </body>
 </html>
@@ -41,7 +41,7 @@ source="CUUATS"></rpc-table>
 <rpc-chart url="Fig 31. Number of Crashes by Facility Type in MPA, 2014-2023.csv"
   chart-title="Figure 31: Number of Crashes by Facility Type in MPA, 2014-2023"
  type="doughnut"
- colors="#3CB371, #4B0082, #9370DB"
+ colors="#1E90FF, #4B0082, #9370DB"
   source="CUUATS"></rpc-chart>
 
 **Map 10** illustrates the distribution of fatal crashes by roadway function, pinpointing high-incidence areas such as I-57, which saw the highest number of interstate crashes, and University Avenue, which had the highest count of intersection crashes. Intersection crashes represent 44% of the crashes occurring in the Champaign-Urbana MPA. Segment crashes showed a more even distribution across various locations.
@@ -57,6 +57,7 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 32. Severity of Intersection Crashes in MPA, 2014-2023.csv"
   chart-title="Figure 32: Severity of Intersection Crashes in MPA, 2014-2023"
+  colors= "#C41E3A, #FFBF00, #9ACD32, #1E90FF"
   x-label="Year"
   y-label="Number of Crashes"
   type="line" 
@@ -73,6 +74,7 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 33. Segment Crashes by Severity Type in MPA, 2014-2023.csv"
   chart-title="Figure 33: Segment Crashes by Severity Type in MPA, 2014-2023"
+  colors= "#C41E3A, #FFBF00, #9ACD32, #1E90FF"
   x-label="Year"
   y-label="Number of Crashes"
   type="line" 
