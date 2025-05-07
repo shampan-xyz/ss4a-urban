@@ -43,13 +43,13 @@ Despite these improvements, severe crashes—particularly those resulting in fat
   x-label="Year"
   y-label="Number of crashes"
   y-min="0"
-  y-max="3000"
+  y-max="3500"
   type="line" 
   source="CUUATS"></rpc-chart>
 
 
-  <rpc-chart url="Fig 3. Number of Injury Crashes in the MPA 2014-2023.csv"
-  chart-title="Figure 4: Number of Injury Crashes in the MPA, 2014-2023"
+  <rpc-chart url="Fig 4. Number of Injury Crashes in the MPA 2014-2023.csv"
+  chart-title="Figure 3: Number of Injury Crashes in the MPA, 2014-2023"
   colors= "#F08000"
   x-label="Year"
   y-label="Number of injury crashes"
@@ -120,7 +120,7 @@ source="CUUATS"></rpc-table>
   x-label="Year"
   y-label="Number of crashes"
   y-min="0"
-  y-max="130"
+  y-max="140"
   type="line" 
   source="CUUATS"></rpc-chart>
 

@@ -30,8 +30,8 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   colors= "#00008B"
   x-label="Year"
   y-label="Crashes per 100M VMT"
-   y-min="0"
-  y-max="260"
+  y-min="0"
+  y-max="300"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -215,7 +215,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 16. Percentage of Distribution of Crashes by Lighting Condition.csv" 
   chart-title="Figure 16: Percentage of Crashes by Lighting Condition in MPA, 2014-2023"
-  colors= "#FFD700, #4169E1, #191970, #7B68EE, #C0C0C0, #A9A9A9, #E97451"
+  colors= "#FFD700, #4169E1, #191970, #7B68EE, #C0C0C0, #E97451" 	
   type="doughnut"
   source="CUUATS"></rpc-chart>
 

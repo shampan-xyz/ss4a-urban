@@ -16,17 +16,17 @@ Driver attributes play a crucial role in understanding crash trends and pinpoint
 ### Crash Frequency by Driver Age
 **Figure 17** and **Table 13** detail the frequency of crashes by driver age, highlighting that younger drivers, particularly those aged 20–24, are the most frequently involved in crashes, representing 17.07% of all incidents. This trend suggests a higher risk profile for younger drivers in this age group.
 
-
+  
 <rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv"
 type="bar"
-color= "#00008B"
+colors="#00008B"
 stacked="false"
 legend-position="top"
 legend="false"
 x-label="Driver Age"
 y-label="Number of Drivers"
 y-min="0"
-y-max="8500"
+y-max="9000"
 tooltip-intersect="true"
 chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
 source="CUUATS">
@@ -49,7 +49,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 18. Crash Frequency by Driver Age and Gender.csv"
 type="bar"
-colors="#7B68EE,blue" 
+colors="#FF8C00,blue" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -73,7 +73,7 @@ source="CUUATS"></rpc-table>
 <rpc-chart url="Fig 19. Crash Frequency by Driver Action.csv"
 type="bar"
 stacked="false"
-color= "#00008B"
+colors="#00008B"
 legend-position="top"
 legend="false"
 x-label="Driver Action"
