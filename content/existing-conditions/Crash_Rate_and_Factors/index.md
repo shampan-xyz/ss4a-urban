@@ -56,8 +56,7 @@ An analysis of specific categories, such as fatal and serious injury crash rates
   x-label="Year"
   y-label="Severe Injuries per 100M VMT"
   y-min="0"
-  y-max="15"
-  tickInterval= "3"
+  y-max="16"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -70,9 +69,9 @@ Understanding the factors contributing to crashes is essential for identifying p
 
   <rpc-chart url="Fig 10. Crashes by Day of Week in MPA 2014-2023.csv" 
   chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
-  switch="true"
-  columns="1,2,3,4,5,6,7"
-  colors="gray,gray,gray,gray,red,gray,yellow"
+  switch="false"
+  points="1,2,3,4,5,6,7"
+  backgroundColor="#FFFFFF,#FFFFFF,#FFFFFF,#FFFFFF,#FFE4E1,#FFFFFF, #FFF5EE"
   x-label="Day of Week"
   y-label="Number of Crashes"
   y-min="0"
