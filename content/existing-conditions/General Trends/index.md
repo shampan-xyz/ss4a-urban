@@ -27,11 +27,11 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 
-Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-4** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
+Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-3** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
 
 <rpc-chart url="Fig 1. Number of Crashes by Severity Type in the MPA 2014-2023.csv"
   chart-title="Figure 1: Number of Crashes by Severity Type in the MPA, 2014-2023"
-  colors= "#C41E3A, #FFD700, #9ACD32, #1E90FF"
+  colors= "#C41E3A, #FFBF00, #9ACD32, #1E90FF"
   x-label="Year"
   y-label="Number of crashes"
   type="line" 
@@ -42,21 +42,19 @@ Despite these improvements, severe crashes—particularly those resulting in fat
   colors= "#00008B"
   x-label="Year"
   y-label="Number of crashes"
+  y-min="0"
+  y-max="3000"
   type="line" 
   source="CUUATS"></rpc-chart>
 
- <rpc-chart url="Fig 3. Number of Fatal Crashes in the MPA 2014-2023.csv"
-  chart-title="Figure 3: Number of Fatal Crashes in the MPA, 2014-2023"
-  x-label="Year"
-  y-label="Number of fatal crashes"
-  type="line" 
-  source="CUUATS"></rpc-chart>
 
-  <rpc-chart url="Fig 4. Number of Injury Crashes in the MPA 2014-2023.csv"
+  <rpc-chart url="Fig 3. Number of Injury Crashes in the MPA 2014-2023.csv"
   chart-title="Figure 4: Number of Injury Crashes in the MPA, 2014-2023"
-  colors= "#FFC000"
+  colors= "#F08000"
   x-label="Year"
   y-label="Number of injury crashes"
+  y-min="0"
+  y-max="700"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -83,6 +81,8 @@ source="CUUATS"></rpc-table>
   chart-title="Figure 5: Fatal Crashes in the MPA, 2014-2023"
   x-label="Year"
   y-label="Number of fatal crashes"
+  y-min="0"
+  y-max="14"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -116,9 +116,11 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Table 4. Severe Injury Crashes no total.csv" 
   chart-title="Figure 6: Severe Injury Crashes in the MPA, 2014-2023"
-  colors= "#FFD700"
+  colors= "#F08000"
   x-label="Year"
   y-label="Number of crashes"
+  y-min="0"
+  y-max="130"
   type="line" 
   source="CUUATS"></rpc-chart>
 

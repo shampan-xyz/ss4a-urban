@@ -45,7 +45,7 @@ An analysis of specific categories, such as fatal and serious injury crash rates
 
   <rpc-chart url="Fig 9. Severe Injuries per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 9: Severe Injuries per 100 Million VMT in the MPA, 2014-2023"
-  colors= "#FFD700"
+  colors= "#F08000"
   x-label="Year"
   y-label="Severe Injuries per 100M VMT"
   type="line" 

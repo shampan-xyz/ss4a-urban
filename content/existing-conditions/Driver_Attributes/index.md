@@ -106,9 +106,13 @@ chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
-<b>*Impaired drivers include Alcohol Impaired, Drug Impaired, Had Been Drinking, Alcohol & Drug Impaired.</b>
+<br>
 
-<b>**Unimpaired Drivers include Normal, Emotional (Depressed, Angry, Disturbed), Fatigued/Asleep, Illness/Fainted, Removed by EMS, and Medicated.</b>
+<b>*</b>Impaired drivers include Alcohol Impaired, Drug Impaired, Had Been Drinking, Alcohol & Drug Impaired.
+
+<b>**</b>Unimpaired Drivers include Normal, Emotional (Depressed, Angry, Disturbed), Fatigued/Asleep, Illness/Fainted, Removed by EMS, and Medicated.
+
+<br>
 
 <rpc-table url="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA 2014-2023.csv" 
 table-title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" 
