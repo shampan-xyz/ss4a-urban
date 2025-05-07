@@ -22,7 +22,7 @@ This section categorizes crashes by the type of facility involved, breaking down
 
 #### Figure 30. Definition of Facility Types in MPA
 
-<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:100%;height:100%;">
+<img src="Figure 68.png" alt="A diagram visually describing the information described above regarding interstate, intersection and segment crashes." style="width:50%;height:25%;">
 
 </body>
 </html>
