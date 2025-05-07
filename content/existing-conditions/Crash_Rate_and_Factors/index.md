@@ -13,7 +13,7 @@ weight: 15
 
 Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Champaign-Urbana MPA provides critical insights into the frequency and distribution of crashes, offering a more detailed measure of roadway safety beyond mere crash counts.
 
-From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** and **Figure 7** detail the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
+From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** summarizes annual crash rates per VMT from 2014-2023. **Figure 7** details the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 5: Crashes by Severity Type in MPA, 2014-2023"%}}
@@ -28,6 +28,7 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
 <rpc-chart url="Fig 7. Crashes per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 7: Crashes per 100 Million VMT in the MPA 2014-2023"
   colors= "#00008B"
+  legend="false"
   x-label="Year"
   y-label="Crashes per 100M VMT"
   y-min="0"
@@ -40,6 +41,7 @@ An analysis of specific categories, such as fatal and serious injury crash rates
 
 <rpc-chart url="Fig 8. Fatalities per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 8: Fatalities per 100 Million VMT in the MPA, 2014-2023"
+  legend="false"
   x-label="Year"
   y-label="Fatalities per 100M VMT"
    y-min="0"
@@ -50,10 +52,12 @@ An analysis of specific categories, such as fatal and serious injury crash rates
   <rpc-chart url="Fig 9. Severe Injuries per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 9: Severe Injuries per 100 Million VMT in the MPA, 2014-2023"
   colors= "#F08000"
+  legend="false"
   x-label="Year"
   y-label="Severe Injuries per 100M VMT"
-   y-min="0"
-  y-max="14"
+  y-min="0"
+  y-max="15"
+  tickInterval= "3"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -66,9 +70,12 @@ Understanding the factors contributing to crashes is essential for identifying p
 
   <rpc-chart url="Fig 10. Crashes by Day of Week in MPA 2014-2023.csv" 
   chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
+  switch="true"
+  columns="1,2,3,4,5,6,7"
+  colors="gray,gray,gray,gray,red,gray,yellow"
   x-label="Day of Week"
   y-label="Number of Crashes"
-   y-min="0"
+  y-min="0"
   y-max="600"
   type="line" 
   source="CUUATS"></rpc-chart>
