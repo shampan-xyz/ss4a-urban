@@ -23,8 +23,11 @@ source="CUUATS"></rpc-table>
  <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
   chart-title="Figure 27: Total Crashes Involving Bicyclists in MPA, 2014-2023"
   colors= "#00008B"
-  x-label="Age"
-  y-label="Number of Pedestrians in Crashes"
+  legend="false"
+  y-min="0"
+  y-max="50"
+  x-label="Year"
+  y-label="Total Crashes Involving Bicyclists"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -36,7 +39,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 28. Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023.csv"
 type="bar"
-colors="green,blue" 
+colors="#7B68EE,blue" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -59,11 +62,11 @@ source="CUUATS"></rpc-table>
 
 
   <rpc-chart url="Fig 29. Bicyclist Action at Time of Crash in the MPA, 2014-2023.csv"
-colors= "#FFD700"
+colors= "#00008B"
 type="bar"
 stacked="false"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Bicyclist Action"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"

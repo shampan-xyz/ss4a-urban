@@ -19,11 +19,14 @@ Driver attributes play a crucial role in understanding crash trends and pinpoint
 
 <rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv"
 type="bar"
+color= "#00008B"
 stacked="false"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Driver Age"
 y-label="Number of Drivers"
+y-min="0"
+y-max="8500"
 tooltip-intersect="true"
 chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
 source="CUUATS">
@@ -46,7 +49,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 18. Crash Frequency by Driver Age and Gender.csv"
 type="bar"
-colors="green,blue" 
+colors="#7B68EE,blue" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -70,8 +73,9 @@ source="CUUATS"></rpc-table>
 <rpc-chart url="Fig 19. Crash Frequency by Driver Action.csv"
 type="bar"
 stacked="false"
+color= "#00008B"
 legend-position="top"
-legend="true"
+legend="false"
 x-label="Driver Action"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
@@ -97,6 +101,7 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
 type="bar"
 stacked="false"
+color= "#00008B"
 legend-position="top"
 legend="true"
 x-label="Driver Condition"
@@ -106,9 +111,13 @@ chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
-<b>*Impaired drivers include Alcohol Impaired, Drug Impaired, Had Been Drinking, Alcohol & Drug Impaired.</b>
+<br>
 
-<b>**Unimpaired Drivers include Normal, Emotional (Depressed, Angry, Disturbed), Fatigued/Asleep, Illness/Fainted, Removed by EMS, and Medicated.</b>
+<b>*</b>Impaired drivers include Alcohol Impaired, Drug Impaired, Had Been Drinking, Alcohol & Drug Impaired.
+
+<b>**</b>Unimpaired Drivers include Normal, Emotional (Depressed, Angry, Disturbed), Fatigued/Asleep, Illness/Fainted, Removed by EMS, and Medicated.
+
+<br>
 
 <rpc-table url="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA 2014-2023.csv" 
 table-title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" 
