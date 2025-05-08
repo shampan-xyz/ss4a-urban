@@ -80,7 +80,7 @@ source="CUUATS"></rpc-table>
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 25: Segment Crashes by Severity Type in MPA, 2014-2023erity of Intersection Crashes in MPA, 2014-2023" panelstatus="closed"%}}
+  {{%accordion-content title="Table 25: Segment Crashes by Severity Type in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 25. Segment Crashes by Severity Type in MPA, 2014-2023.csv" 
 table-title="Table 25: Segment Crashes by Severity Type in MPA, 2014-2023" 
 text-alignment="1,l" 
