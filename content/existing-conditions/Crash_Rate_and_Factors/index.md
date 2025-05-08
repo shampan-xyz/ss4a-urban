@@ -70,7 +70,7 @@ Understanding the factors contributing to crashes is essential for identifying p
   <rpc-chart url="Fig 10. Crashes by Day of Week in MPA 2014-2023.csv" 
   chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
   switch="true"
-  colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, blue, #dafbff"
+  colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, #D3D3D3, blue"
   x-label="Year"
   y-label="Number of Crashes"
   y-min="0"

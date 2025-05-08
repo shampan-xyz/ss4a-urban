@@ -41,9 +41,9 @@ source="CUUATS"></rpc-table>
 **Figure 28** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 28** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
 
 
-<rpc-chart url="Fig 28. Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023.csv"
+<rpc-chart url="Fig 28. Number of Bicyclists Involved in Crashes by Gender in the MPA, 2014-2023.csv"
 type="bar"
-colors="#FF8C00,blue" 
+colors="#FF8C00,blue, gray" 
 stacked="false"
 legend-position="top"
 legend="true"

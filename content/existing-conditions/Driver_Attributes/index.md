@@ -49,7 +49,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 18. Crash Frequency by Driver Age and Gender.csv"
 type="bar"
-colors="#FF8C00,blue" 
+colors="#FF8C00,blue, gray" 
 stacked="false"
 legend-position="top"
 legend="true"
@@ -172,7 +172,7 @@ source="CUUATS"></rpc-table>
  <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
   chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
   switch="false"
-  colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, blue, #dafbff"
+  colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, blue, #D3D3D3"
   x-label="Day of Week"
   y-label="Number of crashes"
   y-min="0"

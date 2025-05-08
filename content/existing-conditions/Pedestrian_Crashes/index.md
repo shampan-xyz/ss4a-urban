@@ -52,7 +52,7 @@ source="CUUATS"></rpc-table>
 
 <rpc-chart url="Fig 25. Pedestrian Crashes by Gender and Year in the MPA, 2014-2023.csv"
 type="bar"
-colors="#FF8C00,blue" 
+colors="#FF8C00,blue, gray" 
 stacked="false"
 legend-position="top"
 legend="true"
