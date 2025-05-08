@@ -68,7 +68,7 @@ Fatal crashes remain a significant concern for traffic safety within the Champai
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 2: Fatal Crashes in the MPA, 2014-2023"%}}
+  {{%accordion-content title="Table 2: Fatal Crashes in the MPA, 2014-2023" panelstatus="closed"%}}
  <rpc-table url="Table 2..csv" 
 table-title="Table 2: Fatal Crashes in the MPA, 2014-2023" 
 text-alignment="1,c" 
@@ -90,7 +90,7 @@ Fatal crashes are predominantly concentrated along major traffic corridors such 
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 3: Fatalities by Road User Type in the MPA, 2014-2023"%}}
+  {{%accordion-content title="Table 3: Fatalities by Road User Type in the MPA, 2014-2023" panelstatus="closed"%}}
  <rpc-table url="Table 3. Fatalities by Road User Type in MPA 2014-2023.csv" 
 table-title="Table 3: Fatalities by Road User Type in the MPA, 2014-2023" 
 text-alignment="1,l" 
@@ -104,7 +104,7 @@ Type-A injury crashes continue to be a significant concern within the Champaign-
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 4: Severe Injury Crashes in the MPA, 2014-2023"%}}
+  {{%accordion-content title="Table 4: Severe Injury Crashes in the MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 4. Severe Injury Crashes.csv" 
 table-title="Table 4: Severe Injury Crashes in the MPA, 2014-2023" 
 text-alignment="1,c" 
