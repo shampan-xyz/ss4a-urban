@@ -4,6 +4,9 @@ draft: false
 menu: main
 weight: 20
 ---
+<style>
+     .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
+</style>
 
 An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was developed for the decade spanning 2014 to 2023, drawing from comprehensive data provided by the Illinois Department of Transportation (IDOT). The analysis offers detailed insights into crash patterns.
 
@@ -18,5 +21,7 @@ src= "1. Study Area_250306.png"
 alt="Map depicting the study area, which includes Champaign, Urbana, Mahomet, Tolono, Savoy, and Bondville."
   attr="CUUATS"
   position="right">
+
+  <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/Introduction/" class="button">NEXT: Crash Report Introduction</a>
 
 
