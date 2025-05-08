@@ -17,7 +17,7 @@ As shown in **Table 1**, there have been substantial improvements in overall saf
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"%}}
+  {{%accordion-content title="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023" panelstatus="closed"%}}
  <rpc-table url="Table 1. Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023.csv" 
 table-title="Table 1: Summary of Crashes, Injuries and Fatalities in the MPA 2014-2023"
 text-alignment="1,l" 
