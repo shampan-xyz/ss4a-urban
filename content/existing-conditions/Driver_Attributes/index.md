@@ -111,7 +111,7 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 type="bar"
 stacked="false"
 colors="#00008B"
-height="100px"
+height="300px"
 legend-position="top"
 legend="false"
 x-label="Driver Condition"
@@ -171,6 +171,9 @@ source="CUUATS"></rpc-table>
 
  <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
   chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
+  switch="true"
+  columns="1,2,3,4,5,6,7"
+  colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, #488f31, #dafbff"
   x-label="Day of Week"
   y-label="Number of crashes"
   y-min="0"
