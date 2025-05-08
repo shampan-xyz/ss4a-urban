@@ -2,17 +2,17 @@
 Front to Rear,6,167
 Turning,11,176
 Angle,14,137
+Pedestrian,17,120
 Fixed Object,15,133
+Pedalcyclist,5,63
+Overturned,4,48
+Front to Front,4,28
 Parked Motor Vehicle,2,27
 Sideswipe Same Direction,0,23
 Animal,0,1
 Other Object,1,14
-Pedestrian,17,120
-Pedalcyclist,5,63
-Overturned,4,48
 Other Non-Collision,0,9
 Sideswipe Opposite Dir.,1,6
-Front to Front,4,28
 Rear to Side,0,2
 Rear to Front,0,0
 Railway Train,2,0

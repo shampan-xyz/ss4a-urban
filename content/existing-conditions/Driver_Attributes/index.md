@@ -173,6 +173,8 @@ source="CUUATS"></rpc-table>
   chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
   x-label="Day of Week"
   y-label="Number of crashes"
+  y-min="0"
+  y-max="45"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -180,6 +182,8 @@ source="CUUATS"></rpc-table>
   chart-title="Figure 22: Impaired Driver Crashes by Time of Day in MPA, 2014-2023"
   x-label="Time of Day"
   y-label="Number of crashes"
+  y-min="0"
+  y-max="30"
   type="line" 
   source="CUUATS"></rpc-chart>
 
