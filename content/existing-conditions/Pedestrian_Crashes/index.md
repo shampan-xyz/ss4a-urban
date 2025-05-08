@@ -13,12 +13,16 @@ weight: 25
 
 **Table 19** and **Figure 23** provide a summary of crashes involving pedestrians within the Champaign-Urbana MPA from 2014 to 2023. During this period, there were 17 pedestrian fatalities. Note that pedestrian crashes may include persons using other transportation modes who might also have injuries. Similar to overall crash trends, pedestrian crashes declined in 2020 during the COVID-19 pandemic but have risen again subsequently. Pedestrian injuries correlate closely with crash occurrences, with most pedestrians involved in crashes sustaining some form of injury. Among these, 28.31% were severe (Type-A), 44.75% moderate (Type-B), and 27.63% minor (Type-C) injuries.
 
-
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 19: Overview of Pedestrian Crashes, Fatalities, and Injuries in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 19. Overview of Pedestrian Crashes, Fatalities, and Injuries in MPA 2014-2023.csv" 
 table-title="Table 19: Overview of Pedestrian Crashes, Fatalities, and Injuries in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
 
 
  <rpc-chart url="Fig 23. Total Crashes Involving Pedestrians in MPA, 2014-2023.csv"
@@ -41,6 +45,8 @@ source="CUUATS"></rpc-table>
   chart-title="Figure 24: Pedestrian Crashes by Age and Year in the MPA, 2014-2023"
   x-label="Age"
   y-label="Number of Pedestrians in Crashes"
+  y-min="0"
+  y-max="20"
   type="line" 
   source="CUUATS"></rpc-chart>
 
@@ -73,11 +79,15 @@ chart-title="Figure 26: Pedestrian Action at Time of Crash in the MPA, 2014-2023
 source="CUUATS">
 </rpc-chart> 
 
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 20: Pedestrian Actions at the Time of Crash in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 20. Pedestrian Actions at the Time of Crash in MPA, 2014-2023.csv" 
 table-title="Table 20: Pedestrian Actions at the Time of Crash in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
-source="CUUATS"></rpc-table> 
+source="CUUATS"></rpc-table>  
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 
 

@@ -34,7 +34,7 @@ source="CUUATS">
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023"%}}
+  {{%accordion-content title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 13. Crash Frequency by Driver Age in MPA 2014-2023.csv" 
 table-title="Table 13: Crash Frequency by Driver Age in MPA, 2014-2023" 
 text-alignment="1,l" 
@@ -59,12 +59,17 @@ chart-title="Figure 18: Crash Frequency by Driver Age and Gender in MPA, 2014-20
 source="CUUATS">
 </rpc-chart> 
 
-
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 14: Drivers in Crashes by Gender in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 14. Drivers in Crashes by Gender in MPA 2014-2023.csv" 
 table-title="Table 14: Drivers in Crashes by Gender in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
-source="CUUATS"></rpc-table> 
+source="CUUATS"></rpc-table>  
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
+
 
 ### Crash Frequency by Driver Action
 **Figure 19** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
@@ -83,12 +88,16 @@ chart-title="Figure 19: Crash Frequency by Driver Action in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
-
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 15. Crashes by Driver Action in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 15. Crashes by Driver Action in MPA 2014-2023.csv" 
 table-title="Table 15. Crashes by Driver Action in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
-source="CUUATS"></rpc-table> 
+source="CUUATS"></rpc-table>  
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
 
 
 ## Driver Condition
@@ -101,7 +110,8 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
 type="bar"
 stacked="false"
-color= "#00008B"
+colors="#00008B"
+height="100px"
 legend-position="top"
 legend="false"
 x-label="Driver Condition"
@@ -119,29 +129,45 @@ source="CUUATS">
 
 <br>
 
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA 2014-2023.csv" 
 table-title="Table 16. Crashes by Driver Condition (Impaired vs. Non-Impaired) in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 17: Overview of Crashes by Driver Condition in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 17. Overview of Crashes by Driver Condition in MPA 2014-2023.csv" 
 table-title="Table 17: Overview of Crashes by Driver Condition in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
 
 ### Fatal Crashes by Driver Condition
 **Table 18** details fatal crashes categorized by driver condition. Fatal crashes significantly feature fewer drivers in normal conditions and a more than doubled proportion of alcohol or drug-impaired drivers compared to overall crashes. Notably, the number of drivers impaired by alcohol and drugs involved in fatal crashes (4.03% and 15.32%, respectively) underscores the severe impact of impairment on crash outcomes. 
 
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 18. Fatal Crashes by Driver Condition in MPA, 2014-2023" panelstatus="closed"%}}
 <rpc-table url="Table 18. Fatal Crashes by Driver Condition in MPA 2014-2023.csv" 
 table-title="Table 18. Fatal Crashes by Driver Condition in MPA, 2014-2023" 
 text-alignment="1,l" 
 switch="false" 
 source="CUUATS"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
 
 ### Temporal Trends for Impaired Driver Crashes
 **Figures 21 and 22** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
+
 
  <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
   chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
