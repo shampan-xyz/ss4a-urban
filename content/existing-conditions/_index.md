@@ -1,5 +1,5 @@
 ---
-title: Crash Analysis Report for the Champaign-Urbana MPA
+title: Crash Analysis Report - MPA
 draft: false
 menu: main
 weight: 20
