@@ -13,7 +13,7 @@ weight: 15
 
 Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Champaign-Urbana MPA provides critical insights into the frequency and distribution of crashes, offering a more detailed measure of roadway safety beyond mere crash counts.
 
-From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** summarizes annual crash rates per VMT from 2014-2023. **Figure 7** details the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
+From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** summarizes annual crash rates per VMT from 2014-2023. **Figure 6** details the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 5: Crashes by Severity Type in MPA, 2014-2023" panelstatus="closed"%}}
@@ -26,7 +26,7 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   {{</accordion>}}
 
 <rpc-chart url="Fig 7. Crashes per 100 Million VMT in the MPA 2014-2023.csv" 
-  chart-title="Figure 7: Crashes per 100 Million VMT in the MPA 2014-2023"
+  chart-title="Figure 6: Crashes per 100 Million VMT in the MPA 2014-2023"
   colors= "#00008B"
   legend="false"
   x-label="Year"
@@ -37,10 +37,10 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   source="CUUATS"></rpc-chart>
 
 
-An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 8 and 9**, indicates that fatal crash rates peaked during the pandemic. Additionally, severe crash rates also increased slightly, pointing to continued challenges in managing fatal crashes under specific circumstances like those experienced during COVID-19 in the MPA.
+An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 7 and 8**, indicates that fatal crash rates peaked during the pandemic. Additionally, severe crash rates also increased slightly, pointing to continued challenges in managing fatal crashes under specific circumstances like those experienced during COVID-19 in the MPA.
 
 <rpc-chart url="Fig 8. Fatalities per 100 Million VMT in the MPA 2014-2023.csv" 
-  chart-title="Figure 8: Fatalities per 100 Million VMT in the MPA, 2014-2023"
+  chart-title="Figure 7: Fatalities per 100 Million VMT in the MPA, 2014-2023"
   legend="false"
   x-label="Year"
   y-label="Fatalities per 100M VMT"
@@ -50,7 +50,7 @@ An analysis of specific categories, such as fatal and serious injury crash rates
   source="CUUATS"></rpc-chart>
 
   <rpc-chart url="Fig 9. Severe Injuries per 100 Million VMT in the MPA 2014-2023.csv" 
-  chart-title="Figure 9: Severe Injuries per 100 Million VMT in the MPA, 2014-2023"
+  chart-title="Figure 8: Severe Injuries per 100 Million VMT in the MPA, 2014-2023"
   colors= "#F08000"
   legend="false"
   x-label="Year"
@@ -65,10 +65,10 @@ An analysis of specific categories, such as fatal and serious injury crash rates
 Understanding the factors contributing to crashes is essential for identifying patterns and implementing effective safety measures. Several of the factors are discussed below; more can be found in the full MPA report found in the Appendices.
 
 ### 1] Day of the Week
-**Figure 10** and **Table 6** illustrate that Fridays experience the highest frequency of crashes, averaging 17.62% of weekly incidents, likely due to increased vehicular traffic as people commence weekend activities. Sundays see the lowest incidence, with 9.86% of crashes, reflecting reduced vehicle movements.
+**Figure 9** and **Table 6** illustrate that Fridays experience the highest frequency of crashes, averaging 17.62% of weekly incidents, likely due to increased vehicular traffic as people commence weekend activities. Sundays see the lowest incidence, with 9.86% of crashes, reflecting reduced vehicle movements.
 
   <rpc-chart url="Fig 10. Crashes by Day of Week in MPA 2014-2023.csv" 
-  chart-title="Figure 10: Crashes by Day of Week in MPA, 2014-2023"
+  chart-title="Figure 9: Crashes by Day of Week in MPA, 2014-2023"
   switch="true"
   colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, #D3D3D3, blue"
   x-label="Year"
@@ -90,11 +90,11 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 ### 2] Time of Day
-**Figure 11** and **Table 7** show that the peak hours for crashes are between 3 PM and 5 PM, with the 5 PM hour accounting for 8.44% of daily incidents. This surge corresponds to increased roadway activity during evening rush hour. The early morning hours between 3 AM and 5 AM record the fewest crashes, attributed to minimal traffic volumes.
+**Figure 10** and **Table 7** show that the peak hours for crashes are between 3 PM and 5 PM, with the 5 PM hour accounting for 8.44% of daily incidents. This surge corresponds to increased roadway activity during evening rush hour. The early morning hours between 3 AM and 5 AM record the fewest crashes, attributed to minimal traffic volumes.
 
 
   <rpc-chart url="Fig 11. Crashes by Time of Day in MPA 2014-2023.csv" 
-  chart-title="Figure 11: Crashes by Time of Day in MPA, 2014-2023"
+  chart-title="Figure 10: Crashes by Time of Day in MPA, 2014-2023"
   x-label="Time of Day"
   y-label="Number of Crashes"
   type="line" 
@@ -112,7 +112,7 @@ source="CUUATS"></rpc-table>
 
 
 ### 3] Collision Type
-**Figure 12** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
+**Figure 11** and **Table 8** provide a detailed breakdown of the frequency and types of collisions from 2014 to 2023. Initially categorized as a general "Front to Rear" type, the data since 2019 have been refined to include distinctions such as "Rear to Side," "Rear to Front," and "Rear to Rear" for a more detailed classification of crash dynamics. Front to rear collisions remain the most frequent, accounting for 24.94% of all crashes, indicating prevalent issues with safe following distances and driver attention. This is followed by turning collisions at 20.45% and angle collisions at 14.81%, which highlight the challenges at intersections and multi-directional traffic flows. 
   
 
 <rpc-chart url="Fig 12. Crashes by Collision Type in MPA 2014-2023.csv"
@@ -126,7 +126,7 @@ y-label="Percentage of Crashes"
 y-min="0"
 y-max="30"
 tooltip-intersect="true"
-chart-title="Figure 12: Crashes by Collision Type in MPA, 2014-2023"
+chart-title="Figure 11: Crashes by Collision Type in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -142,7 +142,7 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 ### 4] Crash Severity
-**Figure 13** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
+**Figure 12** and **Table 9** focus on the severity distribution of crashes, with a particular emphasis on the types of crashes that most often result in fatalities. Crashes involving pedestrians are notably severe, with fatalities being a prominent outcome. The data points to a pressing need for enhanced protections for pedestrians to mitigate risks and reduce the incidence of fatal outcomes.
 
 <rpc-chart url="Fig 13. Severity Distribution of Crashes by Collison Type in MPA 2014-2023.csv"
 type="bar"
@@ -152,7 +152,7 @@ legend-position="top"
 legend="true"
 y-label="Number of Crashes"
 tooltip-intersect="true"
-chart-title="Figure 13: Severity Distribution of Crashes by Collison Type in MPA, 2014-2023"
+chart-title="Figure 12: Severity Distribution of Crashes by Collison Type in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -171,7 +171,7 @@ source="CUUATS"></rpc-table>
 
 
 ### 5] Weather Condition
-**Figure 14** and **Table 10** analyze the influence of weather conditions on crash occurrences and their severities. A notable addition to the dataset in 2019 was the inclusion of "Freezing Rain or Freezing Drizzle". The majority of crashes, 80.33%, occur in clear weather, which is indicative of typical driving conditions. However, 9.99% of crashes take place during rain, and 4.98% in snow, underscoring the significant impact that adverse weather has on driving safety. These statistics reveal that while inclement weather conditions are less common, they disproportionately contribute to the severity and frequency of traffic crashes, necessitating targeted road safety measures during such weather events.
+**Figure 13** and **Table 10** analyze the influence of weather conditions on crash occurrences and their severities. A notable addition to the dataset in 2019 was the inclusion of "Freezing Rain or Freezing Drizzle". The majority of crashes, 80.33%, occur in clear weather, which is indicative of typical driving conditions. However, 9.99% of crashes take place during rain, and 4.98% in snow, underscoring the significant impact that adverse weather has on driving safety. These statistics reveal that while inclement weather conditions are less common, they disproportionately contribute to the severity and frequency of traffic crashes, necessitating targeted road safety measures during such weather events.
 
 <rpc-chart url="Fig 14. Percentage Distribution of Crashes by Weather Condition.csv"
 type="bar"
@@ -182,7 +182,7 @@ legend="false"
 x-label="Weather Condition"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
-chart-title="Figure 14: Percentage of Crashes by Weather Condition in MPA, 2014-2023"
+chart-title="Figure 13: Percentage of Crashes by Weather Condition in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -198,10 +198,10 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 ### 6] Road Surface Condition
-**Figure 15** and **Table 11** provide a detailed analysis of crashes by road surface conditions, revealing that 75.78% of crashes occur on dry roads, which is the most prevalent condition for driving. Meanwhile, wet roads are involved in 15.12% of crashes, and roads covered with snow are involved in 5.12% of crashes. These figures highlight the significant impact that adverse weather conditions can have on road safety. This data underscores the critical need for robust road surface maintenance and effective treatment strategies, especially during periods with challenging weather conditions, to enhance safety and prevent crashes.
+**Figure 14** and **Table 11** provide a detailed analysis of crashes by road surface conditions, revealing that 75.78% of crashes occur on dry roads, which is the most prevalent condition for driving. Meanwhile, wet roads are involved in 15.12% of crashes, and roads covered with snow are involved in 5.12% of crashes. These figures highlight the significant impact that adverse weather conditions can have on road safety. This data underscores the critical need for robust road surface maintenance and effective treatment strategies, especially during periods with challenging weather conditions, to enhance safety and prevent crashes.
 
 <rpc-chart url="Fig 15. Percentage Distribution of Crashes by Road Surface Condition.csv" 
-  chart-title="Figure 15: Percentage of Crashes by Road Surface Condition in MPA, 2014-2023"
+  chart-title="Figure 14: Percentage of Crashes by Road Surface Condition in MPA, 2014-2023"
  colors= "#FFD700, #87CEEB, #7393B3, #B6D0E2, #C0C0C0, #818589, #6F4E37"
  type="doughnut"
   source="CUUATS"></rpc-chart>
@@ -218,10 +218,10 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 ### 7] Lighting Condition
-**Figure 16** and **Table 12** detail the distribution of crashes based on lighting conditions. The data shows that approximately 68.84% of crashes occur during daylight hours, which correlates with higher traffic volumes typically seen during these times. Nighttime crashes, however, still represent a significant portion of the total, with 15.34% occurring on lighted roads and 11.43% happening in complete darkness. These statistics highlight the substantial risk associated with driving at night. 
+**Figure 15** and **Table 12** detail the distribution of crashes based on lighting conditions. The data shows that approximately 68.84% of crashes occur during daylight hours, which correlates with higher traffic volumes typically seen during these times. Nighttime crashes, however, still represent a significant portion of the total, with 15.34% occurring on lighted roads and 11.43% happening in complete darkness. These statistics highlight the substantial risk associated with driving at night. 
 
 <rpc-chart url="Fig 16. Percentage of Distribution of Crashes by Lighting Condition.csv" 
-  chart-title="Figure 16: Percentage of Crashes by Lighting Condition in MPA, 2014-2023"
+  chart-title="Figure 15: Percentage of Crashes by Lighting Condition in MPA, 2014-2023"
   colors= "#FFD700, #4169E1, #191970, #7B68EE, #C0C0C0, #E97451" 	
   type="doughnut"
   source="CUUATS"></rpc-chart>

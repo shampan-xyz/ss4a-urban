@@ -66,7 +66,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 
 
 ## Fatal Crashes
-Fatal crashes remain a significant concern for traffic safety within the Champaign-Urbana MPA. **Table 2** and **Figure 5** indicate that between 2014 and 2023, the region recorded a total of 82 fatal crashes, averaging about 8 fatal crashes per year. Although there has been a reduction in fatal crashes over the years, the trend has been inconsistent, with notable spikes during the COVID-19 pandemic, such as an increase from 3 fatal crashes in 2019 to 13 in 2021.
+Fatal crashes remain a significant concern for traffic safety within the Champaign-Urbana MPA. **Table 2** and **Figure 4** indicate that between 2014 and 2023, the region recorded a total of 82 fatal crashes, averaging about 8 fatal crashes per year. Although there has been a reduction in fatal crashes over the years, the trend has been inconsistent, with notable spikes during the COVID-19 pandemic, such as an increase from 3 fatal crashes in 2019 to 13 in 2021.
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
@@ -80,7 +80,7 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
  <rpc-chart url="Fig 5. Fatal Crashes in MPA, 2014-2023.csv"
-  chart-title="Figure 5: Fatal Crashes in the MPA, 2014-2023"
+  chart-title="Figure 4: Fatal Crashes in the MPA, 2014-2023"
   legend="false"
   x-label="Year"
   y-label="Number of fatal crashes"
@@ -103,7 +103,7 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 ## Severe (Type A) Crashes 
-Type-A injury crashes continue to be a significant concern within the Champaign-Urbana MPA. **Table 4** and **Figure 6** provide a visual representation of the annual fluctuations in A-Injury crashes. From 2014 to 2023, a total of 954 Type A crashes were documented, although this number showed variability over the years. The lowest number of Type A injury crashes was recorded at 52 in 2020, while the peak occurred in 2016 with 125 incidents. 
+Type-A injury crashes continue to be a significant concern within the Champaign-Urbana MPA. **Table 4** and **Figure 5** provide a visual representation of the annual fluctuations in A-Injury crashes. From 2014 to 2023, a total of 954 Type A crashes were documented, although this number showed variability over the years. The lowest number of Type A injury crashes was recorded at 52 in 2020, while the peak occurred in 2016 with 125 incidents. 
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
@@ -118,7 +118,7 @@ source="CUUATS"></rpc-table>
 
 
 <rpc-chart url="Table 4. Severe Injury Crashes no total.csv" 
-  chart-title="Figure 6: Severe Injury Crashes in the MPA, 2014-2023"
+  chart-title="Figure 5: Severe Injury Crashes in the MPA, 2014-2023"
   colors= "#F08000"
   legend="false"
   x-label="Year"
