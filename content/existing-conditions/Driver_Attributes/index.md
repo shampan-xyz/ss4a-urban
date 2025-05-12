@@ -14,7 +14,7 @@ weight: 20
 Driver attributes play a crucial role in understanding crash trends and pinpointing opportunities for targeted safety interventions. This section explores the involvement of different driver age groups and gender distributions in crashes within the Champaign-Urbana MPA from 2014 to 2023.
 
 ### Crash Frequency by Driver Age
-**Figure 17** and **Table 13** detail the frequency of crashes by driver age, highlighting that younger drivers, particularly those aged 20–24, are the most frequently involved in crashes, representing 17.07% of all incidents. This trend suggests a higher risk profile for younger drivers in this age group.
+**Figure 16** and **Table 13** detail the frequency of crashes by driver age, highlighting that younger drivers, particularly those aged 20–24, are the most frequently involved in crashes, representing 17.07% of all incidents. This trend suggests a higher risk profile for younger drivers in this age group.
 
   
 <rpc-chart url="Fig 17. Crash Frequency by Driver Age in MPA 2014-2023.csv"
@@ -28,7 +28,7 @@ y-label="Number of Drivers"
 y-min="0"
 y-max="9000"
 tooltip-intersect="true"
-chart-title="Figure 17: Crash Frequency by Driver Age in MPA, 2014-2023"
+chart-title="Figure 16: Crash Frequency by Driver Age in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -45,7 +45,7 @@ source="CUUATS"></rpc-table>
 
 
 ### Crash Frequency by Driver Gender
-**Figure 18** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
+**Figure 17** and **Table 14** provide insights into the distribution of crashes by driver gender. The data shows that 42.98% of drivers involved in crashes were female, while 51.71% were male. An additional 5.30% of the crash data involves drivers whose gender was not identified or recorded. These results might suggest that male drivers are more frequently involved in crashes.
 
 <rpc-chart url="Fig 18. Crash Frequency by Driver Age and Gender.csv"
 type="bar"
@@ -55,7 +55,7 @@ legend-position="top"
 legend="true"
 y-label="Number of Drivers in Crashes"
 tooltip-intersect="true"
-chart-title="Figure 18: Crash Frequency by Driver Age and Gender in MPA, 2014-2023"
+chart-title="Figure 17: Crash Frequency by Driver Age and Gender in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -72,7 +72,7 @@ source="CUUATS"></rpc-table>
 
 
 ### Crash Frequency by Driver Action
-**Figure 19** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
+**Figure 18** and **Table 15** detail the distribution of crashes by specific driver actions within the Champaign-Urbana MPA. A substantial number of driver behaviors remain unidentified in the data; however, of the actions recorded, 'Failed to Yield' emerges as a significant factor, accounting for 16.83% of all documented incidents. This particular behavior underscores the need for targeted educational campaigns and stricter enforcement measures to mitigate such violations and enhance overall road safety.
 
 
 <rpc-chart url="Fig 19. Crash Frequency by Driver Action.csv"
@@ -84,7 +84,7 @@ legend="false"
 x-label="Driver Action"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
-chart-title="Figure 19: Crash Frequency by Driver Action in MPA, 2014-2023"
+chart-title="Figure 18: Crash Frequency by Driver Action in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -104,7 +104,7 @@ source="CUUATS"></rpc-table>
 Driver condition is a crucial factor in crash analysis, offering insights into how impaired driving behaviors impact road safety. Since 2019, the dataset has included a detailed classification with a new category, “Alcohol and Drug Impaired.” This section assesses crashes involving driver conditions from 2014 to 2023, comparing impaired drivers (categories “Alcohol Impaired,” “Drug Impaired,” “Had Been Drinking,” and “Alcohol and Drug Impaired”) against non-impaired drivers (all the categories except impaired drivers).
 
 ### Crash Frequency by Driver Condition
-**Figure 20** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition**, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
+**Figure 19** and **Tables 16 and 17** summarize crashes by driver condition, showing that the majority of crashes (87.17%) involved drivers considered to be in a normal condition**, while alcohol-impaired and drug-impaired drivers accounted for only 1.73% and 0.34% of crashes, respectively. Although these percentages are small, the severe outcomes of impaired driving crashes are disproportionately higher, highlighting the need for targeted interventions.
 
 
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
@@ -117,7 +117,7 @@ legend="false"
 x-label="Driver Condition"
 y-label="Percentage of Crashes"
 tooltip-intersect="true"
-chart-title="Figure 20: Crash Frequency by Driver Condition in MPA, 2014-2023"
+chart-title="Figure 19: Crash Frequency by Driver Condition in MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
@@ -166,11 +166,11 @@ source="CUUATS"></rpc-table>
 
 
 ### Temporal Trends for Impaired Driver Crashes
-**Figures 21 and 22** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
+**Figures 20 and 21** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
 
 
  <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
-  chart-title="Figure 21: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
+  chart-title="Figure 20: Impaired Driver Crashes by Day of Week in MPA, 2014-2023"
   switch="false"
   colors="#94959c, #a6adb7, #b7c6d1, #c8e0e9, #de425b, blue, #D3D3D3"
   x-label="Day of Week"
@@ -181,7 +181,7 @@ source="CUUATS"></rpc-table>
   source="CUUATS"></rpc-chart>
 
  <rpc-chart url="Fig 22. Time of Day Impaired Crashes.csv"
-  chart-title="Figure 22: Impaired Driver Crashes by Time of Day in MPA, 2014-2023"
+  chart-title="Figure 21: Impaired Driver Crashes by Time of Day in MPA, 2014-2023"
   x-label="Time of Day"
   y-label="Number of crashes"
   y-min="0"
