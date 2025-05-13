@@ -15,9 +15,9 @@ Crashes and injuries were primarily concentrated along major corridors and in hi
 
 The analysis aligns with the strategic objectives of the [Long-Range Transportation Plan (LRTP) 2050](https://ccrpc.gitlab.io/lrtp-2050), emphasizing Vision Zero goals to eliminate traffic fatalities and serious injuries. By identifying crash hotspots and underlying risk factors, it supports data-driven decision-making and actionable safety improvements tailored to the Champaign-Urbana MPA. These efforts are essential in fostering a safer and more resilient transportation network for all road users.
 
-**Map 1**
+#### Map 1
 <img style="padding:1px;border: 5px solid black;" 
-src= "1. Study Area_250306.png" 
+src= "Map 1. Study Area.png" 
 alt="Map depicting the study area, which includes Champaign, Urbana, Mahomet, Tolono, Savoy, and Bondville."
   attr="CUUATS"
   position="right">
