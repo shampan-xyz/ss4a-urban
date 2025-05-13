@@ -13,7 +13,16 @@ In contrast, the Metropolitan Planning Area (MPA) spans 179 square miles and inc
 
 ### Total Population
 
+From 2010 to 2020, the U.S. Census shows that Mahomet and Savoy experienced the greatest population growth with increases of 30.0 and 21.7%, respectively. Champaign and Tolono also experienced modest increases in population.
 
+Bondville and Urbana’s populations decreased significantly according to the data. The 2020 Census count originally estimated the population for the City of Urbana population at 38,336, which was a 7.0% loss in population. It is thought that this is due to the reduced student population in the area with the University of Illinois’ on-campus COVID restrictions at the time of the count. However, the city performed a Special Census in 2025, regaining nearly 2,500 counted residents in designated blocks for recounting. This brought the loss in population up to 1.10%. 
+
+
+<rpc-table url="Population_MPA_Census.csv" 
+table-title="Population in MPA, 2023" 
+text-alignment="1,l" 
+switch="false" 
+source="U.S. Census Bureau, 2020 Census; Census 2010; CCRPC Regional Data Portal: Total Population: Champaign County Municipalities, 1900-2020"></rpc-table> 
 
 
 ### Age and Gender
