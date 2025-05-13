@@ -18,3 +18,9 @@ In contrast, the Metropolitan Planning Area (MPA) spans 179 square miles and inc
 ### Age and Gender
 Comparing national and local demographics can be useful for identifying how the area is unique. When comparing age ranges, the most significant difference between the local and national age distribution is the large percentage of adults between the ages of 20-29 in Champaign and Urbana. This can be attributed to the University of Illinois campus population. Another significance is the proportion of adults 60 years and over living in Savoy compared with the U.S. and other local municipalities. Bondville has a significantly larger portion of adults 80 years and over as compared to other municipalities in the MPA. Lastly, more suburban areas like Tolono, Mahomet, and Savoy also have a higher proportion of youth and school-age children when compared to the overall national statistics.
 
+ <rpc-chart url="Age_MPA.csv"
+  chart-title="Age of Population in MPA, 2023"
+  x-label="Age"
+  y-label="Percentage of Population"
+  type="line" 
+  source="https://data.census.gov/table/ACSST5Y2023.S0101?q=Sex+by+Age&g=010XX00US_160XX00US1707211,1712385,1746136,1767860,1775614,1777005"></rpc-chart>
