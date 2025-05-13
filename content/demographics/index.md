@@ -1,5 +1,5 @@
 ---
-title: "Existing Conditions"
+title: Existing Conditions
 draft: false
 menu: main
 weight: 25
