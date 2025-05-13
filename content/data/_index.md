@@ -1,6 +1,7 @@
 ---
 title: Data
-draft: true
+draft: false
 menu: main
-weight: 50
+weight: 25
 ---
+

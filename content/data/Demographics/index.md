@@ -4,6 +4,7 @@ draft: false
 weight: 15
 ---
 
+
 The Champaign-Urbana urban area was updated in 2020 by the US Census Bureau. According to the Census Bureau, urban areas are defined as those with "densely developed territory" which "encompass residential, commercial, and other non-residential urban land uses" [(U.S. Census Bureau, 2024)](https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html). The Champaign-Urbana urban area spans approximately 47 square miles and contains a population of more than 150,000 people in east-central Illinois. The region is located 135 miles south of Chicago, Illinois, 120 miles west of Indianapolis, Indiana, and 180 miles northeast of Saint Louis, Missouri.
 
 Urban area boundaries are updated as part of the U.S. Census Bureau’s Decennial Census, which was last completed in 2020. The most recently updated boundaries resulted in a slight decrease in the size of the urban area and removed the Village of Tolono. However, the urban area also expanded outward towards north of Champaign-Urbana and west Champaign. Three municipalities are partially or wholly within the Champaign-Urbana urban area: the City of Champaign, the City of Urbana, and the Village of Savoy.
