@@ -41,7 +41,7 @@ Comparing national and local demographics can be useful for identifying how the 
 url="Sex_MPA.csv" 
 chart-title="Population by Sex in MPA, 2023" 
 type="horizontalBar" 
-colors="lime" 
+colors="lime, skyblue" 
 columns="1,2,3,4" 
 stacked="false" 
 x-label="Percentage of Population"
