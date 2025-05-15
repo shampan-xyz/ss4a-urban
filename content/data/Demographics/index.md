@@ -154,6 +154,8 @@ point-radius="0"></rpc-dataset></rpc-chart>
 
 ## Language 
 
+Champaign Urbana, and Savoy all report slightly lower percentages of households that speak 'English Only' compared to national percentages. Instead, these municipalities have an estimated 3.0% higher than national rate of households that speak 'Asian and Pacific Island languages.' 'Other Indo-European language' speaking households are also noteworthly in these communitites. Though 'Spanish' speaking households are lower than national estimates, it is still worth noting that 'Spanish' speaking households make up a significant percentage of non-English speaking households in the local MPA. This data should be considered in all future communiciations with the public. 
+
 <rpc-chart
 url="Language_ACS5YR2023.csv"
 chart-title="Language Spoken at Home in MPA, 2023"
