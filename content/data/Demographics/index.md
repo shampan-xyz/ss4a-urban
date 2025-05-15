@@ -152,7 +152,7 @@ order="7"
 border-color="gray"
 point-radius="0"></rpc-dataset></rpc-chart>
 
-Overall, most MPA municipalities hover at or under the national unemployment rate in 2023, with exception of Urbana and Tolono, which reported 5.7% and 10.0% respectively. Champaign was also 0.67% higher than the national rate, while Urbana and Tolono were 2.07% and 6.37% higher. With the University of Illinois located within the MPA, particularly Champaign-Urbana, the population of university students has an impact on the unemployment rate, given that many may not be employed during their time on campus. This could explain the higher than average unemployment rates.
+Overall, most MPA municipalities hover at or under the national unemployment rate in 2023, with exception of Urbana and Tolono, which reported 5.7% and 10.0% respectively. Champaign was also 0.67% higher than the national rate, while Urbana and Tolono were 2.07% and 6.37% higher. With the University of Illinois located within the MPA, particularly Champaign-Urbana, the population of university students has an impact on the unemployment rate, given that many may not be employed during their time on campus. This could explain the higher than average unemployment rates. As for Tolono, it has some of the lowest poverty rates but the highest rates of unemployment. Additionally, nearly 30% of its population is under the age 19. More analysis is needed to know whether this indicates that the unemployment rate is reflecting those working as a full-time caregiver to younger children.
 
 <rpc-chart
 url="UnemploymentACS5YR2023.csv"
