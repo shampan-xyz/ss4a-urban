@@ -214,9 +214,9 @@ source="U.S. Census Bureau; American Community Survey, 2019-2023 American Commun
 ## Commuting Behavior
 
 <rpc-chart url="Mean-travel-time-work-ACS5YR23.csv"
-chart-title="Table: Mean Travel Time to Work in MPA, 2023"
+chart-title="Mean Travel Time to Work in MPA, 2023"
 type="verticalbar"
-switch="true"
+switch="false"
 colors="blue,orange,red,indigo,lime,#bf96e3, gold"
 stacked="false"
 y-label="Mean Travel Time (Minutes)"
