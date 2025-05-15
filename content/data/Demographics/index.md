@@ -202,7 +202,7 @@ source-url="https://data.census.gov"></rpc-chart>
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Language Spoken by Household Other Than English, 2023" panelstatus="closed"%}}
-<rpc-table url="Language-other%_ACS5YR2023.csv" 
+<rpc-table url="Language-other_ACS5YR2023.csv" 
 table-title="Language Spoken by Household Other Than English, 2023" 
 text-alignment="1,l" 
 switch="false" 
