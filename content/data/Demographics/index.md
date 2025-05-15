@@ -160,7 +160,7 @@ Champaign Urbana, and Savoy all report slightly lower percentages of households 
 url="Language_ACS5YR2023.csv"
 chart-title="Language Spoken at Home in MPA, 2023"
 type="horizontalbar"
-switch="false"
+switch="true"
 colors="blue,orange,red,green,indigo,lime,#bf96e3"
 stacked="true"
 x-label="Percentage of Population"
