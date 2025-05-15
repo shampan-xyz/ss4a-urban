@@ -106,7 +106,7 @@ The University of Illinois, while exemplary in its accessibility status, normall
 <rpc-chart
 url="Disability_S1810.csv"
 chart-title="Percent Population with Disability Characteristic, 2023"
-type="horizontalBar"
+type="verticalBar"
 switch="false"
 colors="blue,orange,red,indigo,lime,#bf96e3"
 stacked="true"
