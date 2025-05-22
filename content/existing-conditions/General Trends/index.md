@@ -62,7 +62,7 @@ Despite these improvements, severe crashes—particularly those resulting in fat
 
 **Map 2** enhances this data by highlighting crash densities and identifying high-risk areas and corridors that require continuous and targeted interventions. These graphical illustrations underscore the critical need for ongoing efforts to enhance safety. Notably, Downtown Champaign and the University District area along Green Street consistently emerge as crash hotspots.
 
-<image src="2. Heatmap_250306.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
+<image src="Map_2.png" alt="Map showing intensity of crashes in the Metropolitan Planning Area, which the most concentrated in the University District." attr= "Map 2: Crash Density in MPA" attrlink="https://ccrpc.org/">
 
 
 ## Fatal Crashes
@@ -91,6 +91,13 @@ source="CUUATS"></rpc-table>
 
 Fatal crashes are predominantly concentrated along major traffic corridors such as Bradley Avenue in Champaign and University Avenue in Urbana, as depicted in **Map 3** and **Map 4**. These areas are critical transportation routes that experience high traffic volumes and complex movement patterns, heightening the risk of severe incidents. Despite a general decrease in total crash numbers, the proportion of fatal crashes has not shown a consistent decline. Vulnerable road users, including pedestrians and bicyclists, constituted 20.73% and 6.10% of all fatalities during the period studied, as shown in **Table 3**.
 
+
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-location-of-fatal-crashes-by-roadway-function-in-mpa-2014-2023/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the fatal crash locations by roadway functio in the MPA from 2014 to 2023.
+</iframe>
+
+<br>
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 3: Fatalities by Road User Type in the MPA, 2014-2023" panelstatus="closed"%}}
