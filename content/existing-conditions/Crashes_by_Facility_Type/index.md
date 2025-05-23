@@ -51,11 +51,20 @@ source="CUUATS"></rpc-table>
  colors="#1E90FF, #4B0082, #9370DB"
   source="CUUATS"></rpc-chart>
 
-**Map 10** illustrates the distribution of fatal crashes by roadway function, pinpointing high-incidence areas such as I-57, which saw the highest number of interstate crashes, and University Avenue, which had the highest count of intersection crashes. Intersection crashes represent 44% of the crashes occurring in the Champaign-Urbana MPA. Segment crashes showed a more even distribution across various locations.
+**Map 11** illustrates the distribution of fatal crashes by roadway function, pinpointing high-incidence areas such as I-57, which saw the highest number of interstate crashes, and University Avenue, which had the highest count of intersection crashes. Intersection crashes represent 44% of the crashes occurring in the Champaign-Urbana MPA. Segment crashes showed a more even distribution across various locations.
+
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-location-of-fatal-crashes-by-roadway-function-in-mpa-2014-2023/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the locations of fatal crashes by roadway function in the MPA from 2014 to 2023.
+</iframe>
 
 ### Intersection Crashes
-**Table 24** and **Figure 31** summarize intersection crashes within the MPA from 2014 to 2023. During this period, intersection-related fatal crashes totaled 30, constituting 0.26% of all crashes. Among these, 3.97% involved Type-A injuries, 12.27% involved Type-B injuries, 13.30% involved Type-C injuries, and 70.19% resulted in no injuries. As observed in the overall crash trends, intersection crashes decreased in 2020 during the COVID-19 pandemic but surged again afterward. **Map 11** delineates the severity of intersection crashes across the MPA.
+**Table 24** and **Figure 31** summarize intersection crashes within the MPA from 2014 to 2023. During this period, intersection-related fatal crashes totaled 30, constituting 0.26% of all crashes. Among these, 3.97% involved Type-A injuries, 12.27% involved Type-B injuries, 13.30% involved Type-C injuries, and 70.19% resulted in no injuries. As observed in the overall crash trends, intersection crashes decreased in 2020 during the COVID-19 pandemic but surged again afterward. **Map 12** delineates the severity of intersection crashes across the MPA.
 
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-location-of-intersection-crashes-by-severity-in-mpa-2014-2023/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the severity of intersection crashes in the MPA from 2014 to 2023.
+</iframe>
 
 {{<accordion border="true" multiselect="false" level="3">}}
   {{%accordion-content title="Table 24: Severity of Intersection Crashes in MPA, 2014-2023" panelstatus="closed"%}}
@@ -76,7 +85,8 @@ source="CUUATS"></rpc-table>
   source="CUUATS"></rpc-chart>
 
 ### Segment Crashes
-**Table 25** and **Figure 32** detail crashes along roadway segments within the MPA from 2014 to 2023. There were 37 fatal crashes due to segment crashes, accounting for 0.36% of all crashes. In terms of injuries, 3.26% were Type-A, 8.97% Type-B, 8.24% Type-C, and 79.18% resulted in no injuries. Despite the slightly higher number of fatal crashes compared to intersection crashes, the total number of injuries is lower when compared to the number of injuries at intersections.  **Map 12** illustrates the severity distribution of segment crashes.
+**Table 25** and **Figure 32** detail crashes along roadway segments within the MPA from 2014 to 2023. There were 37 fatal crashes due to segment crashes, accounting for 0.36% of all crashes. In terms of injuries, 3.26% were Type-A, 8.97% Type-B, 8.24% Type-C, and 79.18% resulted in no injuries. Despite the slightly higher number of fatal crashes compared to intersection crashes, the total number of injuries is lower when compared to the number of injuries at intersections.  **Map 13** illustrates the severity distribution of segment crashes.
+
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
