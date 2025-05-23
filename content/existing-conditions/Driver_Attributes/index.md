@@ -166,7 +166,7 @@ source="CUUATS"></rpc-table>
 
 
 ### Temporal Trends for Impaired Driver Crashes
-**Figures 20 and 21** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 7** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
+**Figures 20 and 21** display the patterns of impaired driver crashes by day and time, indicating that such incidents peak on Friday and Saturday nights, especially from 8 PM to 4 AM. This aligns with late-night social activities. **Map 10** pinpoints these crashes to areas with high activity, including Downtown Champaign, Urbana, and the University District, highlighting zones where safety interventions could be most effective.
 
 
  <rpc-chart url="Fig 21. Day of Week Impaired Driver Crashes.csv"
@@ -188,5 +188,10 @@ source="CUUATS"></rpc-table>
   y-max="30"
   type="line" 
   source="CUUATS"></rpc-chart>
+
+  <iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-weekend-night-crashes-involving-impaired-drivers/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the weekend crash locations of impaired drivers in the MPA from 2014 to 2023.
+</iframe>
 
 <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/pedestrian_crashes/" class="button">NEXT: Pedestrian Crashes</a>

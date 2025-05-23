@@ -35,7 +35,7 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-**Map 9** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.
+<!--**Map 12** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.-->
 
 ### Age and Gender Distribution of Bicyclists Involved in Crashes
 **Figure 27** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 27** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.

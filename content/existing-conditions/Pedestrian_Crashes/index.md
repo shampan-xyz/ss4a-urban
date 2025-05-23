@@ -36,7 +36,8 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-**Map 8** highlights the areas with the highest density of pedestrian crashes with injuries, particularly in the University District, identifying University Avenue, Lincoln Avenue, and Bradley Avenue as key hotspots for pedestrian crashes. 
+<!--**Map 11** highlights the areas with the highest density of pedestrian crashes with injuries, particularly in the University District, identifying University Avenue, Lincoln Avenue, and Bradley Avenue as key hotspots for pedestrian crashes. 
+-->
 
 ### Age and Gender Distribution of Pedestrians Involved in Crashes
 **Figures 23 and 24** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who represent the highest percentage of pedestrian crash involvement.

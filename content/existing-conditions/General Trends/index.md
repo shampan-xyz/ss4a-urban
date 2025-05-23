@@ -139,8 +139,10 @@ source="CUUATS"></rpc-table>
 
 **Map 5** highlights the spatial distribution of severe crashes across the MPA. Key corridors such as University Avenue, Springfield Avenue, Prospect Avenue, Cunningham Avenue, and Bradley Avenue consistently show a higher frequency of severe incidents, a reflection of the high traffic volumes and complex traffic patterns in these areas.
 
-
-
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-severe-crashes-in-mpa-2014-2023/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the severe crash locations in the MPA from 2014 to 2023.
+</iframe>
 
 <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/crash_rate_and_factors/" class="button">NEXT: Crash Rates and Factors</a>
 
