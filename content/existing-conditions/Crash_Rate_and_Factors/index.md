@@ -169,12 +169,17 @@ source="CUUATS"></rpc-table>
 
 **Maps 6-9** visualize the spatial patterns of major collision types, showing high concentrations of front to rear and turning crashes on the Prospect Avenue Corridor north of Bradley Avenue and in downtown Champaign. Front to rear crashes are also predominant on Lincoln Avenue between Nevada and Michigan in Urbana. This pattern suggests that high traffic density and complex driving environments contribute significantly to these incidents. Angle crashes are notably prevalent in downtown areas, likely due to complex intersections and significant pedestrian movement. Fixed object crashes, though more evenly distributed, still occur predominantly in downtown areas, indicating potential issues with road design and signage visibility. 
 
-<image src="Map 6.png" alt="Map showing intensity of front and rear crashes in the Metropolitan Planning Area." attr= "Map 6: Heat Map of Front and Rear Crashes in MPA, 2014-2023" attrlink="https://ccrpc.org/">
+<br>
+<image src="Map_6.png" alt="Map showing intensity of front and rear crashes in the Metropolitan Planning Area." attr= "Map 6: Heat Map of Front and Rear Crashes in MPA, 2014-2023" attrlink="https://ccrpc.org/">
 
+<br>
 <image src="Map_7.png" alt="Map showing intensity of turning crashes in the Metropolitan Planning Area." attr= "Map 7: Heat Map of Turning Crashes in MPA, 2014-2023" attrlink="https://ccrpc.org/">
+
+<br>
 
 <image src="Map_8.png" alt="Map showing intensity of angle crashes in the Metropolitan Planning Area." attr= "Map 8: Heat Map of Angle Crashes in MPA, 2014-2023" attrlink="https://ccrpc.org/">
 
+<br>
 <image src="Map_9.png" alt="Map showing intensity of fixed object crashes in the Metropolitan Planning Area." attr= "Map 9: Heat Map of Fixed Object Crashes in MPA, 2014-2023" attrlink="https://ccrpc.org/">
 
 
