@@ -1,7 +1,6 @@
 ---
 title: Home
 draft: false
-bannerHeading: "Champaign-Urbana Urban Area Safety Plan"
 ---
 
 <style>
