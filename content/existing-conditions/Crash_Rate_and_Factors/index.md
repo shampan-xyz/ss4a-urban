@@ -15,15 +15,6 @@ Analyzing the crash rate relative to vehicle miles traveled (VMT) within the Cha
 
 From 2014 to 2023, the MPA's crash rate demonstrated a general decline, underscoring the effectiveness of ongoing safety initiatives despite some yearly fluctuations in crash totals. **Table 5** summarizes annual crash rates per VMT from 2014-2023. **Figure 6** details the crash rate per 100 million VMT, highlighting a significant decrease in 2020 due to reduced travel during the COVID-19 pandemic. However, crash rates returned 2019 levels in subsequent years as traffic volumes normalized.
 
-{{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 5: Crashes by Severity Type in MPA, 2014-2023" panelstatus="closed"%}}
-<rpc-table url="Table 5. Crashes by Severity Type in MPA, 2014-2023.csv" 
-table-title="Table 5: Crashes by Severity Type in MPA, 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS; *Illinois Travel Statistics Report"></rpc-table> 
-  {{%/accordion-content%}}
-  {{</accordion>}}
 
 <rpc-chart url="Fig 7. Crashes per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 6: Crashes per 100 Million VMT in the MPA 2014-2023"
@@ -35,6 +26,16 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   y-max="300"
   type="line" 
   source="CUUATS"></rpc-chart>
+
+  {{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 5: Crashes by Severity Type in MPA, 2014-2023" panelstatus="closed"%}}
+<rpc-table url="Table 5. Crashes by Severity Type in MPA, 2014-2023.csv" 
+table-title="Table 5: Crashes by Severity Type in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS; *Illinois Travel Statistics Report"></rpc-table> 
+  {{%/accordion-content%}}
+  {{</accordion>}}
 
 
 An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 7 and 8**, indicates that fatal crash rates peaked during the pandemic. Additionally, severe crash rates also increased slightly, pointing to continued challenges in managing fatal crashes under specific circumstances like those experienced during COVID-19 in the MPA.

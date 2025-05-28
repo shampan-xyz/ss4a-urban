@@ -11,7 +11,18 @@ weight: 28
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-**Table 21** and **Figure 26** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
+**Figure 26** and **Table 21** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
+
+ <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
+  chart-title="Figure 26: Total Crashes Involving Bicyclists in MPA, 2014-2023"
+  colors= "#00008B"
+  legend="false"
+  y-min="0"
+  y-max="60"
+  x-label="Year"
+  y-label="Total Crashes Involving Bicyclists"
+  type="line" 
+  source="CUUATS"></rpc-chart>
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
@@ -24,16 +35,6 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
- <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
-  chart-title="Figure 26: Total Crashes Involving Bicyclists in MPA, 2014-2023"
-  colors= "#00008B"
-  legend="false"
-  y-min="0"
-  y-max="60"
-  x-label="Year"
-  y-label="Total Crashes Involving Bicyclists"
-  type="line" 
-  source="CUUATS"></rpc-chart>
 
 <!--**Map 12** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.-->
 
