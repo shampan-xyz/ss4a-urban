@@ -37,7 +37,7 @@ source="CUUATS"></rpc-table>
 
 The map below highlights the areas with the highest density of pedestrian crashes with injuries, particularly in the University District, identifying University Avenue, Lincoln Avenue, and Bradley Avenue as key hotspots for pedestrian crashes. 
 
-<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-severe-crashes-in-mpa-2014-2023/"
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-pedestrian-crashes-by-severity-in-mpa-2014-2023/"
   width="100%" height="600" allowfullscreen="true">
   Map showing the pedestrians crash locations in the MPA from 2014 to 2023.
 </iframe>

@@ -38,7 +38,7 @@ source="CUUATS"></rpc-table>
 
 The map below visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.
 
-<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-severe-crashes-in-mpa-2014-2023/"
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-bicyclist-crashes-by-severity-in-mpa-2014-2023/"
   width="100%" height="600" allowfullscreen="true">
   Map showing the bicycle crash locations in the MPA from 2014 to 2023.
 </iframe>
