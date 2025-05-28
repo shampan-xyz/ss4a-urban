@@ -13,16 +13,15 @@ weight: 10
 
 
 <b> Crash severity is categorized into four types:</b>
-<p style="border-width:2px; border-style:solid; border-color:black; background: #81ba5a ; color: black; padding: 1.5em;">- <b>Fatality</b>: A death that results from a traffic crash.<br><br>
-- <b>A-Injury (incapacitating injuries):</b>
+<p style="border-width:1px; border-style:solid; border-color:black; background: #32bdba  ; color: black; padding: 1.25em;"><b>Fatality</b>: A death that results from a traffic crash.<br><br>
+<b>A-Injury (incapacitating injuries):</b>
 Any injury, other than a fatal injury, that prevents the injured person from walking, driving or normally continuing the activities he/she was capable of performing before the injury occurred.<i> Includes severe lacerations, broken limbs, skull or chest injuries, and abdominal injuries.</i><br><br>
-- <b>B-Injury (non-incapacitating injuries):</b> Any injury, other than a fatal or incapacitating injury, that is evident to observers at the scene of the crash. 
+<b>B-Injury (non-incapacitating injuries):</b> Any injury, other than a fatal or incapacitating injury, that is evident to observers at the scene of the crash. 
 <i>Includes lump on the head, abrasions, bruises, or minor lacerations.</i><br><br>
-- <b>C-Injury (reported/not evident injuries):</b> Any injury reported or claimed that is not either an “A,” “B” or fatal injury. <i>Includes momentary unconsciousness, claims of injuries not evident, limping, complaints of pain, nausea and hysteria.</i></p>
+<b>C-Injury (reported/not evident injuries):</b> Any injury reported or claimed that is not either an “A,” “B” or fatal injury. <i>Includes momentary unconsciousness, claims of injuries not evident, limping, complaints of pain, nausea and hysteria.</i></p><br>
 This categorization has provided a structured framework for analyzing crash trends and directing safety measures more effectively based on injury severity.
 
 <br>
-
 
 <hr>
 
