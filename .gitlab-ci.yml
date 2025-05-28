@@ -8,7 +8,7 @@ test:
   script:
     - mkdir -p themes/plandocument-ss4a-urban
     - cd themes/plandocument-ss4a-urban
-    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
+    - wget "https://gitlab.com/api/v4/projects/70285025/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
     - unzip plandocument-ss4a-urban-$theme_version.zip
     - cd ../..
     - hugo
@@ -19,7 +19,7 @@ pages:
   script:
     - mkdir -p themes/plandocument-ss4a-urban
     - cd themes/plandocument-ss4a-urban
-    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
+    - wget "https://gitlab.com/api/v4/projects/70285025/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
     - unzip plandocument-ss4a-urban-$theme_version.zip
     - cd ../..
     - hugo
