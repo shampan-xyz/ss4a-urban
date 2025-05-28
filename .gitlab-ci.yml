@@ -6,10 +6,10 @@ variables:
 
 test:
   script:
-    - mkdir -p themes/plandocument-ss4a-urban
-    - cd themes/plandocument-ss4a-urban
-    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
-    - unzip plandocument-ss4a-urban-$theme_version.zip
+    - mkdir -p themes
+    - cd themes
+    - git clone https://gitlab.com/ccrpc/plandocument-ss4a-urban
+    - cd plandocument-ss4a-urban
     - cd ../..
     - hugo
   except:
@@ -17,10 +17,10 @@ test:
 
 pages:
   script:
-    - mkdir -p themes/plandocument-ss4a-urban
-    - cd themes/plandocument-ss4a-urban
-    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
-    - unzip plandocument-ss4a-urban-$theme_version.zip
+    - mkdir -p themes
+    - cd themes
+    - git clone https://gitlab.com/ccrpc/plandocument-ss4a-urban
+    - cd plandocument-ss4a-urban
     - cd ../..
     - hugo
   artifacts:
