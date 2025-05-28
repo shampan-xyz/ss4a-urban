@@ -11,18 +11,7 @@ weight: 28
  .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
 </style>
 
-**Table 21** and **Figure 26** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
-
-
-{{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023" panelstatus="closed"%}}
-<rpc-table url="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv" 
-table-title="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023" 
-text-alignment="1,l" 
-switch="false" 
-source="CUUATS"></rpc-table>   
-  {{%/accordion-content%}}
-  {{</accordion>}}
+**Figure 26** and **Table 21** provide a summary of crashes involving bicyclists from 2014 to 2023. During this period, there were 5 bicycle fatalities within the MPA. Among injuries sustained by bicyclists, 8.89% were severe (Type A), 68.89% moderate (Type B), and 20% minor (Type C). Similar to pedestrian crashes, most bicyclists involved in crashes sustained injuries, though the injury rate is lower than that observed for pedestrians.
 
  <rpc-chart url="Fig 27. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv"
   chart-title="Figure 26: Total Crashes Involving Bicyclists in MPA, 2014-2023"
@@ -35,7 +24,24 @@ source="CUUATS"></rpc-table>
   type="line" 
   source="CUUATS"></rpc-chart>
 
-<!--**Map 12** visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.-->
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023" panelstatus="closed"%}}
+<rpc-table url="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023.csv" 
+table-title="Table 21. Total Crashes Involving Bicyclists in MPA, 2014-2023" 
+text-alignment="1,l" 
+switch="false" 
+source="CUUATS"></rpc-table>   
+  {{%/accordion-content%}}
+  {{</accordion>}}
+
+
+The map below visualizes the severity of injuries among bicyclists involved in crashes. High-crash bicyclist corridors for east-west travel include Kirby Avenue, Florida Avenue, Springfield Avenue, Green Street, and Bradley Avenue. For north-south travel, significant corridors include Lincoln Avenue, Neil Street, Dunlap Avenue/US45 South, Prospect Avenue, and Mattis Avenue.
+
+<iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-severe-crashes-in-mpa-2014-2023/"
+  width="100%" height="600" allowfullscreen="true">
+  Map showing the bicycle crash locations in the MPA from 2014 to 2023.
+</iframe>
 
 ### Age and Gender Distribution of Bicyclists Involved in Crashes
 **Figure 27** and **Table 22** detail the age and gender distribution of bicyclists involved in crashes within the Champaign-Urbana MPA. As shown in **Table 22**, the age groups most frequently involved are ages 15 to 34. **Figure 27** specifically highlights that males are disproportionately involved in bicycle crashes in the Champaign-Urbana MPA, further supporting the need for targeted safety interventions for this demographic.
