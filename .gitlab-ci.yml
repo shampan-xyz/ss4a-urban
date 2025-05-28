@@ -1,12 +1,15 @@
 # All available Hugo versions are listed here: https://gitlab.com/pages/hugo/container_registry
-image: registry.gitlab.com/pages/hugo:latest
+image: registry.gitlab.com/ccrpc/plandocument/hugo
+
+variables:
+  theme_version: "0.1.24"
 
 test:
   script:
-    - mkdir -p themes
-    - cd themes
-    - git clone https://gitlab.com/ccrpc/plandocument-ss4a-urban
-    - cd plandocument-ss4a-urban
+    - mkdir -p themes/plandocument-ss4a-urban
+    - cd themes/plandocument-ss4a-urban
+    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
+    - unzip plandocument-ss4a-urban-$theme_version.zip
     - cd ../..
     - hugo
   except:
@@ -14,10 +17,10 @@ test:
 
 pages:
   script:
-    - mkdir -p themes
-    - cd themes
-    - git clone https://gitlab.com/ccrpc/plandocument-ss4a-urban
-    - cd plandocument-ss4a-urban
+    - mkdir -p themes/plandocument-ss4a-urban
+    - cd themes/plandocument-ss4a-urban
+    - wget "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$theme_version/plandocument-ss4a-urban-$theme_version.zip"
+    - unzip plandocument-ss4a-urban-$theme_version.zip
     - cd ../..
     - hugo
   artifacts:
