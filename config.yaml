@@ -1,6 +1,6 @@
 baseURL: https://ccrpc.gitlab.io/ss4a-urban
 languageCode: en-us
-title: Safe Streets for All
+title: Champaign-Urbana Urban Area Safety Plan
 theme: plandocument
 params:
   analytics:
