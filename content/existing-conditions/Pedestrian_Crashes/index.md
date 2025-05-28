@@ -39,7 +39,7 @@ The map below highlights the areas with the highest density of pedestrian crashe
 
 <iframe src="https://maps.ccrpc.org/ss4a-mpa-locations-of-severe-crashes-in-mpa-2014-2023/"
   width="100%" height="600" allowfullscreen="true">
-  Map showing the severe crash locations in the MPA from 2014 to 2023.
+  Map showing the pedestrians crash locations in the MPA from 2014 to 2023.
 </iframe>
 
 ### Age and Gender Distribution of Pedestrians Involved in Crashes
