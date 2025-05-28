@@ -1,8 +1,8 @@
 Import-Module Microsoft.PowerShell.Archive
 
-$themeDir = "themes/plandocument"
+$themeDir = "themes/plandocument-ss4a-urban"
 $themeVersion = "0.1.8"
-$zipUrl = "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument/$themeVersion/plandocument-$themeVersion.zip"
+$zipUrl = "https://gitlab.com/api/v4/projects/9642800/packages/generic/plandocument-ss4a-urban/$themeVersion/plandocument-ss4a-urban-$themeVersion.zip"
 
 Write-Host "Deleting old version..."
 Remove-Item $PSScriptRoot\$themeDir -Recurse -ErrorAction Ignore
