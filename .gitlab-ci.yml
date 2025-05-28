@@ -1,5 +1,5 @@
 # All available Hugo versions are listed here: https://gitlab.com/pages/hugo/container_registry
-image: registry.gitlab.com/ccrpc/plandocument-ss4a-urban/hugo
+image: registry.gitlab.com/ccrpc/plandocument/hugo
 
 variables:
   theme_version: "0.1.23"
