@@ -5,6 +5,8 @@ theme: plandocument-ss4a-urban
 params:
   analytics:
     measurementId: "G-G42XR2FZBG"
+  header:
+    logo: Urban Logo no text.png
   agency:
     name: Champaign Urbana Urbanized Area Transportation Study
     logo: img/cuuats-logo.svg
