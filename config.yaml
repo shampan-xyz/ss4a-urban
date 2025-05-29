@@ -7,6 +7,7 @@ params:
     measurementId: "G-G42XR2FZBG"
   header:
     logo: Urban Logo no text.png
+    logoUrl: https://ccrpc.gitlab.io/ss4a-urban/
   agency:
     name: Champaign Urbana Urbanized Area Transportation Study
     logo: img/cuuats-logo.svg
