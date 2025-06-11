@@ -16,23 +16,5 @@ This webpage serves as the official plan and the source of its findings. Explore
 
   <a href="https://ccrpc.gitlab.io/ss4a-urban/introduction/about/" class="button">Learn More!</a>
 
-<br>
-<Br>
 
-## Tips on navigating the webplan
-The webplan utilizes several interactive features to present data. See the tips below on how to navigate these features of the plan.
 
-<img style="padding:0px;border: 2px solid black;" 
-src= "1.png" 
-alt="Instructions telling viewers to hover over the graphs to view datapoints."
-position="right">
-
-<img style="padding:0px;border: 2px solid black;" 
-src= "2.png" 
-alt="Instructions telling viewers to click the +/- sign to expand and close the tables."
-position="right">
-
-<img style="padding:0px;border: 2px solid black;" 
-src= "3.png" 
-alt="Instructions telling viewers how to use the interactive maps."
-position="right">
