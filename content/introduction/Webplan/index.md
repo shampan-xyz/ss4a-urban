@@ -25,7 +25,11 @@ position="right">
 <br>
 
 ## Tables
-Tables are highlighted in bold as they appear within the text. The tables are a supplement to and expand upon the data shown in the figures/graphs. Since the tables contain large amounts of data, they are collapsable on the webplan. To view the tables, click on the + (plus sign) next to the table title and the table will expand. To close the table, click on the – (minus sign) next to the table title and the table will close. 
+Tables are highlighted in bold as they appear within the text. The tables are a supplement to and expand upon the data shown in the figures/graphs. Since the tables contain large amounts of data, they are collapsable on the webplan. 
+
+To view the tables, click on the + (plus sign) next to the table title and the table will expand. 
+
+To close the table, click on the – (minus sign) next to the table title and the table will close. 
 
 
 <img style="padding:0px;border: 2px solid black;" 
@@ -37,8 +41,11 @@ position="right">
 
 ## Maps
 Most of the maps featured on the webplan are interactive, meaning you can examine the data in more detail compared to a static image. Each map is placed appropriately within the text and titled pertaining to the data it presents. The title is found at the top of the map. To view the map legend, click the icon in the lefthand corner of the map. 
+
 Each of the map features can be viewed individually by turning each “on” and “off” from the legend. To do so, click the button next to each feature layer. The layer is “on” when the button is blue and “off” when it appears gray. 
+
 Zoom in/out of the map using the scroll function on your computer/mouse. Move around the map by clicking and dragging your mouse.  
+
 To enable full screen mode, click the icon in the righthand corner of the map.
 
 
