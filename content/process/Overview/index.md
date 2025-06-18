@@ -48,7 +48,7 @@ body {
 
 }
 .calendar__weekday {
-    border-bottom: 1px solid rgb(203 213 225);
+    border-bottom: 1.5px solid rgb(203 213 225);
 
     justify-content: center;
     align-items: center;
@@ -58,8 +58,8 @@ body {
     text-transform: uppercase;
 }
 .calendar__day {
-    border-bottom: 1px solid rgb(203 213 225);
-    border-right: 1px solid rgb(203 213 225);
+    border-bottom: 1.5px solid rgb(203 213 225);
+    border-right: 1.5px solid rgb(203 213 225);
     font-size: 0.75rem;
     padding: 0.5rem;
     text-align: right;
@@ -69,17 +69,49 @@ body {
 }
 
 .calendar__event {
-    border-radius: 9999px;
     color: #fff;
-    height: 1.75rem;
+    height: 6rem;
+    width: 10rem;
     margin: 0.5rem;
-    padding: 0 0.5rem;
+    padding: 0.5rem;
 
     display: flex;
     align-items: center;
 }
 .calendar__event--done {
-    background: rgb(74 222 128);
+    background: #40B5AD;
+}
+
+.calendar__day:nth-child(7n + 2) {
+    grid-column: 2;
+}
+.calendar__day:nth-child(7n + 3) {
+    grid-column: 3;
+}
+.calendar__day:nth-child(7n + 4) {
+    grid-column: 4;
+}
+.calendar__day:nth-child(7n + 5) {
+    grid-column: 5;
+}
+.calendar__day:nth-child(7n + 6) {
+    grid-column: 6;
+}
+.calendar__day:nth-child(7n + 7) {
+    grid-column: 7;
+}
+
+.calendar__day:nth-child(n + 15):nth-child(-n + 21) {
+    grid-row: 3;
+}
+.calendar__day:nth-child(n + 22):nth-child(-n + 28) {
+    grid-row: 4;
+}
+.calendar__day:nth-child(n + 29):nth-child(-n + 35) {
+    grid-row: 5;
+}
+.calendar__day:nth-child(n + 36):nth-child(-n + 42) {
+    grid-row: 6;
 }
 </style>
 
@@ -89,7 +121,7 @@ body {
 The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. Phase I will begin Late Summer 2025/ Early Fall 2025. 
 
 
-<p style="border-width:2px; border-style:solid; border-color:black; background: 	#8FBC8B; color: black; padding: 1.5em;"><b>This page will be updated with future engagement efforts and events.</b></p>
+<p style="border-width:2px; border-style:solid; border-color:black; background: #8FBC8B; color: black; padding: 1.5em;"><b>This page will be updated with future engagement efforts and events.</b></p>
 
 
 
@@ -134,17 +166,25 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
     <div class="calendar__day">30</div>
     <div class="calendar__day"></div>
     <div class="calendar__day"></div>
-    <div class="calendar__day"></div>
-    <div class="calendar__day"></div>
-    <div class="calendar__day"></div>
+     <div class="calendar__day"></div>
+      <div class="calendar__day"></div>
+       <div class="calendar__day"></div>
 
 
-<!-- Events
-    <div
+<div
         class="calendar__event calendar__event--done"
-        style="grid-column: 2 / 5; grid-row: 2; margin-top: 2rem"
-    >Meeting</div> -->
+        style="grid-column: 7; grid-row: 5; margin-top: 2rem"
+    > Jettie Rhodes Day  12-4 PM </div> 
 
 </div>
 
+
+<br>
+
+
+## June Events
+
+<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: white; padding: 1.5em;"><b>Jettie Rhodes Neighborhood Day</b><BR>
+<b>Location:</b> King Park<BR>
+<b>Time:</b> 12-4 PM (CST)</p>
 
