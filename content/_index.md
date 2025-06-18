@@ -28,3 +28,4 @@ CUUATS staff is collecting public input on travel patterns and safety concerns w
 
 </p>
 
+For more information on Phase I of public outreach, including scheduled events, please visit the [Public Involvement](https://ccrpc.gitlab.io/ss4a-urban/process/overview/) page.
