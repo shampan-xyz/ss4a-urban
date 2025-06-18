@@ -33,7 +33,7 @@ body {
     border-top: 1px solid rgb(203 213 225);
     border-right: 1px solid rgb(203 213 225);
 
-    width: 56rem;
+    width: 42rem;
 }
 
 .calendar__month {
@@ -42,7 +42,7 @@ body {
     justify-content: center;
     align-items: center;
     display: flex;
-    width: 56rem;
+    width: 42rem;
 
     padding: 0.5rem 0;
     text-transform: uppercase;
@@ -54,7 +54,7 @@ body {
     justify-content: center;
     align-items: center;
     display: flex;
-    width: 8rem;
+    width: 6rem;
     padding: 0.5rem 0;
     text-transform: uppercase;
 }
@@ -62,13 +62,13 @@ body {
     border-bottom: 1.5px solid rgb(203 213 225);
     border-right: 1.5px solid rgb(203 213 225);
     font-size: 0.75rem;
-    width: 8rem;
+    width: 6rem;
     padding: 0.5rem;
     text-align: right;
 }
 .calendar__day:nth-child(7n + 7) {
     border-right: 0;
-    width: 8rem;
+    width: 6rem;
 }
 
 .calendar__event {
@@ -82,6 +82,7 @@ body {
 }
 .calendar__event--done {
     background: #40B5AD;
+    font-size: 0.75rem;
 }
 
 .calendar__day:nth-child(7n + 2) {
