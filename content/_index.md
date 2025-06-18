@@ -4,17 +4,26 @@ draft: false
 ---
 
 <style>
- .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 18px; margin: 12px 2px; cursor: pointer; }
+ .button1 { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 18px; margin: 12px 2px; cursor: pointer; }
+
+ .button2 { background-color: green; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 18px; margin: 12px 2px; cursor: pointer; }
 </style>
 
 # Welcome to the Urban Area Safety Plan!
 
 The Champaign-Urbana Urban Area Safety Plan was developed by staff from the Champaign-Urbana Urban Area Transportation Study (CUUATS), a program of CCRPC. It aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area, the region within the Champaign-Urbana Metropolitan Planning Area (MPA) boundary. The Urban Area Safety Plan presents an analysis of crash trends, identifies emphasis areas, and outlines specific strategies for each. 
 
-This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section tabs at the top of the page or clicking the button below to get started! If you have need tips on reading the webplan, visit the [Navigating Webplans](https://ccrpc.gitlab.io/ss4a-urban/introduction/webplan/) section.
+This webpage serves as the official plan and the source of its findings. Explore the plan by clicking on the section tabs at the top of the page! If you have need tips on reading the webplan, visit the [Navigating Webplans](https://ccrpc.gitlab.io/ss4a-urban/introduction/webplan/) section.
+
+<BR>
+
+## Share how safe you feel when traveling in the Champaign-Urbana Urban Area!
+**We are kicking off Phase I of Public Outreach and Engagement this summer!** CUUATS staff is collecting public input on travel patterns and safety concerns within the urban area. This feedback will inform the development of the plan and future safety improvements in the community. To provide input, follow the links below:
 
 
-  <a href="https://ccrpc.gitlab.io/ss4a-urban/introduction/about/" class="button">Learn More!</a>
+
+### <u>Take the survey here:</u>   <a href="https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=dialog" class="button1"> Safety Survey </a>
 
 
+### <u>Add a comment to our interactive map:</u>   <a href="https://ccrpc.gitlab.io/ss4a-urban/process/phase_one/" class="button2"> Comment Map </a>
 
