@@ -200,7 +200,7 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
 
 ## July Events
 
-<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: black; padding: 1.5em;"><b>Rantoul Forum Fitnes Center</b><BR>
+<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: black; padding: 1.5em;"><b>Rantoul Forum Fitness Center</b><BR>
 <b>Location:</b> Lobby<BR>
 <b>Date/Time:</b> <BR>
 Wednesday, July 16th: 11 AM - 1 PM
