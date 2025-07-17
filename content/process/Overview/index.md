@@ -177,10 +177,6 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
         style="grid-column: 5; grid-row: 4; margin-top: 2rem"
     >   Savoy Rec Center <br> 11:30a -2:30p </div> 
 
- <div
-  class="calendar__event calendar__event--done"
-        style="grid-column: 2; grid-row: 5; margin-top: 2rem"
-    >   Savoy Rec Center <br>8a -11a </div>
 
 <div
   class="calendar__event calendar__event--done"
@@ -210,7 +206,7 @@ Wednesday, July 16th: 11 AM - 1 PM
 <b>Location:</b> Lobby<BR>
 <b>Date/Time:</b> <BR>
 Thursday, July 17th: 11:30 AM - 2:30 PM
-<BR>Monday, July 21st:  8 AM - 11 AM<br>
+<BR>
 Wednesday, July 30th: 3:30 PM - 6:00 PM</p>
 
 
