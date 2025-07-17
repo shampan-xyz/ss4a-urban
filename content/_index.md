@@ -2,11 +2,41 @@
 title: Home
 draft: false
 ---
+<style>
+    #announcement-bar {
+        background-color: #FAA0A0; /* Example background color */
+        color: #000; /* Example text color */
+        text-align: center;
+        padding: 10px;
+        font-size: 16px;
+        position: sticky; /* Make it sticky at the top */
+        top: 0;
+        width: 100%;
+        z-index: 9999; /* Ensure it stays above other content */
+    }
+
+    #announcement-bar a {
+        color: #000;
+        text-decoration: none;
+        font-weight: bod;
+    }
+
+    #announcement-bar a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<body>
+    <div id="announcement-bar">
+        <a href="/promo"><b>How safe do you feel  traveling in Champaign County?</b> <b>Take survey here!</b> Open until 8/30.</a>
+    </div>
+    <!-- Rest of your page content goes here --> <br>
+</body>
 
 <style>
- .button1 { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 18px; margin: 12px 2px; cursor: pointer; }
+ .button1 { background-color: #1c87c9; border: none; color: white; padding: 10px 8px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin: 12px 2px; cursor: pointer; }
 
- .button2 { background-color: #40826D; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 18px; margin: 12px 2px; cursor: pointer; }
+ .button2 { background-color: #40826D; border: none; color: white; padding: 10px 8px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin: 12px 2px; cursor: pointer; }
 </style>
 
 # Welcome to the Urban Area Safety Plan!
@@ -18,14 +48,12 @@ This webpage serves as the official plan and the source of its findings. Explore
 <BR>
 
 ## Share how safe you feel when traveling in the Champaign-Urbana Urban Area!
-<p style="border-width:2px; border-style:solid; border-color:black; background: #FAA0A0; color: black; padding: 1.5em;"><b>We are kicking off Phase I of Public Outreach and Engagement this summer!</b>
+<b>We are kicking off Phase I of Public Outreach and Engagement this summer!</b>
 CUUATS staff is collecting public input on travel patterns and safety concerns within the urban area. This feedback will inform the development of the plan and future safety improvements in the community. To provide input, follow the links below:
 
 ### Take the survey here: <a href="https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=dialog" class="button1"> Safety Survey </a>
 
-
 ### Add a comment to our interactive map: <a href="https://ccrpc.gitlab.io/ss4a-urban/process/phase_one/" class="button2"> Comment Map </a>
 
-</p>
 
 For more information on Phase I of public outreach, including scheduled events, please visit the [Public Involvement](https://ccrpc.gitlab.io/ss4a-urban/process/overview/) page.
