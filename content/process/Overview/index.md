@@ -117,15 +117,11 @@ body {
 
 
 
-
-The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. Phase I will begin Late Summer 2025/ Early Fall 2025. 
-
-
-<p style="border-width:2px; border-style:solid; border-color:black; background: #8FBC8B; color: black; padding: 1.5em;"><b>This page will be updated with future engagement efforts and events.</b></p>
+ <p style="border-width:1px; border-style:solid; border-color:black; background: #8FBC8B; color: black; padding: 1em;">
+The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. <b>Phase I began in July 2025 and will continue through August 2025.</b> This page will continue to be updated with future engagement efforts and events.</p>
 
 
-
-<div class= "calendar__month"; style="grid-column: 1 / span 7">June Events</div>
+<div class= "calendar__month"; style="grid-column: 1 / span 7">July Events</div>
 <div class="calendar">
     <div class="calendar__weekday">Sun</div>
     <div class="calendar__weekday">Mon</div>
@@ -134,14 +130,16 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
     <div class="calendar__weekday">Thu</div>
     <div class="calendar__weekday">Fri</div>
     <div class="calendar__weekday">Sat</div>
+    <div class="calendar__day"></div>
+    <div class="calendar__day"></div>
     <div class="calendar__day">1</div>
     <div class="calendar__day">2</div>
     <div class="calendar__day">3</div>
     <div class="calendar__day">4</div>
     <div class="calendar__day">5</div>
     <div class="calendar__day">6</div>
-    <div class="calendar__day">7</div>
-    <div class="calendar__day">8</div>
+     <div class="calendar__day">7</div>
+      <div class="calendar__day">8</div>
     <div class="calendar__day">9</div>
     <div class="calendar__day">10</div>
     <div class="calendar__day">11</div>
@@ -164,17 +162,35 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
     <div class="calendar__day">28</div>
     <div class="calendar__day">29</div>
     <div class="calendar__day">30</div>
-    <div class="calendar__day"></div>
+    <div class="calendar__day">31</div>
     <div class="calendar__day"></div>
      <div class="calendar__day"></div>
-      <div class="calendar__day"></div>
-       <div class="calendar__day"></div>
+      
 
 
 <div
         class="calendar__event calendar__event--done"
-        style="grid-column: 7; grid-row: 5; margin-top: 2rem"
-    > Jettie Rhodes Day  12-4 PM </div> 
+        style="grid-column: 4; grid-row: 4; margin-top: 2rem"
+    >   Rantoul Forum Fitness Center 11a -1p </div> 
+<div
+  class="calendar__event calendar__event--done"
+        style="grid-column: 5; grid-row: 4; margin-top: 2rem"
+    >   Savoy Rec Center <br> 11:30a -2:30p </div> 
+
+ <div
+  class="calendar__event calendar__event--done"
+        style="grid-column: 2; grid-row: 5; margin-top: 2rem"
+    >   Savoy Rec Center <br>8a -11a </div>
+
+<div
+  class="calendar__event calendar__event--done"
+        style="grid-column: 4; grid-row: 5; margin-top: 2rem"
+    >   Rantoul Forum Fitness Center 4:30p - 6:30p </div>
+<div
+  class="calendar__event calendar__event--done"
+        style="grid-column: 4; grid-row: 6; margin-top: 2rem"
+    >   Savoy Rec Center <br>3:30p -6p </div>
+
 
 </div>
 
@@ -182,9 +198,20 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
 <br>
 
 
-## June Events
+## July Events
 
-<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: white; padding: 1.5em;"><b>Jettie Rhodes Neighborhood Day</b><BR>
-<b>Location:</b> King Park<BR>
-<b>Time:</b> 12-4 PM (CST)</p>
+<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: black; padding: 1.5em;"><b>Rantoul Forum Fitnes Center</b><BR>
+<b>Location:</b> Lobby<BR>
+<b>Date/Time:</b> <BR>
+Wednesday, July 16th: 11 AM - 1 PM
+<BR>Wednesday, July 23rd:  4:30 PM - 6:30 PM</p>
+
+<p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: black; padding: 1.5em;"><b>Savoy Recreation Center</b><BR>
+<b>Location:</b> Lobby<BR>
+<b>Date/Time:</b> <BR>
+Thursday, July 17th: 11:30 AM - 2:30 PM
+<BR>Monday, July 21st:  8 AM - 11 AM<br>
+Wednesday, July 30th: 3:30 PM - 6:00 PM</p>
+
+
 
