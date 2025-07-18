@@ -47,3 +47,62 @@ position="right">
 <blockquote>
   <footer>- Image: <cite>USDOT</cite></footer>
 </blockquote>
+
+
+## Safety Action Plan Requirements (USDOT)
+
+A successful Action Plan includes seven key components, which are provided by the [USDOT](https://www.transportation.gov/grants/ss4a/comprehensive-safety-action-plans#nofo-table-1:~:text=Action%20Plan%20Components%20Explained%20(NOFO%20Table%201)). 
+
+### The 7 componenents of an Action Plan include the following:
+<h4 id="###Leadership Commitment and Goal Setting">1. Leadership Commitment and Goal Setting</h4>
+<h4 id="###Planning structure">2. Planning structure</h4>
+<h4 id="###Safety analysis">3. Safety analysis</h4>
+<h4 id="###Engagement and collaboration">4. Engagement and collaboration</h4>
+<h4 id="###Policy and process changes">5. Policy and process changes</h4>
+<h4 id="###Strategy and project selections">6. Strategy and project selections</h4>
+<h4 id="###Progress and transparency">7. Progress and transparency</h4>
+<br>
+<hr>
+<b>The following sections describe each component in more detail:</b>
+
+### Leadership Commitment and Goal Setting
+Leadership commitment and goal setting is an official public commitment (e.g., resolution, policy, ordinance) by a high-ranking official and/or governing body (e.g., mayor, city council, Tribal council, metropolitan planning organization [MPO] policy board) to an eventual goal of zero roadway fatalities and serious injuries.
+
+The commitment must include a goal and timeline for eliminating roadway fatalities and serious injuries achieved through one, or both, of the following:
+
+  1. The target date for achieving zero roadway fatalities and serious injuries, or
+  2. A percentage reduction of roadway fatalities and serious injuries by a specific date with an eventual goal of eliminating roadway fatalities and serious injuries.
+
+### Planning Structure
+A <B>planning structure</B> is a committee, task force, implementation group, or similar body charged with oversight of the Action Plan development, implementation, and monitoring.
+
+### Safety Analysis
+<B>Safety analysis</B> is analysis of existing conditions and historical trends that provides a baseline level of crashes involving fatalities and serious injuries across a jurisdiction, locality, Tribe, or region.
+
+It includes an analysis of locations where there are crashes and the severity of the crashes, as well as contributing factors and crash types by relevant road users (e.g., motorists, pedestrians, transit users).
+
+Analysis of systemic and specific safety needs is also performed, as needed (e.g., high-risk road features, specific safety needs of relevant road users, public health approaches, analysis of the built environment, demographics, and structural issues).
+
+To the extent practical, the analysis should include all roadways within the jurisdiction, without regard for ownership. Based on the analysis performed, a geospatial identification of higher-risk locations is developed (a high-injury network or equivalent).
+
+### Engagement and Collaboration
+<B>Engagement and collaboration</B> involve robust engagement with the public and relevant stakeholders, including the private sector and community groups, that allows for both community representation and feedback. Information received from engagement and collaboration is analyzed and incorporated into the Action Plan.
+
+Overlapping jurisdictions are included in the process. Plans and processes are coordinated and aligned with other governmental plans and planning processes to the extent practicable.
+
+### Policy and Process Changes
+<B>Policy and process changes</B> include assessment of current policies, plans, guidelines, and/or standards (e.g., manuals) to identify opportunities to improve how processes prioritize transportation safety. The Action Plan discusses implementation through the adoption of revised or new policies, guidelines, and/or standards, as appropriate.
+
+### Strategy and Project Selections
+<B>Strategy and project selections</B> include identification of a comprehensive set of projects and strategies—shaped by data, the best available evidence and noteworthy practices, and stakeholder input—that will address the safety problems described in the Action Plan. These strategies and countermeasures focus on a Safe System Approach and effective interventions and consider multidisciplinary activities.
+
+To the extent practicable, data limitations are identified and mitigated.
+
+Once identified, the projects and strategies are prioritized in a list that provides time ranges for when the strategies and countermeasures will be deployed (e.g., short-, mid-, and long-term timeframes). The list should include specific projects and strategies, or descriptions of programs of projects and strategies, and explains prioritization criteria used. The list should contain interventions focused on infrastructure, behavioral, and/or operational safety.
+
+### Progress and Transparency
+<B>Progress and transparency</B> is a method to measure progress over time after an Action Plan is developed or updated, including outcome data. It’s a means to ensure ongoing transparency is established with residents and other relevant stakeholders.
+
+The approach must include, at a minimum, annual public and accessible reporting on progress toward reducing roadway fatalities and serious injuries and public posting of the Action Plan online.
+
+-From the USDOT <i>Comprehensive Safety Action Plans</i> [webpage](https://www.transportation.gov/grants/ss4a/comprehensive-safety-action-plans#nofo-table-1), updated April 10,2025. 

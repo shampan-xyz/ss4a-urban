@@ -62,7 +62,7 @@ Overall, the racial makeup of the Champaign and Urbana populations remains more 
 
 <rpc-chart
 url="Race_Percent_ACS5YR2023.csv"
-chart-title="Race in MPA Municipalities, 2023"
+chart-title="Race in Select MPA Municipalities, 2023"
 type="bar"
 switch="false"
 colors="blue,orange,red,green,indigo,lime,#bf96e3"
@@ -210,6 +210,7 @@ source="U.S. Census Bureau; American Community Survey, 2019-2023 American Commun
 
 
 ## Commuting Behavior
+The following figures display the commuting behavior in the MPA. The blue line in the "Mean Travel Time to Work in MPA, 2023" graphic represents the National Mean Travel Time in 2023, which was 26.3 minutes. As shown, the municipalities in the MPA have a lower mean travel time when compared nationally. 
 
 <rpc-chart url="Mean-travel-time-work-ACS5YR23.csv"
 chart-title="Mean Travel Time to Work in MPA, 2023"
