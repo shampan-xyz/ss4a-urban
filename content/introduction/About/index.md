@@ -53,7 +53,7 @@ position="right">
 
 A successful Action Plan includes seven key components, which are provided by the [USDOT](https://www.transportation.gov/grants/ss4a/comprehensive-safety-action-plans#nofo-table-1:~:text=Action%20Plan%20Components%20Explained%20(NOFO%20Table%201)). 
 
-### The 7 componenents of an Action Plan include the following:
+### The 7 components of an Action Plan include the following:
 <h4 id="###Leadership Commitment and Goal Setting">1. Leadership Commitment and Goal Setting</h4>
 <h4 id="###Planning structure">2. Planning structure</h4>
 <h4 id="###Safety analysis">3. Safety analysis</h4>
@@ -66,7 +66,7 @@ A successful Action Plan includes seven key components, which are provided by th
 <b>The following sections describe each component in more detail:</b>
 
 ### Leadership Commitment and Goal Setting
-Leadership commitment and goal setting is an official public commitment (e.g., resolution, policy, ordinance) by a high-ranking official and/or governing body (e.g., mayor, city council, Tribal council, metropolitan planning organization [MPO] policy board) to an eventual goal of zero roadway fatalities and serious injuries.
+<b>Leadership commitment and goal setting</b> is an official public commitment (e.g., resolution, policy, ordinance) by a high-ranking official and/or governing body (e.g., mayor, city council, Tribal council, metropolitan planning organization [MPO] policy board) to an eventual goal of zero roadway fatalities and serious injuries.
 
 The commitment must include a goal and timeline for eliminating roadway fatalities and serious injuries achieved through one, or both, of the following:
 
