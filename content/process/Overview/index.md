@@ -181,7 +181,7 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
 <div
   class="calendar__event calendar__event--done"
         style="grid-column: 4; grid-row: 5; margin-top: 2rem"
-    >   Rantoul Forum Fitness Center 4:30p - 6:30p </div>
+    >   Rantoul Forum Fitness Center 4:30p -6:30p </div>
 <div
   class="calendar__event calendar__event--done"
         style="grid-column: 4; grid-row: 6; margin-top: 2rem"
