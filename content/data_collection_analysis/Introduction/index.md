@@ -1,0 +1,90 @@
+---
+title: "Introduction"
+draft: false
+weight: 5
+---
+
+<style>
+     .button { background-color: #1c87c9; border: none; color: white; padding: 10px 10px; text-align: center; text-decoration: none; display: inline-block; font-size: 15px; margin: 4px 2px; cursor: pointer; }
+</style>
+
+An in-depth analysis of traffic crashes within the Champaign-Urbana Metropolitan Planning Area (MPA) was performed for the decade spanning 2014 to 2023, using comprehensive data provided by the Illinois Department of Transportation (IDOT). This analysis offers detailed insights into crash patterns in our commuinity.
+
+**Map 1** illustrates the boundaries of the Champaign-Urbana MPA used in this analysis. CUUATS staff considered an array of topics when examining crash data, such crash severity, weather and lighting conditions, and roadway facility types, to identify opportunities for improving transportation safety in the MPA.
+
+<img style="padding:1px;border: 5px solid black;" 
+src= "Map_1.png" 
+alt="Map depicting the study area, which includes Champaign, Urbana, Mahomet, Tolono, Savoy, and Bondville."
+attr="CUUATS"
+position="right">
+
+The crash analysis aligns with the strategic objectives of the [Long-Range Transportation Plan (LRTP) 2050](https://ccrpc.gitlab.io/lrtp-2050), emphasizing Vision Zero goals to eliminate traffic fatalities and serious injuries. By identifying crash hotspots and underlying risk factors, it supports data-driven decision-making and actionable safety improvements tailored to the Champaign-Urbana MPA. These efforts are essential in fostering a safer and more resilient transportation network for all road users.
+
+The following pages provide the findings of the crash analysis. After reviewing the crash data comparison between the United States, Illinois, and Champaign County below, use the blue buttons to navigate to the remaining pages.
+
+## Crashes 2014-2023: Compared to United States and State of Illinois
+
+<rpc-chart url="Crashes_Injuries_per_100k_Compared_2023.csv"
+type="bar"
+stacked="false"
+minBarLength="2"
+colors="#94959c, #a6adb7, #b7c6d1"
+legend-position="top"
+legend="false"
+x-label=""
+y-label="Crashes per 100,000 Population"
+tooltip-intersect="true"
+chart-title="Crashes and Injuries per 100,000 Population, 2023"
+source="CUUATS">
+</rpc-chart> 
+
+
+<rpc-chart url="Fatal_Crashes_per_100k_Compared_2023.csv"
+type="bar"
+stacked="false"
+minBarLength="2"
+colors="#94959c, #a6adb7, #b7c6d1"
+legend-position="top"
+legend="false"
+x-label=""
+y-label="Crashes per 100,000 Population"
+tooltip-intersect="true"
+chart-title="Fatal Crashes and Fatalities per 100,000 Population, 2023"
+source="CUUATS">
+</rpc-chart> 
+
+
+ <rpc-chart url="Crashes_per_100m_vmt_2014-2023.csv"
+  chart-title="Number of Crashes per 100 Million Vehicle Miles Traveled, 2014-2023"
+  switch="false"
+  colors="#94959c, #a6adb7, #b7c6d1"
+  x-label=""
+  y-label="Number of Crashes per 100M VMT"
+  y-min="0"
+  y-max="350"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+<rpc-chart url="Crashes_w_injury_per100m_vmt_2014-2023.csv"
+  chart-title="Number of Crashes with Injuries per 100 Million Vehicle Miles Traveled, 2014-2023"
+  switch="false"
+  colors="#94959c, #a6adb7, #b7c6d1"
+  x-label=""
+  y-label="Number of Crashes w/ Injuries per 100M VMT"
+  y-min="0"
+  y-max="80"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+  <rpc-chart url="Fatal_Crashes_per_100m_vmt_2014-2023.csv"
+  chart-title="Number of Fatal Crashes per 100 Million Vehicle Miles Traveled, 2014-2023"
+  switch="false"
+  colors="#94959c, #a6adb7, #b7c6d1"
+  x-label=""
+  y-label="Number of Fatal Crashes per 100M VMT"
+  y-min="0"
+  y-max="1.40"
+  type="line" 
+  source="CUUATS"></rpc-chart>
+
+<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/general-trends/" class="button">NEXT: General Trends</a>
