@@ -40,7 +40,7 @@ chart-title="Crashes and Injuries per 100,000 Population, 2023"
 source="CUUATS">
 </rpc-chart> 
 
-Compared to the United States and Illinois, Champaign County also reported the lowest number of fatal crashes per 100,000 population in 2023, nearly 2 and 4.5 crashes lower than Illinois and the United States, respectively. 
+Compared to the United States and Illinois, Champaign County also reported the lowest number of fatal crashes per 100,000 population in 2023, nearly 2 and 4.5 crashes per 100,000 population lower than Illinois and the United States, respectively. 
 <rpc-chart url="Fatal_Crashes_per_100k_Compared_2023.csv"
 type="bar"
 stacked="false"
@@ -58,7 +58,7 @@ source="CUUATS">
 </rpc-chart> 
 
 ## Crashes 2014-2023: United States, State of Illinois, and Champaign County
-
+From 2014-2023, all three geographies followed a similar trend in number of crashes per 100 million vehicle miles traveled (VMT). Crashes decreased in 2020, slightly increasing after that before very slightly decreasing again in 2023 to just below pre-pandemic numbers. Champaign County reported the lowest number of crashes per 100M VMT of the three geographies, with highest being the State of Illinois.
  <rpc-chart url="Crashes_per_100m_vmt_2014-2023.csv"
   chart-title="Number of Crashes per 100 Million Vehicle Miles Traveled, 2014-2023"
   switch="true"
@@ -70,6 +70,7 @@ source="CUUATS">
   type="line" 
   source="CUUATS"></rpc-chart>
 
+Champaign County and the State of Illinois followed very similar trends in the number of crashes with injuries per 100M VMT from 2014-2023. From 2018 to 2020, the number of crashes with injuries per 100M VMT decreased in Champaign County. From 2020 to 2023, these crashes have increased overall in Champaign County and Illinois, while they have decreased in the United States. The number of crashes with injuries per 100M VMT in the United States increased by 10 between 2015 and 2016, before decreasing again between 2016 and 2017. Though smaller, Champaign County also experienced an increase by 3 from 2015 to 2016, while Illinois decreased slightly. 
 <rpc-chart url="Crashes_w_injury_per100m_vmt_2014-2023.csv"
   chart-title="Number of Crashes with Injuries per 100 Million Vehicle Miles Traveled, 2014-2023"
   switch="true"
