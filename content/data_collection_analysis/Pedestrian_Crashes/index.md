@@ -97,4 +97,4 @@ source="CUUATS"></rpc-table>
 
 
 
-<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/bicycle_crashes/" class="button">NEXT: Bicycle Crashes</a>
+<a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/bicycle_crashes/" class="button">NEXT: Bicycle Crashes</a>
