@@ -95,4 +95,4 @@ While the number of fatal crashes per 100M VMT in the United States and Illinois
   type="line" 
   source="CUUATS"></rpc-chart>
 
-<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/general-trends/" class="button">NEXT: General Trends</a>
+<a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/general-trends/" class="button">NEXT: General Trends</a>

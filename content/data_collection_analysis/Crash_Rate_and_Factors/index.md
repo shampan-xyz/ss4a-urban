@@ -251,4 +251,4 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
-  <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/driver_attributes/" class="button">NEXT: Driver Attributes</a>
+  <a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/driver_attributes/" class="button">NEXT: Driver Attributes</a>

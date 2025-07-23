@@ -157,5 +157,5 @@ The map below highlights the location of severe crashes across the MPA. Key corr
   Map showing the severe crash locations in the MPA from 2014 to 2023.
 </iframe>
 
-<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/crash_rate_and_factors/" class="button">NEXT: Crash Rates and Factors</a>
+<a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/crash_rate_and_factors/" class="button">NEXT: Crash Rates and Factors</a>
 
