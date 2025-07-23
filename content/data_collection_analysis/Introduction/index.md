@@ -22,8 +22,8 @@ The crash analysis aligns with the strategic objectives of the [Long-Range Trans
 
 The following pages provide the findings of the crash analysis. After reviewing the crash data comparison between the United States, Illinois, and Champaign County below, use the blue buttons to navigate to the remaining pages.
 
-## Crashes 2014-2023: Compared to United States and State of Illinois
-
+## Crashes 2023: United States, State of Illinois, and Champaign County
+CUUATS staff compared crash data at a national, state, and local level. In 2023, Champaign County had 1,457 crashes per 100,000 population, the lowest of the three geographies. Illinois reported the highest number of crashes per 100,000 population at 2,384, with the United States following that with 1,833 crashes. Champaign County also reported the lowest number of crashes with injuries and lowest overall total injuries, which were 403 and 580 crashes per 100,000 population respectively. 
 <rpc-chart url="Crashes_Injuries_per_100k_Compared_2023.csv"
 type="bar"
 stacked="false"
@@ -40,7 +40,7 @@ chart-title="Crashes and Injuries per 100,000 Population, 2023"
 source="CUUATS">
 </rpc-chart> 
 
-
+Compared to the United States and Illinois, Champaign County also reported the lowest number of fatal crashes per 100,000 population in 2023, nearly 2 and 4.5 crashes lower than Illinois and the United States, respectively. 
 <rpc-chart url="Fatal_Crashes_per_100k_Compared_2023.csv"
 type="bar"
 stacked="false"
@@ -57,6 +57,7 @@ chart-title="Fatal Crashes and Fatalities per 100,000 Population, 2023"
 source="CUUATS">
 </rpc-chart> 
 
+## Crashes 2014-2023: United States, State of Illinois, and Champaign County
 
  <rpc-chart url="Crashes_per_100m_vmt_2014-2023.csv"
   chart-title="Number of Crashes per 100 Million Vehicle Miles Traveled, 2014-2023"
