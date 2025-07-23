@@ -82,6 +82,8 @@ Champaign County and the State of Illinois followed very similar trends in the n
   type="line" 
   source="CUUATS"></rpc-chart>
 
+While the number of fatal crashes per 100M VMT in the United States and Illinois followed a similar trend, those in Champaign County greatly fluctuated between 2014-2023. In Champaign County, fatal crashes increased in 2016, 2018, 2020, and 2021. Specifically, in 2021, Champaign County and the United States reported the same number of fatal crashes, at 1.3 per 100M VMT, with Illinois following at 1.2 crashes per 100M VMT. From 2021 to 2023, the number of fatal crashes per 100M VMT in the United States and Illinois slightly decreased before remaining steady at 1.2 and 1.1, respectively. However, Champaign County decreased to 0.8 fatal crashes per 100M VMT from 2021 to 2023.
+
   <rpc-chart url="Fatal_Crashes_per_100m_vmt_2014-2023.csv"
   chart-title="Number of Fatal Crashes per 100 Million Vehicle Miles Traveled, 2014-2023"
   switch="true"
