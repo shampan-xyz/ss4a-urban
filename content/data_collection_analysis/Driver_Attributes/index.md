@@ -194,4 +194,4 @@ source="CUUATS"></rpc-table>
   Map showing the weekend crash locations of impaired drivers in the MPA from 2014 to 2023.
 </iframe>
 
-<a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/pedestrian_crashes/" class="button">NEXT: Pedestrian Crashes</a>
+<a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/pedestrian_crashes/" class="button">NEXT: Pedestrian Crashes</a>

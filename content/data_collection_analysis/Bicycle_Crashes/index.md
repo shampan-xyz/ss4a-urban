@@ -88,4 +88,4 @@ chart-title="Figure 28: Bicyclist Action at Time of Crash in the MPA, 2014-2023"
 source="CUUATS">
 </rpc-chart> 
 
-  <a href="https://ccrpc.gitlab.io/ss4a-urban/existing-conditions/crashes_by_facility_type/" class="button">NEXT: Crashes by Facility Type</a>
+  <a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/crashes_by_facility_type/" class="button">NEXT: Crashes by Facility Type</a>
