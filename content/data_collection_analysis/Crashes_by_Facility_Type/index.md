@@ -79,6 +79,7 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
+<br>
 
 <iframe src="https://maps.ccrpc.org/ss4a-mpa-location-of-intersection-crashes-by-severity-in-mpa-2014-2023/"
   width="100%" height="600" allowfullscreen="true">
@@ -107,6 +108,8 @@ switch="false"
 source="CUUATS"></rpc-table>   
   {{%/accordion-content%}}
   {{</accordion>}}
+
+  <br>
 
 <iframe src="https://maps.ccrpc.org/ss4a-mpa-location-of-segment-crashes-by-severity-in-mpa-2014-2023/"
   width="100%" height="600" allowfullscreen="true">

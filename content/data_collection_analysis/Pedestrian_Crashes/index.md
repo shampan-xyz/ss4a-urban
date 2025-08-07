@@ -43,7 +43,7 @@ The map below highlights the areas with the highest density of pedestrian crashe
 </iframe>
 
 ### Age and Gender Distribution of Pedestrians Involved in Crashes
-**Figures 23 and 24** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who represent the highest percentage of pedestrian crash involvement.
+**Figures 23 and 24** detail the age distribution and gender of pedestrians involved in crashes. The most affected age group is the 15-24 year olds, who contribute the highest to pedestrian crash counts.
 
  <rpc-chart url="Fig 24. Pedestrian Crashes by Age and Year in the MPA, 2014-2023.csv"
   chart-title="Figure 23: Pedestrian Crashes by Age and Year in the MPA, 2014-2023"
