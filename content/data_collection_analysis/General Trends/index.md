@@ -39,7 +39,7 @@ source="CUUATS"></rpc-table>
   {{</accordion>}}
 
 
-Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. The COVID-19 pandemic further compounded these issues, as riskier driving behaviors such as speeding led to spikes in crash fatalities. **Figures 1-3** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
+Despite these improvements, severe crashes—particularly those resulting in fatalities and Type-A and Type-B injuries—remain significant concerns. External events, like the COVID‐19 pandemic, may have influenced driving behaviors—particularly speeding—leading to spikes in more severe outcomes in some years. However, it should also be noted that during the pandemic, people reduced driving for leisure or pleasure trips. Overall, the data hint at meaningful safety improvements, with fewer high‐severity crashes and a gradual decline in total crash numbers. **Figures 1-3** visually represent these trends, showing a decrease in crashes during the pandemic, and a general decline across the MPA since then. 
 
 <rpc-chart url="Fig 1. Number of Crashes by Severity Type in the MPA 2014-2023.csv"
   chart-title="Figure 1: Number of Crashes by Severity Type in the MPA, 2014-2023"
