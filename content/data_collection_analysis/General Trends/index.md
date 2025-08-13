@@ -122,6 +122,15 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
+
+<p style="font-size: 17px;border-width:3px; border-style:solid; border-color:#CC5500; background:#EADDCA; color: black; padding: 1.25em;"><b><u>A Closer Look</u></b><br> 
+According to crash data from 2014-2023, fatalities were more prominent in crashes involving pedestrians and bicyclists. While the largest municipalities, <b>Champaign</b> and <b>Urbana</b> saw the highest number of pedestrian fatalities at 8 fatalities each, with a higher proportion of pedestrian fatalities per number of pedestrian-involved crashes occurring in <b>Urbana</b>. In contrast, <b>Urbana</b> saw no fatalities among crashes involving bicyclists, while <b>Champaign</b> had two. For auto-involved crashes, which excludes those that had pedestrian or bicyclist involvement, <b>St. Joseph</b> had the highest proportion of crash fatalities for auto-only crashes. Various factors could influence these data points, including, but not limited to, the following: human error, roadway type (e.g. interstate, arterial, local roads, etc.), roadway geometry, lighting conditions, and weather.<br>
+<br>
+<image src="A Closer Look.png" alt=Table showing fatal crashes in all of the MPA municipalities in comparison to one another. This includes Pedestrian, Bicyclist, and Automobile fatal crashes and fatalities." attrlink="https://ccrpc.org/">
+</p>
+
+<br>
+
 ## Severe (Type A) Crashes 
 Type-A injury crashes continue to be a significant concern within the Champaign-Urbana MPA. **Table 4** and **Figure 5** provide a visual representation of the annual fluctuations in A-Injury crashes. From 2014 to 2023, a total of 954 Type A crashes were documented, although this number varied over the years. The lowest number of Type A injury crashes was recorded in 2020 at 52 crashes, while the peak occurred in 2016 with 125 incidents. 
 
