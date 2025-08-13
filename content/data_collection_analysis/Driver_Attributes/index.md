@@ -98,7 +98,9 @@ source="CUUATS"></rpc-table>
   {{%/accordion-content%}}
   {{</accordion>}}
 
-
+<p style="font-size: 17px;border-width:3px; border-style:solid; border-color:#CC5500; background:#EADDCA; color: black; padding: 1.25em;"><b><u>A Closer Look</u></b><br> 
+Countywide, failure to yield was the most common driver action in crashes, regardless of fatalities and injuries. In <b>Mahomet</b> and <b>St. Joseph</b>, driving too fast was equally as prominent as failure to yield.
+</p>
 
 ## Driver Condition
 Driver condition is a crucial factor in crash analysis, offering insights into how impaired driving behaviors impact road safety. Since 2019, the dataset has included a detailed classification with a new category, “Alcohol and Drug Impaired.” This section assesses crashes involving driver conditions from 2014 to 2023, comparing impaired drivers (categories “Alcohol Impaired,” “Drug Impaired,” “Had Been Drinking,” and “Alcohol and Drug Impaired”) against non-impaired drivers (all the categories except impaired drivers).
@@ -108,18 +110,10 @@ Driver condition is a crucial factor in crash analysis, offering insights into h
 
 
 <rpc-chart url="Fig 20. Crash Frequency by Driver Condition.csv"
-type="bar"
-stacked="false"
-minBarLength="2"
-colors="#00008B"
-legend-position="top"
-legend="false"
-x-label="Driver Condition"
-y-label="Percentage of Crashes"
-tooltip-intersect="true"
-chart-title="Figure 19: Crash Frequency by Driver Condition in MPA, 2014-2023"
-source="CUUATS">
-</rpc-chart> 
+ chart-title="Figure 19: Crash Frequency by Driver Condition in MPA, 2014-2023"
+ type="doughnut"
+ colors="red, orange, blue, green, purple, Fuchsia, navy, teal, gray, gold, brown," 	
+  source="CUUATS"></rpc-chart>
 
 <br>
 
@@ -193,5 +187,6 @@ source="CUUATS"></rpc-table>
   width="100%" height="600" allowfullscreen="true">
   Map showing the weekend crash locations of impaired drivers in the MPA from 2014 to 2023.
 </iframe>
+
 
 <a href="https://ccrpc.gitlab.io/ss4a-urban/data_collection_analysis/pedestrian_crashes/" class="button">NEXT: Pedestrian Crashes</a>
