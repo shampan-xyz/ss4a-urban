@@ -38,7 +38,7 @@ source="CUUATS; *Illinois Travel Statistics Report"></rpc-table>
   {{</accordion>}}
 
 
-An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 7 and 8**, indicates that fatal crash rates peaked during the pandemic. Additionally, severe crash rates also increased slightly, pointing to continued challenges in managing fatal crashes under specific circumstances like those experienced during COVID-19 in the MPA.
+An analysis of specific categories, such as fatal and serious injury crash rates, shown in **Figures 7 and 8**, indicates that fatal crash rates peaked peaked in 2021. Severe crash rates trended upward after 2020, when fewer vehicles were on the road due to the pandemic.
 
 <rpc-chart url="Fig 8. Fatalities per 100 Million VMT in the MPA 2014-2023.csv" 
   chart-title="Figure 7: Fatalities per 100 Million VMT in the MPA, 2014-2023"

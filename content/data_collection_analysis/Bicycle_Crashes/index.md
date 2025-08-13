@@ -72,7 +72,7 @@ source="CUUATS"></rpc-table>
 
 
 ### Bicyclist Actions at the Time of Crash
-**Figure 28** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash.
+**Figure 28** summarizes the actions of bicyclists prior to crashes, noting that 23.68% of actions were unknown. Of the known actions, 20.33% of bicyclists were riding with traffic, and 12.44% were crossing at a signal before the crash, suggesting that many bicyclists were obeying traffic laws when the crash occurred. 
 
 
 <rpc-chart url="Fig 29. Bicyclist Action at Time of Crash in the MPA, 2014-2023.csv"
