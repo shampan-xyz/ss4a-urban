@@ -53,6 +53,6 @@ This webpage serves as the official plan and the source of its findings. Explore
 <BR>
 
 ## Project Updates - September 2025
-<p style="border-width:4px; border-style:solid; border-color:black; background: ; color: ; padding: 1em;"><b>We just completed Phase I of Public Outreach and Engagement this summer!</b> CUUATS staff collected public input on travel patterns and safety concerns within the urban area. This feedback will inform the development of the plan and future safety improvements in the community.</p>
+<p style="border-width:4px; border-style:solid; border-color:black; background: ; color: ; padding: 1em;"><b>We just completed Phase I of Public Outreach and Engagement this summer!</b> CUUATS staff collected public input on travel patterns and safety concerns within the urban and rural areas. This feedback will inform the development of the plan and future safety improvements in the community.</p>
 
 Check back for [information](https://ccrpc.gitlab.io/ss4a-urban/process/overview/) on survey results!
