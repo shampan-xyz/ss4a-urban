@@ -4,19 +4,7 @@ draft: false
 ---
 <style>
     #announcement-bar {
-        background-color: #0096FF; /* Example background color */
-        color: #000; /* Example text color */
-        text-align: center;
-        padding: 6px;
-        font-size: 16px;
-        position: sticky; /* Make it sticky at the top */
-        top: 0;
-        width: 100%;
-        z-index: 9999; /* Ensure it stays above other content */
-    }
-
-        #announcement-bar2 {
-        background-color: 	#B4C424; /* Example background color */
+        background-color: #B4C424; /* Example background color */
         color: #000; /* Example text color */
         text-align: center;
         padding: 6px;
@@ -34,11 +22,6 @@ draft: false
         font-weight:;
     }
 
-     #announcement-bar2 a {
-        color: #000;
-        text-decoration: none;
-        font-weight:;
-    }
 
     #announcement-bar2 a:hover {
         text-decoration: underline;
@@ -50,14 +33,7 @@ draft: false
 
 <body>
     <div id="announcement-bar">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=dialog"><b>How safe do you feel  traveling in Champaign County?</b>   <br> <b>Take the survey!</b> Open until 8/30.</a>
-    </div>
-    <!-- Rest of your page content goes here --> <br>
-</body>
-
-<body>
-    <div id="announcement-bar2">
-        <a href="https://ccrpc.gitlab.io/ss4a-urban/process/phase_one/"><b>Do you have any specific issues to pinpoint on our interactive map? <br>Add them here!</b> Open until 8/30.</a>
+        <p> <b>Survey is now closed!</b> <br>Thank you for participating and providing feedback! Check back for more information.</p>
     </div>
     <!-- Rest of your page content goes here --> <br>
 </body>
