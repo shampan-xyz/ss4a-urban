@@ -255,7 +255,7 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="August 2025 Events"%}}
+  {{%accordion-content title="August 2025 Events" panelstatus="closed"%}}
  <br><b>CU Days</b><BR>
 <b>Location:</b> Douglass Park, Champaign<BR>
 <b>Date/Time:</b> <BR>
@@ -288,7 +288,7 @@ Saturday, August 30th: 7 AM - 12 PM<br>
 
 
 {{<accordion border="true" multiselect="false" level="3">}}
-  {{%accordion-content title="July 2025 Events"%}}
+  {{%accordion-content title="July 2025 Events" panelstatus="closed"%}}
  <br><b>Rantoul Forum Fitness Center</b><BR>
 <b>Location:</b> Lobby<BR>
 <b>Date/Time:</b> <BR>
