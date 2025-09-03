@@ -16,7 +16,7 @@ draft: false
     }
 
     #announcement-bar2 {
-        background-color: green; /* Example background color */
+        background-color: lightblue; /* Example background color */
         color: #000; /* Example text color */
         text-align: center;
         padding: 6px;
