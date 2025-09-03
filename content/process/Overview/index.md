@@ -122,8 +122,9 @@ body {
 
 
  <p style="border-width:1px; border-style:solid; border-color:black; background: #8FBC8B; color: black; padding: 1em;">
-The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. <b>Phase I began in July 2025 and will continue through August 2025.</b> This page will continue to be updated with future engagement efforts and events.</p>
+The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. <b>Phase One took place July 2025 through August 2025.</b> Below are the events we participated in during that period: </p>
 
+<!--
 <div class= "calendar__month"; style="grid-column: 1 / span 7">August Events</div>
 <div class="calendar">
     <div class="calendar__weekday">Sun</div>
@@ -212,12 +213,9 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
     >   Urbana Market <br>7a-12p </div>
 
 
-</div>
+</div> -->
 
-
-<br>
-
-
+<!--
 ## August Events
 <p style="border-width:2px; border-style:solid; border-color:black; background: #40B5AD; color: black; padding: 1.5em;"><b>St. Joseph Community Fest</b><BR>
 <b>Location:</b> St. Joseph, Illinois<BR>
@@ -253,6 +251,39 @@ The Champaign-Urbana Urban Area Safety Plan will involve three public outreach p
 <b>Location:</b> Lincoln Square, Urbana<BR>
 <b>Date:</b> Saturday, August 30<br>
 <b>Time:</b> 7 AM - 12 PM</p>
+-->
+
+
+{{<accordion border="true" multiselect="false" level="3">}}
+  {{%accordion-content title="August 2025 Events"%}}
+ <br><b>CU Days</b><BR>
+<b>Location:</b> Douglass Park, Champaign<BR>
+<b>Date/Time:</b> <BR>
+Saturday, August 9th: 11 AM - 5 PM<br>
+ 
+  <b>Illinois Terminal</b><BR>
+<b>Location:</b> Terminal Lobby, Downtown Champaign<BR>
+<b>Date/Time:</b> <BR>
+Wednesday, August 13th: 11 AM - 2 PM<br>
+
+<b>USD 116 Back to School Event</b><BR>
+<b>Location:</b> Urbana Middle School, Practice Field<BR>
+<b>Date/Time:</b> <BR>
+Friday, August 15th: 5:30 PM - 7:00 PM<br>
+
+<b>Mahomet Music Festival</b><BR>
+<b>Location:</b> Mahomet<BR>
+<b>Date/Time:</b> <BR>
+Saturday, August 23rd: 10:30 AM - 5:30 PM<br>
+
+<b>Urbana's Market at the Square</b><BR>
+<b>Location:</b> Lincoln Square, Urbana<BR>
+<b>Date/Time:</b> <BR>
+Saturday, August 30th: 7 AM - 12 PM<br>
+
+  {{%/accordion-content%}}
+{{</accordion>}}
+
 
 
 

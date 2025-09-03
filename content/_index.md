@@ -15,13 +15,28 @@ draft: false
         z-index: 9999; /* Ensure it stays above other content */
     }
 
+    #announcement-bar2 {
+        background-color: green; /* Example background color */
+        color: #000; /* Example text color */
+        text-align: center;
+        padding: 6px;
+        font-size: 16px;
+        position: sticky; /* Make it sticky at the top */
+        top: 0;
+        width: 100%;
+        z-index: 9999; /* Ensure it stays above other content */
+    }
 
     #announcement-bar a {
         color: #000;
         text-decoration: none;
         font-weight:;
     }
-
+ #announcement-bar2 a {
+        color: #000;
+        text-decoration: none;
+        font-weight:;
+    }
 
     #announcement-bar2 a:hover {
         text-decoration: underline;
@@ -33,8 +48,12 @@ draft: false
 
 <body>
     <div id="announcement-bar">
-        <p> <b>Survey is now closed!</b> <br>Thank you for participating and providing feedback! Check back for more information.</p>
-    </div>
+        <a href=https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=header><p><b>Survey closing soon!</b> <br><b>Submit your feedback today. Take the survey HERE.</p></a>
+         </div>
+<br>
+ <div id="announcement-bar2">
+        <a href=https://ccrpc.gitlab.io/ss4a-urban/process/phase_one/><p><b>Have location specific comments? Leave your comments on our MAP.</b></p></a>
+         </div>
     <!-- Rest of your page content goes here --> <br>
 </body>
 
