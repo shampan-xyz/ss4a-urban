@@ -4,7 +4,7 @@ draft: false
 weight: 10
 ---
 
-Share how safe you feel when traveling in the Champaign County Urban Area! CUUATS staff is collecting public input on travel patterns and safety concerns within the Urban area. This feedback will inform the development of the plan and future safety improvements in the community. Please provide your input using the methods below.
+Share how safe you feel when traveling in Champaign County! CUUATS staff is collecting public input on travel patterns and safety concerns within the Urban and Rural area. This feedback will inform the development of the plan and future safety improvements in the community. Please provide your input using the methods below.
 
 
 <p style="border-width:2px; border-style:solid; border-color:black; background: 	#8FBC8B; color: black; padding: 1.5em;"><b>Comment Map:</b> Use the online map below to provide location specific comments and/or safety concerns for the area. </p>
