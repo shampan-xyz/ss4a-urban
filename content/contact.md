@@ -1,6 +1,6 @@
 ---
 title: Contact
-draft: true
+draft: false
 menu: eyebrow
 weight: 10
 ---
