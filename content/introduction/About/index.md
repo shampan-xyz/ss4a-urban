@@ -22,7 +22,7 @@ ___
 
 <br>
 
-The Champaign-Urbana Urban Area Safety Plan aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area. This plan provides guidelines for safety stakeholders to identify and implement safety improvements and programs in an effort to address safety concerns in the Champaign-Urbana MPA.
+The Champaign County Urban Area Safety Plan aims to develop a data-driven, strategic approach to address traffic safety concerns in the Champaign-Urbana Urban area. This plan provides guidelines for safety stakeholders to identify and implement safety improvements and programs in an effort to address safety concerns in the Champaign-Urbana MPA.
 
 <p style="border-width:2px; border-style:solid; border-color:black; background: #E5AA70; color: black; padding: 1.5em;"><b>The Urban Area Safety Plan</b> includes the Champaign-Urbana Metropolitan Planning Area, which is made up of the following municipalities: City of Champaign, City of Urbana, Village of Savoy, Village of Mahomet, Village of Tolono, and Village of Bondville.</p>
 

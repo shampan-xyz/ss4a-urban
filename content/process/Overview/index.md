@@ -122,7 +122,7 @@ body {
 
 
  <p style="border-width:1px; border-style:solid; border-color:black; background: #8FBC8B; color: black; padding: 1em;">
-The Champaign-Urbana Urban Area Safety Plan will involve three public outreach phases. <b>Phase One took place July 2025 through August 2025.</b> Below are the events we participated in during that period: </p>
+The Champaign County Urban Area Safety Plan will involve three public outreach phases. <b>Phase One took place July 2025 through August 2025.</b> Below are the events we participated in during that period: </p>
 
 <!--
 <div class= "calendar__month"; style="grid-column: 1 / span 7">August Events</div>
