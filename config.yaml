@@ -1,6 +1,6 @@
 baseURL: https://ccrpc.gitlab.io/ss4a-urban
 languageCode: en-us
-title: Champaign-Urbana Urban Area Safety Plan
+title: Champaign County Urban Area Safety Plan
 theme: plandocument-ss4a-urban
 params:
   analytics:
