@@ -48,7 +48,7 @@ draft: false
 
 <body>
     <div id="announcement-bar">
-        <a href=https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=header><p><b>Survey closing soon!</b> <br><b>Submit your feedback today. Take the survey HERE.</p></a>
+        <a href=https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=header><p><b>Survey closing soon!</b> <br><b>Submit your feedback today. Take the survey HERE.</b></p></a>
          </div>
 <br>
  <div id="announcement-bar2">
