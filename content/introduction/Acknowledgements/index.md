@@ -4,7 +4,7 @@ draft: false
 weight: 20
 ---
 
-Representatives from the following agencies, organizations, and municipalities are helping to guide the Urban Safety Plan planning process:
+Representatives from the following agencies, organizations, and municipalities are helping to guide the Rural Area Safety Plan and Urban Area Safety Plan processes:
 
 **Project Safety Committee:**
 - Illinois Department of Transportation 
