@@ -48,15 +48,17 @@ draft: false
 
 <body>
     <div id="announcement-bar">
-        <a href=https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=header><p><b>Survey closing soon!</b> <br><b>Submit your feedback today. Take the survey HERE.</b></p></a>
+        <a href=https://docs.google.com/forms/d/e/1FAIpQLSeB20M6turuJytD_OzwAcrvqRsbrrh5So26uHomuIXTbj4csg/viewform?usp=header><p><b>Survey has closed! Thank you for your feedback!</b></p></a>
          </div>
+<!--
 <br>
  <div id="announcement-bar2">
         <a href=https://ccrpc.gitlab.io/ss4a-urban/process/phase_one/><p><b>Have location specific comments? Leave your comments on our MAP.</b></p></a>
          </div>
-    <!-- Rest of your page content goes here --> <br>
+     -->
 </body>
 
+<br>
 <style>
  .button1 { background-color: #1c87c9; border: none; color: black; padding: 10px 8px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin: 12px 2px; cursor: pointer;font-weight:bold }
 
