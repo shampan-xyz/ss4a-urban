@@ -1,3 +1,5 @@
+# THIS IS JUST A GITHUB MIRROR. THE AUTHORITATIVE VERSION IS ON GITLAB: https://gitlab.com/ccrpc/ss4a-urban
+
 # Safe Streets for All
 
 ## Repository Setup
